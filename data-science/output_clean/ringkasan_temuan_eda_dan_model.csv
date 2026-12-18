@@ -1,0 +1,12 @@
+﻿pertanyaan,temuan
+ML-1,"Level skema (8 kelas): hit@3 validasi silang 98,3% oleh Regresi Logistik, dibanding 88,2% oleh baseline terbaik (popularitas per kelompok anggaran/tamu)."
+ML-1,"Level paket (29 kelas): hit@3 validasi silang 58,3% oleh Random Forest, dibanding 45,6% oleh baseline terbaik (popularitas per kelompok anggaran/tamu); acuan tebakan acak untuk top-3 hanya 10,3%."
+ML-2,"Feature engineering (level paket, Random Forest): penambahan anggaran per tamu serta transformasi log dan skala (A0 ke A2) mengubah hit@3 validasi silang dari 51,5% menjadi 61,2% (9,7 poin); fitur harga referensi dan waktu (A3 dan A4) tidak meningkatkan kinerja (selisih hit@3 terbaik keduanya terhadap A2 adalah -1,1 poin)."
+ML-2,"Konfigurasi terpilih: Random Forest dengan kelompok fitur A2; kenaikan dari A0 melebihi rentang simpangan baku antar lipatan (5,1 poin)."
+ML-3,"Data uji kronologis (170 pengajuan): level skema top-1 75,9% dan hit@3 98,8%; level paket top-1 37,1%, hit@3 65,3%, hit@5 82,9%, MRR 0,556."
+ML-3,"Masukan formulir paling menentukan: budget_customer (penurunan hit@3 43,8 poin bila diacak), disusul jumlah_undangan (24,4 poin); skema yang paling sulit dipaketkan: Nasi Box (hit@3 paket 48,8%)."
+ML-4,"Sistem hibrida: pada toleransi anggaran 1,25, hit@3 65,3% (model tanpa filter 65,3%) dan hanya 11,0% rekomendasi top-3 yang melampaui batas anggaran, sedangkan toleransi 1,0 menurunkan hit@3 menjadi 63,5% karena 22,4% pesanan akhirnya melebihi anggaran yang disebutkan."
+ML-4,"Sistem hibrida: pada toleransi anggaran 1,25, hit@3 65,3% (model tanpa filter 65,3%) dan hanya 11,0% rekomendasi top-3 yang melampaui batas anggaran, sedangkan toleransi 1,0 menurunkan hit@3 menjadi 63,5% karena 22,4% pesanan akhirnya melebihi anggaran yang disebutkan."
+ML-3,"Data uji kronologis (170 pengajuan): level skema top-1 75,9% dan hit@3 98,8%; level paket top-1 37,1%, hit@3 65,3%, hit@5 82,9%, MRR 0,556."
+ML-3,"Masukan formulir paling menentukan: budget_customer (penurunan hit@3 43,8 poin bila diacak), disusul jumlah_undangan (24,4 poin); skema yang paling sulit dipaketkan: Nasi Box (hit@3 paket 48,8%)."
+ML-4,"Sistem hibrida: pada toleransi anggaran 1,25, hit@3 65,3% (model tanpa filter 65,3%) dan hanya 11,0% rekomendasi top-3 yang melampaui batas anggaran, sedangkan toleransi 1,0 menurunkan hit@3 menjadi 63,5% karena 22,4% pesanan akhirnya melebihi anggaran yang disebutkan."

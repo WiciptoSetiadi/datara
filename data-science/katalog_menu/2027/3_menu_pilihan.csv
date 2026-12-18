@@ -1,0 +1,86 @@
+﻿menu_id,kategori_aneka,nama_menu,rekomendasi,dipakai_di_paket
+MP001,Aneka Sup,Sup Juanlo,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP002,Aneka Sup,Sup Kimlo,Ya,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP003,Aneka Sup,Sup Asparagus,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP004,Aneka Sup,Sup Jamur+Puyuh,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP005,Aneka Sup,Sup Merah,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP006,Aneka Sup,Sup Aneka Jamur,Ya,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP007,Aneka Sup,Sup Makaroni,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP008,Aneka Sup,Sup Ayam,Ya,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP009,Aneka Cah,Cah Sosis Jagung Muda,Ya,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP010,Aneka Cah,Cap Cay Goreng,Ya,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP011,Aneka Cah,Cah Jamur Brokoli,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP012,Aneka Cah,Cah Kangkung Udang,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP013,Aneka Cah,Cah Tofu,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP014,Aneka Cah,Cah Jamur Ayam,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP015,Aneka Cah,Cah Jagung Muda Ayam,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP016,Aneka Mie,Mie Goreng Special,Ya,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP017,Aneka Mie,Mie Goreng Singapura,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP018,Aneka Mie,Mie Goreng Jawa,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP019,Aneka Mie,Bihun Goreng,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP020,Aneka Mie,Bihun Singapura,Ya,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP021,Aneka Mie,Soun Ayam Jamur,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP022,Aneka Mie,Ifu Mie Tofu,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP023,Aneka Nasi,Nasi Goreng Oriental,Ya,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP024,Aneka Nasi,Nasi Goreng Jawa,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP025,Aneka Nasi,Nasi Goreng Hongkong,Ya,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP026,Aneka Nasi,Nasi Goreng Ikan Asin,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP027,Aneka Nasi,Nasi Biryani,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP028,Aneka Nasi,Nasi Kuning,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP029,Aneka Nasi,Nasi Goreng Seafood,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP030,Aneka Nasi,Nasi Kebuli,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP031,Aneka Ayam,Ayam Goreng Laos,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP032,Aneka Ayam,Ayam Woku-woku,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP033,Aneka Ayam,Ayam Garang Asem,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP034,Aneka Ayam,Ayam Saus Teriyaki,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP035,Aneka Ayam,Ayam Lada Hitam,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP036,Aneka Ayam,Ayam Goreng Saus Inggris,Ya,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP037,Aneka Ayam,Ayam Goreng Tepung,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP038,Aneka Ayam,Ayam Goreng Kalasan,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP039,Aneka Ayam,Ayam Canton,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP040,Aneka Ayam,Ayam Kecap,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP041,Aneka Ayam,Ayam Bakar,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP042,Aneka Ayam,Ayam Katsu,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP043,Aneka Ayam,Ayam Goreng Kremes,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP044,Aneka Ayam,Ayam Goreng Saus Thailand,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP045,Aneka Ayam,Ayam Rica-Rica,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP046,Aneka Ayam,Rolade Ayam,Ya,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP047,Aneka Ayam,Koloke,Ya,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP048,Aneka Ikan,Ikan Asam Manis (Dori/Kakap),Ya,Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP049,Aneka Ikan,Ikan Rica-Rica (Dori/Kakap),Tidak,Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP050,Aneka Ikan,Ikan Saus Bangkok (Dori/Kakap),Tidak,Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP051,Aneka Ikan,Ikan Acar Kuning (Dori/Kakap),Tidak,Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP052,Aneka Ikan,Ikan Dabu-dabu (Dori/Kakap),Tidak,Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP053,Aneka Ikan,Ikan Sambal Matah (Dori/Kakap),Tidak,Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP054,Aneka Ikan,Ikan Ala Meuniere (Dori/Kakap),Tidak,Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP055,Aneka Ikan,Asam Asam Ikan (Dori/Kakap),Tidak,Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP056,Aneka Ikan,Pesmol,Tidak,Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP057,Aneka Ikan,Fu Yung Hai,Tidak,Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP058,Aneka Ikan,Bandeng Presto,Tidak,Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP059,Aneka Daging,Lapis Daging,Tidak,Paket Spesial 1; Paket Spesial 2
+MP060,Aneka Daging,Rendang Daging,Ya,Paket Spesial 1; Paket Spesial 2
+MP061,Aneka Daging,Sate Daging,Tidak,Paket Spesial 1; Paket Spesial 2
+MP062,Aneka Daging,Rolade Daging,Tidak,Paket Spesial 1; Paket Spesial 2
+MP063,Aneka Daging,Krengsengan Daging,Tidak,Paket Spesial 1; Paket Spesial 2
+MP064,Aneka Daging,Rawon Daging,Tidak,Paket Spesial 1; Paket Spesial 2
+MP065,Aneka Daging,Steak Lidah,Tidak,Paket Spesial 1; Paket Spesial 2
+MP066,Aneka Daging,Semur Daging,Tidak,Paket Spesial 1; Paket Spesial 2
+MP067,Aneka Daging,Daging Lada Hitam,Ya,Paket Spesial 1; Paket Spesial 2
+MP068,Aneka Daging,Daging Rica-Rica,Tidak,Paket Spesial 1; Paket Spesial 2
+MP069,Aneka Daging,Daging Sapi Teriyaki,Ya,Paket Spesial 1; Paket Spesial 2
+MP070,Aneka Dessert,Es Manado,Ya,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP071,Aneka Dessert,Es Teller,Ya,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP072,Aneka Dessert,Es Campur,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP073,Aneka Dessert,Es Oyen,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP074,Aneka Dessert,Es Dawet,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP075,Aneka Dessert,Es Cincau Susu,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP076,Aneka Dessert,Es Buah,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP077,Aneka Dessert,Es Degan Leci,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP078,Aneka Dessert,Es Orange Nata De Coco,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP079,Aneka Dessert,Es Melon Kelapa Muda,Ya,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP080,Aneka Dessert,Macam-Macam Puding,Tidak,Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2
+MP081,Aneka Salad,Fruit Salad,Ya,Paket Spesial 2
+MP082,Aneka Salad,Mixed Salad,Tidak,Paket Spesial 2
+MP083,Aneka Salad,Russian Salad,Tidak,Paket Spesial 2
+MP084,Aneka Salad,Rujak Manis,Tidak,Paket Spesial 2
+MP085,Aneka Salad,Asinan Jakarta,Tidak,Paket Spesial 2

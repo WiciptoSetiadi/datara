@@ -1,0 +1,24 @@
+﻿pertanyaan,temuan
+1,"Bulan acara dengan pengajuan terbanyak adalah 2025-04 (68 pengajuan); rata-rata 35,8 pengajuan per bulan."
+1,"Sabtu dan Minggu menyerap 59,5% dari seluruh pengajuan; hari tersibuk adalah Sabtu (306 pengajuan)."
+1,"Tanggal berstatus Penuh paling sering pada hari Sabtu (48,8% dari tanggal dibuka) dan pada bulan Mei (25,0%)."
+2,"11,7% tanggal berstatus Penuh dan 10,6% Ditutup pada riwayat kalender."
+2,"127 pengajuan (47,9% dari seluruh penolakan) ditolak karena kuota penuh atau tanggal ditutup, dengan nilai pesanan total Rp957.537.000 (potensi permintaan tidak terlayani; nilai merupakan simulasi)."
+3,"Median lead time pernikahan 85 hari, sedangkan seluruh acara non-pernikahan memiliki median 19 hari; 5,2% pengajuan masuk kurang dari H-7."
+3,"Tingkat penolakan/pembatalan pada pengajuan kurang dari H-7 adalah 70,2% dibandingkan 26,8% pada pengajuan H-7 atau lebih awal."
+4,"Kanal dengan pengajuan terbanyak adalah WhatsApp (453 pengajuan, 49,4%); tingkat konfirmasi tertinggi pada kanal Google Maps/Review (74,3%) dan terendah pada Referral (teman/keluarga) (67,2%)."
+5,"Median waktu respon admin 3,8 jam (rata-rata 5,9 jam); 97,8% booking direspons dalam 24 jam."
+5,"Tingkat konfirmasi menurut kecepatan respon: <= 2 jam = 72,2%; 2-6 jam = 72,7%; 6-24 jam = 67,4%; > 24 jam = 65,0%."
+6,"Skema terbanyak: Nasi Box (146 booking, 23,0%); skema dengan kontribusi nilai terbesar: Buffet+Joglo Standar (33,0% dari total nilai)."
+6,"Paket terlaris menurut jumlah: Paket Ekonomis 1 (128 booking); paket dengan nilai terbesar: Paket Ekonomis 1 (22,0% dari total nilai)."
+7,Menu Joglo terpopuler menurut total kuantitas: Crepes (23.312 pax/pcs dalam 67 booking).
+7,Kue (Snack Box) terpopuler menurut total kuantitas: Brownies Lumer Cream Cheese (1.820 pax/pcs dalam 8 booking).
+7,"Menu pilihan prasmanan yang paling sering dipilih: Cap Cay Goreng (Aneka Cah, 121 booking)."
+8,Nilai pesanan median Rp9.984.000 (rata-rata Rp12.775.337); harga per tamu median Rp40.323.
+8,"Jenis acara dengan nilai pesanan median tertinggi adalah Pernikahan (Rp16.640.000); paket dominan pada kelompok <=5jt: Snack Box (pilih kue) (40%), pada kelompok >20jt: Paket Spesial 1 (24%)."
+9,"76,6% booking menyebutkan anggaran; pada kelompok tersebut median rasio anggaran/total harga 1,11 dan 77,6% pesanan berada dalam anggaran."
+10,"Selisih tingkat konfirmasi tertinggi-terendah per faktor: lead_bucket = 56,0 poin; jenis_acara = 35,7 poin; skema_pesanan = 25,5 poin; kelompok_total = 20,9 poin; akhir_pekan = 15,9 poin; wilayah = 15,1 poin."
+10,"Tingkat konfirmasi keseluruhan 70,9%; tertinggi pada lead_bucket = > 90 hari (85,8%), terendah pada lead_bucket = < 7 hari (29,8%)."
+10,"66,0% penolakan/pembatalan disebabkan aturan sistem atau kapasitas (kuota penuh, tanggal ditutup, kurang dari H-7, di bawah minimum order) sehingga dapat dikurangi dengan kalender ketersediaan real-time pada website."
+11,"Baseline seasonal naive (bulan yang sama tahun 2025 sebagai prakiraan tahun 2026) menghasilkan MAE 7,4 pengajuan per bulan dan MAPE 24,2% pada 10 bulan uji."
+11,Riwayat hanya 23 bulan sehingga model musiman formal (misalnya SARIMA/Prophet) belum layak; baseline di atas dapat dipakai sebagai pembanding.

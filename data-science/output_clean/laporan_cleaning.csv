@@ -1,0 +1,56 @@
+﻿tabel,kolom,masalah,jumlah_baris,tindakan
+bookings,tanggal_acara/pengajuan,format tanggal campur (+ ambigu dd/mm vs mm/dd),940,object -> datetime64; 162 tanggal ambigu diselesaikan dengan konteks
+bookings,jam_acara,format jam tidak seragam,893,"dipecah menjadi jam_mulai, jam_selesai, durasi_jam, periode_acara"
+bookings,budget/transport/total/dp,"format nominal campur (Rp, titik/koma, jt)",940,object -> float64 (rupiah)
+bookings,"jumlah_*, waktu_respon_jam",angka bercampur teks bersatuan,940,object -> float64; waktu respon dikonversi ke jam
+booking_items,qty/harga_satuan/subtotal,tipe teks & format campur,5567,object -> float64
+kalender,tanggal,format tanggal campur + ambigu,1066,object -> datetime64; 69 ambigu diselesaikan dgn urutan harian
+bookings,booking_id,ID kosong,5,direkonstruksi dari celah nomor urut
+bookings,biaya_transport,kosong / '-' / '0' bercampur,294,diisi 0 (tidak ada biaya transport)
+kalender,tanggal,tanggal hilang dari kalender harian,11,baris dibuat ulang (baris_direkonstruksi=True); info 'Ditutup' pada tanggal itu tidak dapat dipulihkan
+bookings,booking_id,ID kosong,0,direkonstruksi dari celah nomor urut
+bookings,biaya_transport,kosong / '-' / '0' bercampur,0,diisi 0 (tidak ada biaya transport)
+kalender,tanggal,tanggal hilang dari kalender harian,0,baris dibuat ulang (baris_direkonstruksi=True); info 'Ditutup' pada tanggal itu tidak dapat dipulihkan
+bookings/items/kalender,(kolom teks),spasi berlebih di tepi dan di tengah teks,7584,strip + satukan spasi ganda
+bookings,jenis_acara,variasi penulisan / format,940,dipetakan ke label baku / diseragamkan
+bookings,lokasi_kota,variasi penulisan / format,940,dipetakan ke label baku / diseragamkan
+bookings,skema_pesanan,variasi penulisan / format,940,dipetakan ke label baku / diseragamkan
+bookings,paket_utama,variasi penulisan / format,940,dipetakan ke label baku / diseragamkan
+bookings,status_booking,variasi penulisan / format,940,dipetakan ke label baku / diseragamkan
+bookings,status_pembayaran,variasi penulisan / format,940,dipetakan ke label baku / diseragamkan
+bookings,channel,variasi penulisan / format,940,dipetakan ke label baku / diseragamkan
+bookings,alasan_penolakan,variasi penulisan / format,940,dipetakan ke label baku / diseragamkan
+bookings,nama_customer,variasi penulisan / format,940,dipetakan ke label baku / diseragamkan
+bookings,no_hp,variasi penulisan / format,940,dipetakan ke label baku / diseragamkan
+booking_items,nama_item,kapitalisasi/typo/spasi (fuzzy match ke ref_menu_harga),5112,dinormalisasi ke nama pada ref_menu_harga
+booking_items,booking_id/item_tipe,spasi & kapitalisasi tidak konsisten,5567,strip + upper
+kalender,status_tanggal/diperbarui_oleh,variasi penulisan kategori,1077,dipetakan ke label baku
+bookings,(semua kolom),baris duplikat,23,dihapus (keep first)
+kalender,(semua kolom),baris duplikat,14,dihapus (keep first)
+booking_items,(semua kolom),baris duplikat,0,dihapus (keep first)
+bookings,tanggal_pengajuan/acara,tanggal pengajuan > tanggal acara,0,ditukar kembali + flag
+bookings,total_harga,nilai negatif,6,dijadikan positif (abs) + flag
+bookings,jumlah_undangan,nilai negatif / nol,15,"negatif -> abs, nol -> NaN (direkonstruksi pada 3.6)"
+bookings,no_hp,nomor tidak valid (jumlah digit salah),0,diubah NaN
+booking_items,harga_satuan,harga kosong pada item berharga,68,diisi dari ref_menu_harga
+booking_items,harga_satuan,harga berbeda dari price list,0,diberi flag
+booking_items,qty,qty kosong,218,diisi median qty item lain pada booking yang sama (semua item tamu qty-nya sama)
+booking_items,subtotal,subtotal tidak sama dengan qty x harga,64,dihitung ulang
+bookings,skema_pesanan,kosong,23,direkonstruksi dari jenis item pada booking_items
+bookings,paket_utama,kosong,34,direkonstruksi dari item paket utama
+bookings,total_harga,kosong / tidak cocok dengan rincian item + transport,47,diganti total hitung ulang dari booking_items
+bookings,jumlah_tamu_hadir,kosong / tidak sesuai qty item,106,"dihitung ulang dari qty item (bundling: nominal paket x 1,6)"
+bookings,total_pax_menu,kosong,133,tamu x pengali skema (3/2/1) atau jumlah komponen bundling
+bookings,dp_nominal,DP melebihi total harga,2,diubah NaN + flag
+bookings,flag_kurang_h7,pengajuan kurang dari H-7,47,diberi flag (tidak diubah/dihapus; menjadi temuan validasi)
+bookings,flag_durasi_gt4jam,durasi layanan > 4 jam,21,diberi flag (tidak diubah/dihapus; menjadi temuan validasi)
+bookings,flag_di_bawah_min_order,di bawah minimum order,0,diberi flag (tidak diubah/dihapus; menjadi temuan validasi)
+bookings,flag_kuota_melebihi,tanggal dengan booking aktif > 3 (pelanggaran kuota),24,diberi flag (tidak diubah/dihapus; menjadi temuan validasi)
+kalender,kuota_maks,kuota bukan 3 / teks bersatuan,23,dipaksa 3 sesuai aturan UMKM + flag
+kalender,jumlah_booking_aktif,tidak cocok dengan tabel booking,5,dihitung ulang dari bookings
+kalender,status_tanggal,status tidak sinkron dengan jumlah booking / catatan,14,"status ditentukan ulang: Ditutup bila ada catatan admin, Penuh bila aktif >= 3"
+bookings,jumlah_undangan,"outlier salah ketik (x100), kosong, atau tidak sesuai qty item",54,diganti estimasi dari jumlah tamu / faktor (flag_undangan_diperbaiki)
+bookings,jumlah_undangan,outlier statistik (IQR) sisa setelah koreksi,45,dipertahankan + flag (transaksi wajar)
+bookings,total_harga,outlier statistik (IQR) sisa setelah koreksi,39,dipertahankan + flag (transaksi wajar)
+bookings,harga_per_tamu,outlier statistik (IQR) sisa setelah koreksi,0,dipertahankan + flag (transaksi wajar)
+bookings,waktu_respon_jam,outlier statistik (IQR) sisa setelah koreksi,64,dipertahankan + flag (transaksi wajar)

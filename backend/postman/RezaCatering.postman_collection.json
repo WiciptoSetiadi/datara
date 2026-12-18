@@ -1,0 +1,2186 @@
+{
+  "info": {
+    "name": "Reza Catering Backend API - Full Test Collection",
+    "description": "Collection Postman dengan automated tests untuk seluruh endpoint backend Reza Catering.\n\nCara pakai:\n1. Jalankan backend (npm run dev) dengan database yang sudah dimigrasi dan di-seed.\n2. Import collection ini dan environment RezaCatering.postman_environment.json.\n3. Jalankan Collection Runner (urut dari atas ke bawah).\n\nCatatan:\n- Folder AI membutuhkan service AI Flask di AI_SERVICE_URL; jika AI tidak tersedia/mengembalikan error, test AI tetap lulus selama response error AI valid (success=false, code berawalan AI_).\n- Collection membuat user, booking, payment, service/menu/bundle/rule sementara lalu membatalkan booking dan menghapus data CRUD kembali.\n- Route /api/auth dibatasi 20 request / 15 menit; tunggu sebentar jika kena 429 pada run berulang.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "const d = new Date();",
+          "d.setUTCDate(d.getUTCDate() + 60);",
+          "pm.collectionVariables.set('event_date', d.toISOString().slice(0, 10));"
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "pm.test('Response is JSON', function () {",
+          "  pm.expect(pm.response.headers.get('Content-Type') || '').to.include('application/json');",
+          "});",
+          "pm.test('Response time is less than 15000ms', function () {",
+          "  pm.expect(pm.response.responseTime).to.be.below(15000);",
+          "});"
+        ]
+      }
+    }
+  ],
+  "variable": [
+    { "key": "base_url", "value": "http://localhost:5001/api" },
+    { "key": "admin_email", "value": "admin@rezacatering.com" },
+    { "key": "admin_password", "value": "AdminReza123!" },
+    { "key": "customer_password", "value": "Password123!" },
+    { "key": "customer_phone", "value": "08123450000" },
+    { "key": "customer_email", "value": "" },
+    { "key": "customer_access_token", "value": "" },
+    { "key": "customer_refresh_token", "value": "" },
+    { "key": "admin_access_token", "value": "" },
+    { "key": "event_date", "value": "" },
+    { "key": "joglo_service_id", "value": "" },
+    { "key": "joglo_category_id", "value": "" },
+    { "key": "joglo_category_slug", "value": "" },
+    { "key": "prasmanan_menu_id", "value": "" },
+    { "key": "prasmanan_menu_price", "value": "" },
+    { "key": "joglo_menu_id", "value": "" },
+    { "key": "bundle_id", "value": "" },
+    { "key": "booking_id", "value": "" },
+    { "key": "booking_code", "value": "" },
+    { "key": "payment_id", "value": "" },
+    { "key": "created_service_id", "value": "" },
+    { "key": "created_menu_id", "value": "" },
+    { "key": "created_bundle_id", "value": "" },
+    { "key": "created_rule_id", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "1. Health",
+      "item": [
+        {
+          "name": "GET Health",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Health payload valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.message).to.include('healthy');",
+                  "  pm.expect(json).to.have.property('timestamp');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/health",
+              "host": ["{{base_url}}"],
+              "path": ["health"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Auth",
+      "item": [
+        {
+          "name": "Register Customer",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const email = `postman_${Date.now()}@example.com`;",
+                  "pm.collectionVariables.set('customer_email', email);"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 201', () => pm.response.to.have.status(201));",
+                  "const json = pm.response.json();",
+                  "pm.test('Registration payload valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data.user.email).to.eql(pm.collectionVariables.get('customer_email'));",
+                  "  pm.expect(json.data.user.role).to.eql('customer');",
+                  "  pm.expect(json.data.access_token).to.be.a('string').and.not.empty;",
+                  "  pm.expect(json.data.refresh_token).to.be.a('string').and.not.empty;",
+                  "});",
+                  "if (json.data) {",
+                  "  pm.collectionVariables.set('customer_access_token', json.data.access_token);",
+                  "  pm.collectionVariables.set('customer_refresh_token', json.data.refresh_token);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Postman Tester\",\n  \"email\": \"{{customer_email}}\",\n  \"password\": \"{{customer_password}}\",\n  \"phone\": \"{{customer_phone}}\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/register",
+              "host": ["{{base_url}}"],
+              "path": ["auth", "register"]
+            }
+          }
+        },
+        {
+          "name": "Login Customer",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Customer login payload valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data.user.email).to.eql(pm.collectionVariables.get('customer_email'));",
+                  "  pm.expect(json.data.user.role).to.eql('customer');",
+                  "  pm.expect(json.data.access_token).to.be.a('string').and.not.empty;",
+                  "  pm.expect(json.data.refresh_token).to.be.a('string').and.not.empty;",
+                  "});",
+                  "if (json.data) {",
+                  "  pm.collectionVariables.set('customer_access_token', json.data.access_token);",
+                  "  pm.collectionVariables.set('customer_refresh_token', json.data.refresh_token);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{customer_email}}\",\n  \"password\": \"{{customer_password}}\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/login",
+              "host": ["{{base_url}}"],
+              "path": ["auth", "login"]
+            }
+          }
+        },
+        {
+          "name": "Refresh Token (Rotation)",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.collectionVariables.set('old_refresh_token', pm.collectionVariables.get('customer_refresh_token'));"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Tokens rotated', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data.access_token).to.be.a('string').and.not.empty;",
+                  "  pm.expect(json.data.refresh_token).to.be.a('string').and.not.empty;",
+                  "  pm.expect(json.data.refresh_token).to.not.eql(pm.collectionVariables.get('old_refresh_token'));",
+                  "});",
+                  "if (json.data) {",
+                  "  pm.collectionVariables.set('customer_access_token', json.data.access_token);",
+                  "  pm.collectionVariables.set('customer_refresh_token', json.data.refresh_token);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"refresh_token\": \"{{customer_refresh_token}}\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/refresh",
+              "host": ["{{base_url}}"],
+              "path": ["auth", "refresh"]
+            }
+          }
+        },
+        {
+          "name": "Login Admin",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Admin login payload valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data.user.role).to.eql('admin');",
+                  "  pm.expect(json.data.access_token).to.be.a('string').and.not.empty;",
+                  "});",
+                  "if (json.data) {",
+                  "  pm.collectionVariables.set('admin_access_token', json.data.access_token);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"{{admin_email}}\",\n  \"password\": \"{{admin_password}}\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/login",
+              "host": ["{{base_url}}"],
+              "path": ["auth", "login"]
+            }
+          }
+        },
+        {
+          "name": "Get Profile (Me)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Profile matches logged-in customer', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data.email).to.eql(pm.collectionVariables.get('customer_email'));",
+                  "  pm.expect(json.data.role).to.eql('customer');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [{ "key": "token", "value": "{{customer_access_token}}", "type": "string" }]
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/me",
+              "host": ["{{base_url}}"],
+              "path": ["auth", "me"]
+            }
+          }
+        },
+        {
+          "name": "Get Profile Without Token (401)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 401', () => pm.response.to.have.status(401));",
+                  "const json = pm.response.json();",
+                  "pm.test('Unauthorized response', () => pm.expect(json.success).to.eql(false));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/auth/me",
+              "host": ["{{base_url}}"],
+              "path": ["auth", "me"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. Public Catalog",
+      "item": [
+        {
+          "name": "GET Event Types",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Event types contain wedding & non_wedding', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data).to.be.an('array');",
+                  "  const codes = json.data.map((e) => e.code);",
+                  "  pm.expect(codes).to.include('wedding');",
+                  "  pm.expect(codes).to.include('non_wedding');",
+                  "  pm.expect(json.meta.pagination).to.be.an('object');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/catalog/event-types?page=1&limit=10",
+              "host": ["{{base_url}}"],
+              "path": ["catalog", "event-types"],
+              "query": [
+                { "key": "page", "value": "1" },
+                { "key": "limit", "value": "10" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET Services",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Services payload valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data).to.be.an('array').and.not.empty;",
+                  "  const joglo = json.data.find((s) => s.code === 'joglo');",
+                  "  const prasmanan = json.data.find((s) => s.code === 'prasmanan');",
+                  "  pm.expect(joglo).to.exist;",
+                  "  pm.expect(prasmanan).to.exist;",
+                  "  pm.expect(prasmanan.prices).to.be.an('array').and.not.empty;",
+                  "});",
+                  "if (json.data) {",
+                  "  const joglo = json.data.find((s) => s.code === 'joglo');",
+                  "  if (joglo) pm.collectionVariables.set('joglo_service_id', joglo.id);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/catalog/services?page=1&limit=10",
+              "host": ["{{base_url}}"],
+              "path": ["catalog", "services"],
+              "query": [
+                { "key": "page", "value": "1" },
+                { "key": "limit", "value": "10" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET Menus (capture IDs)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Menus payload valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data).to.be.an('array').and.not.empty;",
+                  "  pm.expect(json.meta.pagination).to.be.an('object');",
+                  "});",
+                  "let buffetMenu = null;",
+                  "let jogloMenu = null;",
+                  "if (json.data) {",
+                  "  buffetMenu = json.data.find((m) => m.service && m.service.service_type === 'buffet' && m.price_per_portion !== null);",
+                  "  jogloMenu = json.data.find((m) => m.service && m.service.service_type === 'joglo' && m.price_per_portion !== null);",
+                  "  pm.test('Available buffet and joglo menus', () => {",
+                  "    pm.expect(buffetMenu, 'buffet menu with price').to.exist;",
+                  "    pm.expect(jogloMenu, 'joglo menu with price').to.exist;",
+                  "  });",
+                  "  if (buffetMenu) {",
+                  "    pm.collectionVariables.set('prasmanan_menu_id', buffetMenu.id);",
+                  "    pm.collectionVariables.set('prasmanan_menu_price', Number(buffetMenu.price_per_portion));",
+                  "  }",
+                  "  if (jogloMenu) {",
+                  "    pm.collectionVariables.set('joglo_menu_id', jogloMenu.id);",
+                  "    pm.collectionVariables.set('joglo_category_id', jogloMenu.category_id);",
+                  "    pm.collectionVariables.set('joglo_category_slug', jogloMenu.category.slug);",
+                  "  }",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/catalog/menus?page=1&limit=100",
+              "host": ["{{base_url}}"],
+              "path": ["catalog", "menus"],
+              "query": [
+                { "key": "page", "value": "1" },
+                { "key": "limit", "value": "100" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET Menus Filtered (joglo)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Filtered menus match service & category', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data).to.be.an('array').and.not.empty;",
+                  "  const allMatch = json.data.every((m) =>",
+                  "    m.service && m.service.code === 'joglo' &&",
+                  "    m.category && m.category.slug === pm.collectionVariables.get('joglo_category_slug'));",
+                  "  pm.expect(allMatch).to.eql(true);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/catalog/menus?service_code=joglo&category_slug={{joglo_category_slug}}&page=1&limit=100",
+              "host": ["{{base_url}}"],
+              "path": ["catalog", "menus"],
+              "query": [
+                { "key": "service_code", "value": "joglo" },
+                { "key": "category_slug", "value": "{{joglo_category_slug}}" },
+                { "key": "page", "value": "1" },
+                { "key": "limit", "value": "100" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET Bundles",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Bundles payload valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data).to.be.an('array').and.not.empty;",
+                  "  json.data.forEach((b) => pm.expect(b.is_customizable).to.eql(false));",
+                  "});",
+                  "if (json.data) {",
+                  "  const eligible = json.data.find((b) => b.capacity_invitations >= 100);",
+                  "  pm.test('Bundle with capacity >= 100 exists', () => pm.expect(eligible).to.exist);",
+                  "  if (eligible) pm.collectionVariables.set('bundle_id', eligible.id);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/catalog/bundles?page=1&limit=10",
+              "host": ["{{base_url}}"],
+              "path": ["catalog", "bundles"],
+              "query": [
+                { "key": "page", "value": "1" },
+                { "key": "limit", "value": "10" }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. Pricing & Recommendation",
+      "item": [
+        {
+          "name": "POST Pricing Calculate (custom, valid)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Custom pricing payload valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data.event_summary.estimated_attendees).to.eql(160);",
+                  "  pm.expect(json.data.configuration_type).to.eql('custom');",
+                  "  pm.expect(json.data.items).to.be.an('array').with.lengthOf(2);",
+                  "  pm.expect(json.data.total_amount).to.be.a('number').and.above(0);",
+                  "  const subtotalSum = json.data.items.reduce((sum, i) => sum + Number(i.subtotal), 0);",
+                  "  pm.expect(json.data.total_amount).to.eql(subtotalSum);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"event_type\": \"wedding\",\n  \"invitation_quantity\": 100,\n  \"mode\": \"custom\",\n  \"items\": [\n    { \"menu_id\": {{prasmanan_menu_id}}, \"slot_index\": 1 },\n    { \"menu_id\": {{joglo_menu_id}}, \"slot_index\": 2 }\n  ]\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/pricing/calculate",
+              "host": ["{{base_url}}"],
+              "path": ["pricing", "calculate"]
+            }
+          }
+        },
+        {
+          "name": "POST Pricing Calculate (min invitations, 400)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 400', () => pm.response.to.have.status(400));",
+                  "const json = pm.response.json();",
+                  "pm.test('MIN_INVITATIONS_NOT_MET error', () => {",
+                  "  pm.expect(json.success).to.eql(false);",
+                  "  pm.expect(json.code).to.eql('MIN_INVITATIONS_NOT_MET');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"event_type\": \"wedding\",\n  \"invitation_quantity\": 99,\n  \"mode\": \"custom\",\n  \"items\": [{ \"menu_id\": {{prasmanan_menu_id}}, \"slot_index\": 1 }]\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/pricing/calculate",
+              "host": ["{{base_url}}"],
+              "path": ["pricing", "calculate"]
+            }
+          }
+        },
+        {
+          "name": "POST Pricing Calculate (bundle)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Bundle pricing payload valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data.configuration_type).to.eql('bundle');",
+                  "  pm.expect(String(json.data.bundle.id)).to.eql(String(pm.collectionVariables.get('bundle_id')));",
+                  "  pm.expect(json.data.total_amount).to.eql(Number(json.data.bundle.price));",
+                  "  pm.expect(json.data.items).to.be.an('array').with.lengthOf(1);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"event_type\": \"wedding\",\n  \"invitation_quantity\": 100,\n  \"mode\": \"bundle\",\n  \"bundle_id\": {{bundle_id}}\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/pricing/calculate",
+              "host": ["{{base_url}}"],
+              "path": ["pricing", "calculate"]
+            }
+          }
+        },
+        {
+          "name": "POST Recommendations",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Recommendations payload valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.event_summary.estimated_attendees).to.eql(160);",
+                  "  pm.expect(json.recommendations.within_budget).to.be.an('array');",
+                  "  pm.expect(json.recommendations.above_budget).to.be.an('array');",
+                  "  pm.expect(json.counts.within_budget).to.eql(json.recommendations.within_budget.length);",
+                  "  pm.expect(json.counts.above_budget).to.eql(json.recommendations.above_budget.length);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"event_type\": \"wedding\",\n  \"invitation_quantity\": 100,\n  \"budget\": 7000000,\n  \"service_preferences\": [\"buffet\", \"joglo\", \"bundle\"]\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/recommendations",
+              "host": ["{{base_url}}"],
+              "path": ["recommendations"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "5. Bookings & Payments",
+      "item": [
+        {
+          "name": "GET Availability By Date",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Availability payload valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data.date).to.eql(pm.collectionVariables.get('event_date'));",
+                  "  pm.expect(json.data.max_capacity).to.be.a('number');",
+                  "  pm.expect(json.data.is_available).to.be.a('boolean');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/bookings/availability?date={{event_date}}",
+              "host": ["{{base_url}}"],
+              "path": ["bookings", "availability"],
+              "query": [{ "key": "date", "value": "{{event_date}}" }]
+            }
+          }
+        },
+        {
+          "name": "GET Availability Range",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Availability range payload valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data.range).to.be.an('object');",
+                  "  pm.expect(json.data.booked_dates).to.be.an('array');",
+                  "  pm.expect(json.data.max_capacity_per_date).to.be.a('number');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/bookings/availability?start_date={{event_date}}&end_date={{event_date}}",
+              "host": ["{{base_url}}"],
+              "path": ["bookings", "availability"],
+              "query": [
+                { "key": "start_date", "value": "{{event_date}}" },
+                { "key": "end_date", "value": "{{event_date}}" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST Booking (price manipulation, 400)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 400', () => pm.response.to.have.status(400));",
+                  "const json = pm.response.json();",
+                  "pm.test('PRICE_MANIPULATION_DETECTED error', () => {",
+                  "  pm.expect(json.success).to.eql(false);",
+                  "  pm.expect(json.code).to.eql('PRICE_MANIPULATION_DETECTED');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "auth": {
+              "type": "bearer",
+              "bearer": [{ "key": "token", "value": "{{customer_access_token}}", "type": "string" }]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"event_type\": \"wedding\",\n  \"event_date\": \"{{event_date}}\",\n  \"event_time\": \"11:00 WIB\",\n  \"location\": \"Gedung Graha Saba\",\n  \"invitation_quantity\": 100,\n  \"budget\": 10000000,\n  \"configuration_type\": \"custom\",\n  \"items\": [{ \"menu_id\": {{prasmanan_menu_id}}, \"slot_index\": 1 }],\n  \"client_total_amount\": 1\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/bookings",
+              "host": ["{{base_url}}"],
+              "path": ["bookings"]
+            }
+          }
+        },
+        {
+          "name": "POST Booking (valid)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 201', () => pm.response.to.have.status(201));",
+                  "const json = pm.response.json();",
+                  "pm.test('Booking payload valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data.booking_code).to.be.a('string').and.not.empty;",
+                  "  pm.expect(json.data.status).to.eql('pending');",
+                  "  pm.expect(json.data.event_date).to.eql(pm.collectionVariables.get('event_date'));",
+                  "  const expectedTotal = Number(pm.collectionVariables.get('prasmanan_menu_price')) * 160;",
+                  "  pm.expect(Number(json.data.total_amount)).to.eql(expectedTotal);",
+                  "  pm.expect(json.data.items).to.be.an('array').with.lengthOf(1);",
+                  "});",
+                  "if (json.data) {",
+                  "  pm.collectionVariables.set('booking_id', json.data.id);",
+                  "  pm.collectionVariables.set('booking_code', json.data.booking_code);",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "auth": {
+              "type": "bearer",
+              "bearer": [{ "key": "token", "value": "{{customer_access_token}}", "type": "string" }]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"event_type\": \"wedding\",\n  \"event_date\": \"{{event_date}}\",\n  \"event_time\": \"11:00 WIB\",\n  \"location\": \"Gedung Graha Saba\",\n  \"invitation_quantity\": 100,\n  \"budget\": 10000000,\n  \"configuration_type\": \"custom\",\n  \"items\": [{ \"menu_id\": {{prasmanan_menu_id}}, \"slot_index\": 1 }],\n  \"notes\": \"Dibuat oleh Postman test\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/bookings",
+              "host": ["{{base_url}}"],
+              "path": ["bookings"]
+            }
+          }
+        },
+        {
+          "name": "GET My Bookings",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('My bookings contains created booking', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data).to.be.an('array').and.not.empty;",
+                  "  const found = json.data.some((b) => String(b.id) === String(pm.collectionVariables.get('booking_id')));",
+                  "  pm.expect(found).to.eql(true);",
+                  "  pm.expect(json.meta.pagination).to.be.an('object');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [{ "key": "token", "value": "{{customer_access_token}}", "type": "string" }]
+            },
+            "url": {
+              "raw": "{{base_url}}/my-bookings?page=1&limit=10",
+              "host": ["{{base_url}}"],
+              "path": ["my-bookings"],
+              "query": [
+                { "key": "page", "value": "1" },
+                { "key": "limit", "value": "10" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET Booking By ID",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Booking detail valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(String(json.data.id)).to.eql(String(pm.collectionVariables.get('booking_id')));",
+                  "  pm.expect(json.data.user.email).to.eql(pm.collectionVariables.get('customer_email'));",
+                  "  pm.expect(json.data.payments).to.be.an('array');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [{ "key": "token", "value": "{{customer_access_token}}", "type": "string" }]
+            },
+            "url": {
+              "raw": "{{base_url}}/bookings/{{booking_id}}",
+              "host": ["{{base_url}}"],
+              "path": ["bookings", "{{booking_id}}"]
+            }
+          }
+        },
+        {
+          "name": "POST Payment (below min DP, 400)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 400', () => pm.response.to.have.status(400));",
+                  "const json = pm.response.json();",
+                  "pm.test('MIN_DP_NOT_MET error', () => {",
+                  "  pm.expect(json.success).to.eql(false);",
+                  "  pm.expect(json.code).to.eql('MIN_DP_NOT_MET');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "auth": {
+              "type": "bearer",
+              "bearer": [{ "key": "token", "value": "{{customer_access_token}}", "type": "string" }]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"amount\": 500000,\n  \"payment_type\": \"dp\",\n  \"proof_url\": \"https://example.com/dp-proof.jpg\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/bookings/{{booking_id}}/payments",
+              "host": ["{{base_url}}"],
+              "path": ["bookings", "{{booking_id}}", "payments"]
+            }
+          }
+        },
+        {
+          "name": "POST Payment (valid DP)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 201', () => pm.response.to.have.status(201));",
+                  "const json = pm.response.json();",
+                  "pm.test('Payment payload valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data.verification_status).to.eql('pending');",
+                  "  pm.expect(Number(json.data.amount)).to.eql(1500000);",
+                  "});",
+                  "if (json.data) pm.collectionVariables.set('payment_id', json.data.id);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "auth": {
+              "type": "bearer",
+              "bearer": [{ "key": "token", "value": "{{customer_access_token}}", "type": "string" }]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"amount\": 1500000,\n  \"payment_type\": \"dp\",\n  \"proof_url\": \"https://example.com/dp-proof.jpg\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/bookings/{{booking_id}}/payments",
+              "host": ["{{base_url}}"],
+              "path": ["bookings", "{{booking_id}}", "payments"]
+            }
+          }
+        },
+        {
+          "name": "GET Track Booking (valid)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Tracking payload is sanitized', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data.booking_code).to.eql(pm.collectionVariables.get('booking_code'));",
+                  "  pm.expect(json.data.user.phone).to.include('*');",
+                  "  pm.expect(json.data.user).to.not.have.property('email');",
+                  "  json.data.payments.forEach((p) => pm.expect(p).to.not.have.property('proof_url'));",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/bookings/track?booking_code={{booking_code}}&phone={{customer_phone}}",
+              "host": ["{{base_url}}"],
+              "path": ["bookings", "track"],
+              "query": [
+                { "key": "booking_code", "value": "{{booking_code}}" },
+                { "key": "phone", "value": "{{customer_phone}}" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET Track Booking (wrong phone, 404)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 404', () => pm.response.to.have.status(404));",
+                  "const json = pm.response.json();",
+                  "pm.test('BOOKING_NOT_FOUND error', () => {",
+                  "  pm.expect(json.success).to.eql(false);",
+                  "  pm.expect(json.code).to.eql('BOOKING_NOT_FOUND');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/bookings/track?booking_code={{booking_code}}&phone=089999999999",
+              "host": ["{{base_url}}"],
+              "path": ["bookings", "track"],
+              "query": [
+                { "key": "booking_code", "value": "{{booking_code}}" },
+                { "key": "phone", "value": "089999999999" }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "6. Admin",
+      "auth": {
+        "type": "bearer",
+        "bearer": [{ "key": "token", "value": "{{admin_access_token}}", "type": "string" }]
+      },
+      "item": [
+        {
+          "name": "Admin Access With Customer Token (403)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 403', () => pm.response.to.have.status(403));",
+                  "const json = pm.response.json();",
+                  "pm.test('Forbidden response', () => pm.expect(json.success).to.eql(false));"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": [{ "key": "token", "value": "{{customer_access_token}}", "type": "string" }]
+            },
+            "url": {
+              "raw": "{{base_url}}/admin/dashboard",
+              "host": ["{{base_url}}"],
+              "path": ["admin", "dashboard"]
+            }
+          }
+        },
+        {
+          "name": "GET Admin Dashboard",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Dashboard payload valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data.bookings_by_status).to.be.an('object');",
+                  "  pm.expect(json.data.payments_by_status).to.be.an('object');",
+                  "  pm.expect(json.data.total_verified_revenue).to.be.a('number');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/admin/dashboard",
+              "host": ["{{base_url}}"],
+              "path": ["admin", "dashboard"]
+            }
+          }
+        },
+        {
+          "name": "GET Admin Bookings",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Admin bookings payload valid', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data).to.be.an('array');",
+                  "  pm.expect(json.meta.pagination).to.be.an('object');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/admin/bookings?page=1&limit=10",
+              "host": ["{{base_url}}"],
+              "path": ["admin", "bookings"],
+              "query": [
+                { "key": "page", "value": "1" },
+                { "key": "limit", "value": "10" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "PATCH Admin Booking Status -> confirmed",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Booking confirmed', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(String(json.data.id)).to.eql(String(pm.collectionVariables.get('booking_id')));",
+                  "  pm.expect(json.data.status).to.eql('confirmed');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"confirmed\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/admin/bookings/{{booking_id}}/status",
+              "host": ["{{base_url}}"],
+              "path": ["admin", "bookings", "{{booking_id}}", "status"]
+            }
+          }
+        },
+        {
+          "name": "GET Admin Payments (filtered)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Admin payments contains created payment', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data).to.be.an('array').and.not.empty;",
+                  "  const found = json.data.some((p) => String(p.id) === String(pm.collectionVariables.get('payment_id')));",
+                  "  pm.expect(found).to.eql(true);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/admin/payments?verification_status=pending&booking_id={{booking_id}}&page=1&limit=10",
+              "host": ["{{base_url}}"],
+              "path": ["admin", "payments"],
+              "query": [
+                { "key": "verification_status", "value": "pending" },
+                { "key": "booking_id", "value": "{{booking_id}}" },
+                { "key": "page", "value": "1" },
+                { "key": "limit", "value": "10" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "PATCH Admin Verify Payment",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Payment verified and summary updated', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data.payment.verification_status).to.eql('verified');",
+                  "  pm.expect(Number(json.data.booking_payment_summary.paid_amount)).to.eql(1500000);",
+                  "  pm.expect(json.data.booking_payment_summary.remaining_amount).to.be.at.least(0);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"verification_status\": \"verified\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/admin/payments/{{payment_id}}/verify",
+              "host": ["{{base_url}}"],
+              "path": ["admin", "payments", "{{payment_id}}", "verify"]
+            }
+          }
+        },
+        {
+          "name": "Admin Services CRUD",
+          "item": [
+            {
+              "name": "POST Admin Service",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 201', () => pm.response.to.have.status(201));",
+                      "const json = pm.response.json();",
+                      "pm.test('Service created', () => {",
+                      "  pm.expect(json.success).to.eql(true);",
+                      "  pm.expect(json.data.code).to.match(/^svc_pm_/);",
+                      "  pm.expect(json.data.is_active).to.eql(true);",
+                      "});",
+                      "if (json.data) pm.collectionVariables.set('created_service_id', json.data.id);"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [{ "key": "Content-Type", "value": "application/json" }],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"code\": \"svc_pm_{{$timestamp}}\",\n  \"name\": \"Layanan Postman Test\",\n  \"service_type\": \"joglo\",\n  \"description\": \"Dibuat oleh Postman test\"\n}",
+                  "options": { "raw": { "language": "json" } }
+                },
+                "url": {
+                  "raw": "{{base_url}}/admin/services",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "services"]
+                }
+              }
+            },
+            {
+              "name": "GET Admin Services",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                      "const json = pm.response.json();",
+                      "pm.test('Admin services contains created service', () => {",
+                      "  pm.expect(json.success).to.eql(true);",
+                      "  pm.expect(json.data).to.be.an('array');",
+                      "  const found = json.data.some((s) => String(s.id) === String(pm.collectionVariables.get('created_service_id')));",
+                      "  pm.expect(found).to.eql(true);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/admin/services?page=1&limit=100",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "services"],
+                  "query": [
+                    { "key": "page", "value": "1" },
+                    { "key": "limit", "value": "100" }
+                  ]
+                }
+              }
+            },
+            {
+              "name": "PATCH Admin Service",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                      "const json = pm.response.json();",
+                      "pm.test('Service updated', () => {",
+                      "  pm.expect(json.success).to.eql(true);",
+                      "  pm.expect(json.data.name).to.eql('Layanan Postman Test Updated');",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "PATCH",
+                "header": [{ "key": "Content-Type", "value": "application/json" }],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"name\": \"Layanan Postman Test Updated\"\n}",
+                  "options": { "raw": { "language": "json" } }
+                },
+                "url": {
+                  "raw": "{{base_url}}/admin/services/{{created_service_id}}",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "services", "{{created_service_id}}"]
+                }
+              }
+            },
+            {
+              "name": "DELETE Admin Service",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                      "const json = pm.response.json();",
+                      "pm.test('Service deleted', () => {",
+                      "  pm.expect(json.success).to.eql(true);",
+                      "  pm.expect(json.data.deleted).to.eql(true);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/admin/services/{{created_service_id}}",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "services", "{{created_service_id}}"]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Admin Menus CRUD",
+          "item": [
+            {
+              "name": "POST Admin Menu (with image_url)",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 201', () => pm.response.to.have.status(201));",
+                      "const json = pm.response.json();",
+                      "pm.test('Menu created with image_url', () => {",
+                      "  pm.expect(json.success).to.eql(true);",
+                      "  pm.expect(json.data.name).to.eql('Menu Postman Test');",
+                      "  pm.expect(json.data.image_url).to.eql('https://example.com/menu-postman.jpg');",
+                      "});",
+                      "if (json.data) pm.collectionVariables.set('created_menu_id', json.data.id);"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [{ "key": "Content-Type", "value": "application/json" }],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"service_id\": {{joglo_service_id}},\n  \"category_id\": {{joglo_category_id}},\n  \"name\": \"Menu Postman Test\",\n  \"price_per_portion\": 11000,\n  \"image_url\": \"https://example.com/menu-postman.jpg\"\n}",
+                  "options": { "raw": { "language": "json" } }
+                },
+                "url": {
+                  "raw": "{{base_url}}/admin/menus",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "menus"]
+                }
+              }
+            },
+            {
+              "name": "GET Admin Menus",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                      "const json = pm.response.json();",
+                      "pm.test('Admin menus contains created menu', () => {",
+                      "  pm.expect(json.success).to.eql(true);",
+                      "  pm.expect(json.data).to.be.an('array');",
+                      "  const found = json.data.some((m) => String(m.id) === String(pm.collectionVariables.get('created_menu_id')));",
+                      "  pm.expect(found).to.eql(true);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/admin/menus?page=1&limit=100",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "menus"],
+                  "query": [
+                    { "key": "page", "value": "1" },
+                    { "key": "limit", "value": "100" }
+                  ]
+                }
+              }
+            },
+            {
+              "name": "PATCH Admin Menu",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                      "const json = pm.response.json();",
+                      "pm.test('Menu updated', () => {",
+                      "  pm.expect(json.success).to.eql(true);",
+                      "  pm.expect(Number(json.data.price_per_portion)).to.eql(12000);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "PATCH",
+                "header": [{ "key": "Content-Type", "value": "application/json" }],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"price_per_portion\": 12000,\n  \"description\": \"Menu updated oleh Postman\"\n}",
+                  "options": { "raw": { "language": "json" } }
+                },
+                "url": {
+                  "raw": "{{base_url}}/admin/menus/{{created_menu_id}}",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "menus", "{{created_menu_id}}"]
+                }
+              }
+            },
+            {
+              "name": "DELETE Admin Menu",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                      "const json = pm.response.json();",
+                      "pm.test('Menu deleted', () => {",
+                      "  pm.expect(json.success).to.eql(true);",
+                      "  pm.expect(json.data.deleted).to.eql(true);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/admin/menus/{{created_menu_id}}",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "menus", "{{created_menu_id}}"]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Admin Bundles CRUD",
+          "item": [
+            {
+              "name": "POST Admin Bundle",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 201', () => pm.response.to.have.status(201));",
+                      "const json = pm.response.json();",
+                      "pm.test('Bundle created as fixed package', () => {",
+                      "  pm.expect(json.success).to.eql(true);",
+                      "  pm.expect(json.data.code).to.match(/^bnd_pm_/);",
+                      "  pm.expect(json.data.is_customizable).to.eql(false);",
+                      "});",
+                      "if (json.data) pm.collectionVariables.set('created_bundle_id', json.data.id);"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [{ "key": "Content-Type", "value": "application/json" }],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"code\": \"bnd_pm_{{$timestamp}}\",\n  \"name\": \"Bundling Postman Test\",\n  \"price\": 25000000,\n  \"capacity_invitations\": 350\n}",
+                  "options": { "raw": { "language": "json" } }
+                },
+                "url": {
+                  "raw": "{{base_url}}/admin/bundles",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "bundles"]
+                }
+              }
+            },
+            {
+              "name": "GET Admin Bundles",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                      "const json = pm.response.json();",
+                      "pm.test('Admin bundles contains created bundle', () => {",
+                      "  pm.expect(json.success).to.eql(true);",
+                      "  pm.expect(json.data).to.be.an('array');",
+                      "  const found = json.data.some((b) => String(b.id) === String(pm.collectionVariables.get('created_bundle_id')));",
+                      "  pm.expect(found).to.eql(true);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/admin/bundles?page=1&limit=100",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "bundles"],
+                  "query": [
+                    { "key": "page", "value": "1" },
+                    { "key": "limit", "value": "100" }
+                  ]
+                }
+              }
+            },
+            {
+              "name": "PATCH Admin Bundle",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                      "const json = pm.response.json();",
+                      "pm.test('Bundle updated and still non-customizable', () => {",
+                      "  pm.expect(json.success).to.eql(true);",
+                      "  pm.expect(Number(json.data.price)).to.eql(26000000);",
+                      "  pm.expect(json.data.is_customizable).to.eql(false);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "PATCH",
+                "header": [{ "key": "Content-Type", "value": "application/json" }],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"price\": 26000000\n}",
+                  "options": { "raw": { "language": "json" } }
+                },
+                "url": {
+                  "raw": "{{base_url}}/admin/bundles/{{created_bundle_id}}",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "bundles", "{{created_bundle_id}}"]
+                }
+              }
+            },
+            {
+              "name": "PATCH Admin Bundle (customizable, 400)",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 400', () => pm.response.to.have.status(400));",
+                      "const json = pm.response.json();",
+                      "pm.test('Bundle customization rejected', () => pm.expect(json.success).to.eql(false));"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "PATCH",
+                "header": [{ "key": "Content-Type", "value": "application/json" }],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"is_customizable\": true\n}",
+                  "options": { "raw": { "language": "json" } }
+                },
+                "url": {
+                  "raw": "{{base_url}}/admin/bundles/{{created_bundle_id}}",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "bundles", "{{created_bundle_id}}"]
+                }
+              }
+            },
+            {
+              "name": "DELETE Admin Bundle",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                      "const json = pm.response.json();",
+                      "pm.test('Bundle deleted', () => {",
+                      "  pm.expect(json.success).to.eql(true);",
+                      "  pm.expect(json.data.deleted).to.eql(true);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/admin/bundles/{{created_bundle_id}}",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "bundles", "{{created_bundle_id}}"]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "Admin Recommendation Rules CRUD",
+          "item": [
+            {
+              "name": "POST Admin Recommendation Rule",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 201', () => pm.response.to.have.status(201));",
+                      "const json = pm.response.json();",
+                      "pm.test('Rule created', () => {",
+                      "  pm.expect(json.success).to.eql(true);",
+                      "  pm.expect(json.data.code).to.match(/^rule_pm_/);",
+                      "  pm.expect(json.data.components_json).to.be.an('array').with.lengthOf(1);",
+                      "});",
+                      "if (json.data) pm.collectionVariables.set('created_rule_id', json.data.id);"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "POST",
+                "header": [{ "key": "Content-Type", "value": "application/json" }],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"code\": \"rule_pm_{{$timestamp}}\",\n  \"name\": \"Rule Postman Test\",\n  \"description\": \"Dibuat oleh Postman test\",\n  \"components_json\": [{ \"service_code\": \"joglo\", \"service_type\": \"joglo\", \"slots\": 2 }],\n  \"priority\": 10\n}",
+                  "options": { "raw": { "language": "json" } }
+                },
+                "url": {
+                  "raw": "{{base_url}}/admin/recommendation-rules",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "recommendation-rules"]
+                }
+              }
+            },
+            {
+              "name": "GET Admin Recommendation Rules",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                      "const json = pm.response.json();",
+                      "pm.test('Rules list contains created rule', () => {",
+                      "  pm.expect(json.success).to.eql(true);",
+                      "  pm.expect(json.data).to.be.an('array');",
+                      "  const found = json.data.some((r) => String(r.id) === String(pm.collectionVariables.get('created_rule_id')));",
+                      "  pm.expect(found).to.eql(true);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/admin/recommendation-rules?page=1&limit=100",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "recommendation-rules"],
+                  "query": [
+                    { "key": "page", "value": "1" },
+                    { "key": "limit", "value": "100" }
+                  ]
+                }
+              }
+            },
+            {
+              "name": "PATCH Admin Recommendation Rule",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                      "const json = pm.response.json();",
+                      "pm.test('Rule updated', () => {",
+                      "  pm.expect(json.success).to.eql(true);",
+                      "  pm.expect(json.data.name).to.eql('Rule Postman Test Updated');",
+                      "  pm.expect(json.data.priority).to.eql(11);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "PATCH",
+                "header": [{ "key": "Content-Type", "value": "application/json" }],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"name\": \"Rule Postman Test Updated\",\n  \"priority\": 11\n}",
+                  "options": { "raw": { "language": "json" } }
+                },
+                "url": {
+                  "raw": "{{base_url}}/admin/recommendation-rules/{{created_rule_id}}",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "recommendation-rules", "{{created_rule_id}}"]
+                }
+              }
+            },
+            {
+              "name": "DELETE Admin Recommendation Rule",
+              "event": [
+                {
+                  "listen": "test",
+                  "script": {
+                    "type": "text/javascript",
+                    "exec": [
+                      "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                      "const json = pm.response.json();",
+                      "pm.test('Rule deleted', () => {",
+                      "  pm.expect(json.success).to.eql(true);",
+                      "  pm.expect(json.data.deleted).to.eql(true);",
+                      "});"
+                    ]
+                  }
+                }
+              ],
+              "request": {
+                "method": "DELETE",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/admin/recommendation-rules/{{created_rule_id}}",
+                  "host": ["{{base_url}}"],
+                  "path": ["admin", "recommendation-rules", "{{created_rule_id}}"]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "PATCH Admin Booking Status -> cancelled (cleanup)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Booking cancelled', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data.status).to.eql('cancelled');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"cancelled\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/admin/bookings/{{booking_id}}/status",
+              "host": ["{{base_url}}"],
+              "path": ["admin", "bookings", "{{booking_id}}", "status"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "7. Auth Cleanup",
+      "item": [
+        {
+          "name": "Logout Customer",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 200', () => pm.response.to.have.status(200));",
+                  "const json = pm.response.json();",
+                  "pm.test('Logged out', () => {",
+                  "  pm.expect(json.success).to.eql(true);",
+                  "  pm.expect(json.data.logged_out).to.eql(true);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"refresh_token\": \"{{customer_refresh_token}}\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/logout",
+              "host": ["{{base_url}}"],
+              "path": ["auth", "logout"]
+            }
+          }
+        },
+        {
+          "name": "Refresh Token After Logout (401)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Status 401', () => pm.response.to.have.status(401));",
+                  "const json = pm.response.json();",
+                  "pm.test('Refresh token revoked', () => {",
+                  "  pm.expect(json.success).to.eql(false);",
+                  "  pm.expect(json.code).to.eql('REFRESH_TOKEN_REVOKED');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"refresh_token\": \"{{customer_refresh_token}}\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/auth/refresh",
+              "host": ["{{base_url}}"],
+              "path": ["auth", "refresh"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "8. AI Service Bridge",
+      "item": [
+        {
+          "name": "GET AI Health",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const allowed = [200, 500, 502, 503];",
+                  "pm.test('Status 200 (AI up) or AI error', () => pm.expect(allowed).to.include(pm.response.code));",
+                  "const json = pm.response.json();",
+                  "if (pm.response.code === 200) {",
+                  "  pm.test('AI health payload valid', () => {",
+                  "    pm.expect(json.success).to.eql(true);",
+                  "    pm.expect(json.data).to.be.an('object');",
+                  "  });",
+                  "} else {",
+                  "  pm.test('AI error response valid', () => {",
+                  "    pm.expect(json.success).to.eql(false);",
+                  "    pm.expect(json.code).to.match(/^AI_/);",
+                  "  });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/ai/health",
+              "host": ["{{base_url}}"],
+              "path": ["ai", "health"]
+            }
+          }
+        },
+        {
+          "name": "GET AI Katalog",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const allowed = [200, 400, 500, 502, 503];",
+                  "pm.test('Status 200 (AI up) or AI error', () => pm.expect(allowed).to.include(pm.response.code));",
+                  "const json = pm.response.json();",
+                  "if (pm.response.code === 200) {",
+                  "  pm.test('AI catalog payload valid', () => {",
+                  "    pm.expect(json.success).to.eql(true);",
+                  "    pm.expect(json.data).to.be.an('array');",
+                  "    pm.expect(json.meta.total).to.be.a('number');",
+                  "  });",
+                  "} else {",
+                  "  pm.test('AI error response valid', () => {",
+                  "    pm.expect(json.success).to.eql(false);",
+                  "    pm.expect(json.code).to.match(/^AI_/);",
+                  "  });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/ai/katalog?q=batagor&kelompok=Menu%20Joglo&limit=5",
+              "host": ["{{base_url}}"],
+              "path": ["ai", "katalog"],
+              "query": [
+                { "key": "q", "value": "batagor" },
+                { "key": "kelompok", "value": "Menu Joglo" },
+                { "key": "limit", "value": "5" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST AI Recommendations",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const allowed = [200, 400, 500, 502, 503];",
+                  "pm.test('Status 200 (AI up) or AI error', () => pm.expect(allowed).to.include(pm.response.code));",
+                  "const json = pm.response.json();",
+                  "if (pm.response.code === 200) {",
+                  "  pm.test('AI recommendation payload valid', () => {",
+                  "    pm.expect(json.success).to.eql(true);",
+                  "    pm.expect(json.session_recommendations).to.be.an('array');",
+                  "    pm.expect(json.similar_items).to.be.an('array');",
+                  "    pm.expect(json.frequently_ordered_together).to.be.an('array');",
+                  "  });",
+                  "} else {",
+                  "  pm.test('AI error response valid', () => {",
+                  "    pm.expect(json.success).to.eql(false);",
+                  "    pm.expect(json.code).to.match(/^AI_/);",
+                  "  });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"clicked_items\": [\"Batagor\"],\n  \"top_k\": 5\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/ai/recommendations",
+              "host": ["{{base_url}}"],
+              "path": ["ai", "recommendations"]
+            }
+          }
+        },
+        {
+          "name": "GET AI Recommendations (query)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const allowed = [200, 400, 500, 502, 503];",
+                  "pm.test('Status 200 (AI up) or AI error', () => pm.expect(allowed).to.include(pm.response.code));",
+                  "const json = pm.response.json();",
+                  "if (pm.response.code === 200) {",
+                  "  pm.test('AI query recommendation payload valid', () => {",
+                  "    pm.expect(json.success).to.eql(true);",
+                  "    pm.expect(json.similar_items).to.be.an('array');",
+                  "  });",
+                  "} else {",
+                  "  pm.test('AI error response valid', () => {",
+                  "    pm.expect(json.success).to.eql(false);",
+                  "    pm.expect(json.code).to.match(/^AI_/);",
+                  "  });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/ai/recommendations?clicked_items=Batagor&top_k=5",
+              "host": ["{{base_url}}"],
+              "path": ["ai", "recommendations"],
+              "query": [
+                { "key": "clicked_items", "value": "Batagor" },
+                { "key": "top_k", "value": "5" }
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST AI Chat",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const allowed = [200, 400, 500, 502, 503];",
+                  "pm.test('Status 200 (AI up) or AI error', () => pm.expect(allowed).to.include(pm.response.code));",
+                  "const json = pm.response.json();",
+                  "if (pm.response.code === 200) {",
+                  "  pm.test('AI chat payload valid', () => {",
+                  "    pm.expect(json.success).to.eql(true);",
+                  "    pm.expect(json.data.reply).to.be.a('string').and.not.empty;",
+                  "    pm.expect(json.data.sources).to.be.an('array');",
+                  "  });",
+                  "} else {",
+                  "  pm.test('AI error response valid', () => {",
+                  "    pm.expect(json.success).to.eql(false);",
+                  "    pm.expect(json.code).to.match(/^AI_/);",
+                  "  });",
+                  "}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"Berapa harga Paket Ekonomis 2 dan minimal pesannya?\",\n  \"history\": [],\n  \"clicked_items\": [\"Batagor\"]\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/ai/chat",
+              "host": ["{{base_url}}"],
+              "path": ["ai", "chat"]
+            }
+          }
+        },
+        {
+          "name": "POST AI Chat (invalid message)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const allowed = [400, 500, 502, 503];",
+                  "pm.test('Status 400 (AI up) or AI error', () => pm.expect(allowed).to.include(pm.response.code));",
+                  "const json = pm.response.json();",
+                  "pm.test('AI validation/error response valid', () => {",
+                  "  pm.expect(json.success).to.eql(false);",
+                  "  pm.expect(json.code).to.match(/^AI_/);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"\"\n}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": {
+              "raw": "{{base_url}}/ai/chat",
+              "host": ["{{base_url}}"],
+              "path": ["ai", "chat"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

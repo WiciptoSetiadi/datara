@@ -1,0 +1,25 @@
+﻿pemeriksaan,status,rincian
+Baris bookings mentah -> bersih,INFO,940 -> 917 (selisih 23; harus sama dengan jumlah duplikat di laporan_cleaning.csv)
+booking_id unik,LULUS,
+Tanggal kalender unik,LULUS,
+Item tanpa booking induk = 0,LULUS,0 item
+status_booking hanya 3 kategori baku dan tidak kosong,LULUS,
+total_harga cocok dengan rincian item + transport,LULUS,0 selisih dari 913 booking yang bisa direkonsiliasi
+total_harga tidak negatif atau nol,LULUS,
+jumlah_undangan antara 1 dan 1.500,LULUS,
+jumlah_booking_aktif kalender = hitung ulang dari bookings,LULUS,0 tanggal berbeda
+Semua tanggal acara booking aktif ada di kalender,LULUS,0 tanggal tidak ada
+Tidak ada tanggal melebihi kuota 3 booking aktif,LULUS,
+lead_time_hari = tanggal_acara - tanggal_pengajuan,LULUS,
+tanggal_pengajuan <= tanggal_acara,LULUS,0 baris
+Tanggal pengajuan tidak melewati tanggal data,LULUS,tidak ada anomali
+bookings_clean: CSV = XLSX (jumlah baris dan total nilai),LULUS,
+Angka laporan: Porsi pengajuan Sabtu-Minggu (%),LULUS,laporan 59.5 vs hitung ulang 59.47
+Angka laporan: Tanggal Sabtu berstatus Penuh (%),LULUS,laporan 48.8 vs hitung ulang 48.81
+Angka laporan: Jumlah penolakan karena kuota/tutup,LULUS,laporan 127 vs hitung ulang 127.00
+Angka laporan: Porsi dari seluruh penolakan (%),LULUS,laporan 47.9 vs hitung ulang 47.92
+Angka laporan: Nilai pesanan hilang (juta Rp),LULUS,laporan 957.5 vs hitung ulang 957.54
+"Angka laporan: Ditolak/dibatalkan, pengajuan < H-7 (%)",LULUS,laporan 70.2 vs hitung ulang 70.21
+"Angka laporan: Ditolak/dibatalkan, pengajuan >= H-7 (%)",LULUS,laporan 26.8 vs hitung ulang 26.80
+Angka laporan: Median waktu respon (jam),LULUS,laporan 3.8 vs hitung ulang 3.80
+Angka laporan: Direspons dalam 24 jam (%),LULUS,laporan 97.8 vs hitung ulang 97.80

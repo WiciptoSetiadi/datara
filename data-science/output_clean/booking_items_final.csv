@@ -1,0 +1,1343 @@
+﻿booking_id,skema_pembelian,nama_item,nama_menu,qty,harga_satuan,subtotal,label_data
+BK-2024-0001,Prasmanan + Joglo,Paket Spesial 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Rica-Rica, Ikan Dori/Kakap Ala Meuniere, Krengsengan Daging, Es Teller",432,35000,15120000,SIMULASI
+BK-2024-0001,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Semanggi",432,20000,8640000,SIMULASI
+BK-2024-0002,Nasi Box,Paket Sederhana,-,120,26000,3120000,SIMULASI
+BK-2024-0003,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Kebuli, Ayam Canton, Es Melon Kelapa Muda",336,29000,9744000,SIMULASI
+BK-2024-0003,Prasmanan + Joglo,Menu Joglo,Lontong Kikil,336,13000,4368000,SIMULASI
+BK-2024-0004,Menu Tradisional,Paket Istimewa,-,170,35000,5950000,SIMULASI
+BK-2024-0005,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Woku-woku, Ikan Dori/Kakap Rica-Rica, Es Teller",248,32000,7936000,SIMULASI
+BK-2024-0005,Prasmanan + Joglo,Menu Joglo,Dimsum,248,15000,3720000,SIMULASI
+BK-2024-0005,Prasmanan + Joglo,Nasi Tumpeng 40 Orang,Nasi Tumpeng,1,1200000,1200000,SIMULASI
+BK-2024-0006,Menu Tradisional,Paket Istimewa,-,410,35000,14350000,SIMULASI
+BK-2024-0007,Prasmanan Saja,Paket Spesial 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Seafood, Rolade Ayam, Ikan Dori/Kakap Asam Manis, Rendang Daging, Es Manado, Gado-Gado",152,41000,6232000,SIMULASI
+BK-2024-0008,Snack Box,Snack Box,"Sosis Solo, Zupa Zupa",180,11000,1980000,SIMULASI
+BK-2024-0009,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Jamur Ayam, Nasi Goreng Hongkong, Ayam Goreng Saus Thailand, Es Melon Kelapa Muda",152,29000,4408000,SIMULASI
+BK-2024-0009,Prasmanan + Joglo,Menu Joglo,Lontong Sate,152,10000,1520000,SIMULASI
+BK-2024-0010,Snack Box,Snack Box,"Donat Full Coklat, Bombo, Pie Red Velvet",130,13500,1755000,SIMULASI
+BK-2025-0011,Nasi Box,Paket Sederhana,-,160,26000,4160000,SIMULASI
+BK-2024-0012,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Kecap, Es Melon Kelapa Muda",256,29000,7424000,SIMULASI
+BK-2024-0012,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Jajan Madura",256,17000,4352000,SIMULASI
+BK-2024-0013,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Garang Asem, Es Puter",848,29000,24592000,SIMULASI
+BK-2024-0013,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Pempek Palembang",848,20000,16960000,SIMULASI
+BK-2024-0014,Snack Box,Snack Box,"Pie Buah Vla, Burger Mini",210,11500,2415000,SIMULASI
+BK-2024-0015,Nasi Box,Paket Sederhana,-,300,26000,7800000,SIMULASI
+BK-2024-0016,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Rolade Ayam, Ikan Dori/Kakap Acar Kuning, Es Teller",224,32000,7168000,SIMULASI
+BK-2024-0016,Prasmanan + Joglo,Menu Joglo,"Batagor, Bakso",224,20000,4480000,SIMULASI
+BK-2024-0017,Snack Box,Snack Box,"Pie Buah Vla, Roti Pisang, Mac Brulee Cheese",210,13500,2835000,SIMULASI
+BK-2024-0018,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Jamur Brokoli, Nasi Kuning, Ayam Goreng Saus Inggris, Es Oyen",608,29000,17632000,SIMULASI
+BK-2024-0018,Prasmanan + Joglo,Menu Joglo,Crepes,608,10000,6080000,SIMULASI
+BK-2024-0019,Wedding Package,Paket 15 Juta A,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Kuning, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Dabu-dabu, Es Melon Kelapa Muda, Lontong Sate, Pempek Palembang, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2024-0020,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Merah, Cap Cay Goreng, Nasi Goreng Seafood, Ayam Goreng Saus Thailand, Es Campur",272,29000,7888000,SIMULASI
+BK-2024-0020,Prasmanan + Joglo,Menu Joglo,"Rujak Cingur, Kebab",272,23000,6256000,SIMULASI
+BK-2024-0021,Snack Box,Snack Box,"Brownies Lumer Cream Cheese, Brownies Lumer, Puding Coklat Fruits",140,15500,2170000,SIMULASI
+BK-2024-0022,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Jamur+Puyuh, Cah Jamur Brokoli, Nasi Goreng Seafood, Rolade Ayam, Es Melon Kelapa Muda",208,29000,6032000,SIMULASI
+BK-2024-0022,Prasmanan + Joglo,Menu Joglo,"Tahu Campur, Bakso",208,23000,4784000,SIMULASI
+BK-2025-0023,Snack Box,Snack Box,"Burger Mini, Quiche Lorraine",230,12000,2760000,SIMULASI
+BK-2025-0024,Snack Box,Snack Box,"Donat Cheese, Puding Duck 3D",220,10000,2200000,SIMULASI
+BK-2025-0025,Snack Box,Snack Box,"Roti Keju Coklat, Puding Coklat Fruits",110,9000,990000,SIMULASI
+BK-2025-0026,Nasi Box,Paket Sederhana,-,310,26000,8060000,SIMULASI
+BK-2025-0027,Nasi Box,Paket Sederhana,-,170,26000,4420000,SIMULASI
+BK-2025-0028,Snack Box,Snack Box,"Eclairs Pie, Nogosari",110,9500,1045000,SIMULASI
+BK-2024-0029,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Makaroni, Cap Cay Goreng, Nasi Goreng Ikan Asin, Rolade Ayam, Ikan Dori/Kakap Asam Manis, Es Manado",416,32000,13312000,SIMULASI
+BK-2024-0029,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Jajan Madura",416,17000,7072000,SIMULASI
+BK-2024-0029,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2024-0030,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Jamur Brokoli, Nasi Goreng Hongkong, Ayam Woku-woku, Es Teller",288,29000,8352000,SIMULASI
+BK-2024-0030,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Batagor",288,20000,5760000,SIMULASI
+BK-2024-0030,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2024-0030,Prasmanan + Joglo,Nasi Tumpeng 40 Orang,Nasi Tumpeng,1,1200000,1200000,SIMULASI
+BK-2024-0031,Wedding Package,Paket 20 Juta B,"Sup Jamur+Puyuh, Cap Cay Goreng, Nasi Kuning, Ayam Goreng Saus Inggris, Es Manado, Gado-Gado Joglo, Crepes, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2024-0032,Prasmanan + Joglo,Paket Spesial 1,"Sup Ayam, Cah Tofu, Nasi Goreng Hongkong, Rolade Ayam, Ikan Dori/Kakap Asam Manis, Semur Daging, Es Manado",208,35000,7280000,SIMULASI
+BK-2024-0032,Prasmanan + Joglo,Menu Joglo,Soto Daging,208,13000,2704000,SIMULASI
+BK-2024-0033,Snack Box,Snack Box,"Burger Mini, Pie Cheese, Sosis Solo",150,15500,2325000,SIMULASI
+BK-2024-0034,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Asparagus, Cah Sosis Jagung Muda, Nasi Goreng Jawa, Ayam Bakar, Ikan Dori/Kakap Rica-Rica, Es Teller",320,32000,10240000,SIMULASI
+BK-2024-0034,Prasmanan + Joglo,Menu Joglo,Semanggi,320,10000,3200000,SIMULASI
+BK-2024-0035,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Kebuli, Ayam Goreng Laos, Es Manado",240,29000,6960000,SIMULASI
+BK-2024-0035,Prasmanan + Joglo,Menu Joglo,Lontong Sate,240,10000,2400000,SIMULASI
+BK-2024-0036,Nasi Box,Paket Spesial,-,240,28000,6720000,SIMULASI
+BK-2024-0037,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Kebuli, Ayam Goreng Laos, Asam Asam Dori/Kakap, Rendang Daging, Es Melon Kelapa Muda",304,35000,10640000,SIMULASI
+BK-2024-0037,Prasmanan + Joglo,Menu Joglo,"Crepes, Gado-Gado Joglo",304,20000,6080000,SIMULASI
+BK-2025-0038,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Kangkung Udang, Nasi Goreng Hongkong, Ayam Woku-woku, Ikan Dori/Kakap Acar Kuning, Macam-Macam Puding",168,32000,5376000,SIMULASI
+BK-2025-0038,Prasmanan + Joglo,Menu Joglo,Batagor,168,10000,1680000,SIMULASI
+BK-2024-0039,Nasi Box,Paket Spesial,-,120,28000,3360000,SIMULASI
+BK-2024-0040,Nasi Box,Paket Hemat,-,100,25000,2500000,SIMULASI
+BK-2025-0041,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cah Kangkung Udang, Nasi Goreng Jawa, Rolade Ayam, Ikan Dori/Kakap Saus Bangkok, Es Buah",240,32000,7680000,SIMULASI
+BK-2025-0042,Nasi Box,Paket Sederhana,-,100,26000,2600000,SIMULASI
+BK-2025-0043,Nasi Box,Paket Spesial,-,100,28000,2800000,SIMULASI
+BK-2024-0044,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Tofu, Nasi Goreng Oriental, Koloke, Es Buah",288,29000,8352000,SIMULASI
+BK-2024-0044,Prasmanan + Joglo,Menu Joglo,Bakso,288,10000,2880000,SIMULASI
+BK-2025-0045,Nasi Box,Paket Hemat,-,100,25000,2500000,SIMULASI
+BK-2024-0046,Nasi Box,Paket Hemat,-,130,25000,3250000,SIMULASI
+BK-2025-0047,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Kuning, Koloke, Ikan Dori/Kakap Sambal Matah, Es Puter",240,32000,7680000,SIMULASI
+BK-2025-0047,Prasmanan + Joglo,Menu Joglo,"Rujak Cingur, Batagor",240,23000,5520000,SIMULASI
+BK-2025-0048,Nasi Box,Paket Spesial,-,260,28000,7280000,SIMULASI
+BK-2025-0049,Nasi Box,Paket Sederhana,-,130,26000,3380000,SIMULASI
+BK-2024-0050,Nasi Box,Paket Hemat,-,220,25000,5500000,SIMULASI
+BK-2025-0051,Prasmanan + Joglo,Paket Spesial 1,"Sup Juanlo, Cap Cay Goreng, Nasi Goreng Jawa, Ayam Goreng Saus Inggris, Fu Yung Hai, Rendang Daging, Es Buah",152,35000,5320000,SIMULASI
+BK-2025-0051,Prasmanan + Joglo,Menu Joglo,Siomay,152,10000,1520000,SIMULASI
+BK-2025-0052,Snack Box,Snack Box,"Quiche Lorraine, Rotiboy, Bolu Pelangi",160,13000,2080000,SIMULASI
+BK-2025-0053,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Jamur Ayam, Nasi Goreng Oriental, Ayam Woku-woku, Es Manado",152,29000,4408000,SIMULASI
+BK-2025-0053,Prasmanan + Joglo,Menu Joglo,Lontong Sate,152,10000,1520000,SIMULASI
+BK-2025-0053,Prasmanan + Joglo,Nasi Tumpeng 40 Orang,Nasi Tumpeng,1,1200000,1200000,SIMULASI
+BK-2025-0054,Prasmanan Saja,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Kangkung Udang, Nasi Goreng Oriental, Koloke, Es Orange Nata De Coco",152,29000,4408000,SIMULASI
+BK-2025-0055,Nasi Box,Paket Istimewa,-,200,30000,6000000,SIMULASI
+BK-2024-0056,Snack Box,Snack Box,"Lapis Kukus, Klappert Tart, Brownies Lumer Cream Cheese",260,15500,4030000,SIMULASI
+BK-2025-0057,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Asparagus, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Katsu, Es Teller",224,29000,6496000,SIMULASI
+BK-2025-0057,Prasmanan + Joglo,Menu Joglo,Kebab,224,10000,2240000,SIMULASI
+BK-2025-0058,Snack Box,Snack Box,"Kue Lumpur, Sosis Solo, Puding Caramel Fruit",210,14000,2940000,SIMULASI
+BK-2025-0059,Prasmanan Saja,Paket Ekonomis 1,"Sup Kimlo, Cah Jamur Brokoli, Nasi Kuning, Ayam Goreng Saus Inggris, Es Teller",152,29000,4408000,SIMULASI
+BK-2025-0060,Menu Tradisional,Paket Ekonomi,-,180,29000,5220000,SIMULASI
+BK-2025-0061,Prasmanan Saja,Paket Spesial 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Kebuli, Rolade Ayam, Bandeng Presto, Rendang Daging, Es Oyen",224,35000,7840000,SIMULASI
+BK-2025-0061,Prasmanan Saja,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2025-0062,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Kalasan, Es Melon Kelapa Muda",256,29000,7424000,SIMULASI
+BK-2025-0062,Prasmanan + Joglo,Menu Joglo,"Crepes, Gado-Gado Joglo",256,20000,5120000,SIMULASI
+BK-2024-0063,Wedding Package,Paket 40 Juta B,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Pesmol, Sate Daging, Es Buah, Takoyaki, Pempek Palembang, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2024-0064,Nasi Box,Paket Spesial,-,260,28000,7280000,SIMULASI
+BK-2025-0065,Prasmanan + Joglo,Paket Spesial 1,"Sup Merah, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Koloke, Ikan Dori/Kakap Asam Manis, Semur Daging, Es Manado",432,35000,15120000,SIMULASI
+BK-2025-0065,Prasmanan + Joglo,Menu Joglo,Semanggi,432,10000,4320000,SIMULASI
+BK-2024-0066,Nasi Box,Paket Hemat,-,100,25000,2500000,SIMULASI
+BK-2025-0067,Prasmanan + Joglo,Paket Spesial 2,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Ikan Asin, Ayam Kecap, Ikan Dori/Kakap Asam Manis, Steak Lidah, Es Puter, Gado-Gado",688,41000,28208000,SIMULASI
+BK-2025-0067,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,688,10000,6880000,SIMULASI
+BK-2025-0068,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cah Tofu, Nasi Biryani, Ayam Goreng Tepung, Ikan Dori/Kakap Asam Manis, Rendang Daging, Es Campur",176,35000,6160000,SIMULASI
+BK-2025-0068,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Bakso",176,20000,3520000,SIMULASI
+BK-2025-0069,Wedding Package,Paket 40 Juta A,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Kremes, Ikan Dori/Kakap Dabu-dabu, Es Melon Kelapa Muda, Crepes, Bakso, Dimsum, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2025-0070,Nasi Box,Paket Hemat,-,150,25000,3750000,SIMULASI
+BK-2025-0071,Nasi Box,Paket Sederhana,-,290,26000,7540000,SIMULASI
+BK-2025-0072,Snack Box,Snack Box,"Mac Schotel, Bolu Pandan, Pastel Tutup",100,14000,1400000,SIMULASI
+BK-2025-0073,Prasmanan Saja,Paket Ekonomis 1,"Sup Makaroni, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Goreng Saus Thailand, Es Melon Kelapa Muda",168,29000,4872000,SIMULASI
+BK-2024-0074,Nasi Box,Paket Istimewa,-,100,30000,3000000,SIMULASI
+BK-2025-0075,Wedding Package,Paket 40 Juta B,"Sup Kimlo, Cap Cay Goreng, Nasi Biryani, Ayam Goreng Tepung, Asam Asam Dori/Kakap, Rendang Daging, Es Melon Kelapa Muda, Bakso, Siomay, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2025-0076,Prasmanan + Joglo,Paket Spesial 2,"Sup Makaroni, Cah Sosis Jagung Muda, Nasi Goreng Jawa, Koloke, Ikan Dori/Kakap Asam Manis, Rendang Daging, Es Buah, Asinan Jakarta",480,41000,19680000,SIMULASI
+BK-2025-0076,Prasmanan + Joglo,Menu Joglo,"Crepes, Martabak",480,17000,8160000,SIMULASI
+BK-2025-0076,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2025-0077,Menu Tradisional,Paket Istimewa,-,240,35000,8400000,SIMULASI
+BK-2025-0078,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Merah, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Woku-woku, Ikan Dori/Kakap Dabu-dabu, Es Dawet",152,32000,4864000,SIMULASI
+BK-2025-0078,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,152,10000,1520000,SIMULASI
+BK-2025-0079,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Biryani, Koloke, Ikan Dori/Kakap Asam Manis, Es Manado",200,32000,6400000,SIMULASI
+BK-2025-0079,Prasmanan + Joglo,Menu Joglo,Siomay,200,10000,2000000,SIMULASI
+BK-2025-0080,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cah Jagung Muda Ayam, Nasi Goreng Hongkong, Ayam Lada Hitam, Pesmol, Es Melon Kelapa Muda",160,32000,5120000,SIMULASI
+BK-2025-0081,Nasi Box,Paket Sederhana,-,120,26000,3120000,SIMULASI
+BK-2024-0082,Nasi Box,Paket Spesial,-,130,28000,3640000,SIMULASI
+BK-2024-0083,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Lada Hitam, Ikan Dori/Kakap Asam Manis, Es Orange Nata De Coco",208,32000,6656000,SIMULASI
+BK-2024-0083,Prasmanan + Joglo,Menu Joglo,Jajan Madura,208,7000,1456000,SIMULASI
+BK-2025-0084,Snack Box,Snack Box,"Zupa Zupa, Quiche Lorraine, Bolu Pelangi",420,16000,6720000,SIMULASI
+BK-2025-0085,Prasmanan Saja,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Es Melon Kelapa Muda",176,29000,5104000,SIMULASI
+BK-2025-0086,Nasi Box,Paket Hemat,-,170,25000,4250000,SIMULASI
+BK-2025-0087,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Kangkung Udang, Nasi Goreng Oriental, Ayam Lada Hitam, Es Oyen",464,29000,13456000,SIMULASI
+BK-2025-0087,Prasmanan + Joglo,Menu Joglo,"Crepes, Semanggi",464,20000,9280000,SIMULASI
+BK-2025-0087,Prasmanan + Joglo,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2025-0088,Prasmanan + Joglo,Paket Spesial 2,"Sup Asparagus, Cap Cay Goreng, Nasi Goreng Jawa, Ayam Goreng Kalasan, Ikan Dori/Kakap Acar Kuning, Daging Sapi Teriyaki, Es Dawet, Gado-Gado",240,41000,9840000,SIMULASI
+BK-2025-0088,Prasmanan + Joglo,Menu Joglo,"Takoyaki, Bakso",240,20000,4800000,SIMULASI
+BK-2025-0089,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Jamur Ayam, Nasi Goreng Hongkong, Ayam Rica-Rica, Es Manado",240,29000,6960000,SIMULASI
+BK-2025-0089,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Siomay",240,20000,4800000,SIMULASI
+BK-2025-0090,Prasmanan + Joglo,Paket Spesial 2,"Sup Jamur+Puyuh, Cah Tofu, Nasi Goreng Hongkong, Ayam Goreng Saus Thailand, Fu Yung Hai, Rolade Daging, Es Manado, Fruit Salad",464,41000,19024000,SIMULASI
+BK-2025-0090,Prasmanan + Joglo,Menu Joglo,Tahu Campur,464,13000,6032000,SIMULASI
+BK-2025-0090,Prasmanan + Joglo,Nasi Tumpeng 40 Orang,Nasi Tumpeng,1,1200000,1200000,SIMULASI
+BK-2025-0091,Nasi Box,Paket Hemat,-,170,25000,4250000,SIMULASI
+BK-2025-0092,Snack Box,Snack Box,"Lapis Kukus Keju, Zupa Zupa",190,11000,2090000,SIMULASI
+BK-2025-0093,Nasi Box,Paket Spesial,-,250,28000,7000000,SIMULASI
+BK-2025-0094,Prasmanan Saja,Paket Ekonomis 2,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Saus Teriyaki, Ikan Dori/Kakap Asam Manis, Es Dawet",160,32000,5120000,SIMULASI
+BK-2024-0095,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Es Teller",160,29000,4640000,SIMULASI
+BK-2024-0095,Prasmanan + Joglo,Menu Joglo,"Crepes, Bakso",160,20000,3200000,SIMULASI
+BK-2025-0096,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Jawa, Ayam Bakar, Es Manado",496,29000,14384000,SIMULASI
+BK-2025-0096,Prasmanan + Joglo,Menu Joglo,"Lontong Kupang, Lontong Sate",496,25000,12400000,SIMULASI
+BK-2025-0097,Prasmanan + Joglo,Paket Spesial 1,"Sup Jamur+Puyuh, Cah Jamur Brokoli, Nasi Biryani, Rolade Ayam, Fu Yung Hai, Rendang Daging, Es Melon Kelapa Muda",400,35000,14000000,SIMULASI
+BK-2025-0097,Prasmanan + Joglo,Menu Joglo,Semanggi,400,10000,4000000,SIMULASI
+BK-2024-0098,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Merah, Cah Tofu, Nasi Goreng Oriental, Ayam Rica-Rica, Es Teller",688,29000,19952000,SIMULASI
+BK-2024-0098,Prasmanan + Joglo,Menu Joglo,Bubur Pasar,688,7000,4816000,SIMULASI
+BK-2024-0099,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Kebuli, Ayam Saus Teriyaki, Es Melon Kelapa Muda",384,29000,11136000,SIMULASI
+BK-2024-0099,Prasmanan + Joglo,Menu Joglo,"Kebab, Pempek Palembang",384,20000,7680000,SIMULASI
+BK-2025-0100,Nasi Box,Paket Spesial,-,100,28000,2800000,SIMULASI
+BK-2025-0101,Wedding Package,Paket 40 Juta A,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Lada Hitam, Fu Yung Hai, Es Oyen, Siomay, Kebab, Beef Steak Lidah, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2025-0102,Nasi Box,Paket Sederhana,-,110,26000,2860000,SIMULASI
+BK-2025-0103,Nasi Box,Paket Sederhana,-,120,26000,3120000,SIMULASI
+BK-2025-0104,Prasmanan Saja,Paket Spesial 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Woku-woku, Ikan Dori/Kakap Asam Manis, Steak Lidah, Es Puter",152,35000,5320000,SIMULASI
+BK-2025-0105,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Asparagus, Cah Jamur Ayam, Nasi Goreng Jawa, Ayam Goreng Saus Inggris, Es Teller",200,29000,5800000,SIMULASI
+BK-2025-0105,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,200,10000,2000000,SIMULASI
+BK-2025-0106,Nasi Box,Paket Istimewa,-,100,30000,3000000,SIMULASI
+BK-2025-0107,Nasi Box,Paket Spesial,-,110,28000,3080000,SIMULASI
+BK-2025-0108,Wedding Package,Paket 20 Juta A,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Kebuli, Ayam Goreng Kalasan, Pesmol, Es Puter, Gado-Gado Joglo, Semanggi, Salad Buah",1,20000000,20000000,SIMULASI
+BK-2025-0109,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Jagung Muda Ayam, Nasi Goreng Oriental, Rolade Ayam, Es Teller",184,29000,5336000,SIMULASI
+BK-2025-0109,Prasmanan + Joglo,Menu Joglo,Soto Daging,184,13000,2392000,SIMULASI
+BK-2025-0110,Prasmanan Saja,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Goreng Hongkong, Koloke, Es Melon Kelapa Muda",224,29000,6496000,SIMULASI
+BK-2025-0110,Prasmanan Saja,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2024-0111,Wedding Package,Paket 15 Juta B,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Katsu, Es Buah, Crepes, Batagor, Gado-Gado Joglo, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0112,Prasmanan Saja,Paket Ekonomis 1,"Sup Ayam, Cap Cay Goreng, Nasi Kebuli, Ayam Woku-woku, Es Buah",192,29000,5568000,SIMULASI
+BK-2025-0113,Nasi Box,Paket Istimewa,-,140,30000,4200000,SIMULASI
+BK-2025-0114,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Hongkong, Rolade Ayam, Fu Yung Hai, Daging Sapi Teriyaki, Es Campur",512,35000,17920000,SIMULASI
+BK-2025-0114,Prasmanan + Joglo,Menu Joglo,"Batagor, Crepes",512,20000,10240000,SIMULASI
+BK-2025-0115,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Biryani, Koloke, Ikan Dori/Kakap Ala Meuniere, Rendang Daging, Es Melon Kelapa Muda",512,35000,17920000,SIMULASI
+BK-2025-0115,Prasmanan + Joglo,Menu Joglo,"Crepes, Batagor",512,20000,10240000,SIMULASI
+BK-2025-0116,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Kuning, Ayam Goreng Saus Thailand, Macam-Macam Puding",176,29000,5104000,SIMULASI
+BK-2025-0116,Prasmanan + Joglo,Menu Joglo,Crepes,176,10000,1760000,SIMULASI
+BK-2025-0116,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2025-0117,Nasi Box,Paket Spesial,-,140,28000,3920000,SIMULASI
+BK-2025-0118,Nasi Box,Paket Istimewa,-,130,30000,3900000,SIMULASI
+BK-2024-0119,Nasi Box,Paket Spesial,-,180,28000,5040000,SIMULASI
+BK-2024-0120,Joglo Standar,Menu Joglo,"Bubur Pasar, Lontong Kikil, Kebab",224,30000,6720000,SIMULASI
+BK-2025-0121,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Tofu, Nasi Goreng Hongkong, Koloke, Ikan Dori/Kakap Acar Kuning, Es Teller",256,32000,8192000,SIMULASI
+BK-2025-0121,Prasmanan + Joglo,Menu Joglo,"Siomay, Bakso",256,20000,5120000,SIMULASI
+BK-2025-0122,Prasmanan Saja,Paket Ekonomis 1,"Sup Juanlo, Cah Jagung Muda Ayam, Nasi Biryani, Ayam Lada Hitam, Es Melon Kelapa Muda",152,29000,4408000,SIMULASI
+BK-2025-0123,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Jamur Ayam, Nasi Goreng Ikan Asin, Ayam Bakar, Es Manado",192,29000,5568000,SIMULASI
+BK-2025-0123,Prasmanan + Joglo,Menu Joglo,Crepes,192,10000,1920000,SIMULASI
+BK-2025-0124,Prasmanan Saja,Paket Ekonomis 1,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Lada Hitam, Es Teller",192,29000,5568000,SIMULASI
+BK-2024-0125,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Kebuli, Ayam Katsu, Ikan Dori/Kakap Acar Kuning, Es Manado",352,32000,11264000,SIMULASI
+BK-2024-0125,Prasmanan + Joglo,Menu Joglo,"Bakso, Bubur Pasar",352,17000,5984000,SIMULASI
+BK-2025-0126,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cah Jagung Muda Ayam, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Asam Manis, Es Oyen",224,32000,7168000,SIMULASI
+BK-2025-0127,Nasi Box,Paket Hemat,-,170,25000,4250000,SIMULASI
+BK-2025-0128,Prasmanan + Joglo,Paket Spesial 1,"Sup Asparagus, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Acar Kuning, Rawon Daging, Es Manado",224,35000,7840000,SIMULASI
+BK-2025-0128,Prasmanan + Joglo,Menu Joglo,"Tahu Campur, Takoyaki",224,23000,5152000,SIMULASI
+BK-2025-0129,Joglo Standar,Menu Joglo,"Kebab, Pempek Palembang, Tahu Campur",592,33000,19536000,SIMULASI
+BK-2025-0130,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Goreng Oriental, Ayam Woku-woku, Es Puter",160,29000,4640000,SIMULASI
+BK-2025-0130,Prasmanan + Joglo,Menu Joglo,Crepes,160,10000,1600000,SIMULASI
+BK-2025-0131,Nasi Box,Paket Hemat,-,180,25000,4500000,SIMULASI
+BK-2025-0132,Menu Tradisional,Paket Istimewa,-,550,35000,19250000,SIMULASI
+BK-2025-0133,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Seafood, Rolade Ayam, Ikan Dori/Kakap Ala Meuniere, Rawon Daging, Es Teller",160,35000,5600000,SIMULASI
+BK-2025-0133,Prasmanan + Joglo,Menu Joglo,"Takoyaki, Bubur Pasar",160,17000,2720000,SIMULASI
+BK-2025-0133,Prasmanan + Joglo,Nasi Tumpeng 10 Orang,Nasi Tumpeng,1,300000,300000,SIMULASI
+BK-2025-0134,Wedding Package,Paket 15 Juta A,"Sup Jamur+Puyuh, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Goreng Laos, Ikan Dori/Kakap Rica-Rica, Es Teller, Takoyaki, Crepes, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0135,Snack Box,Snack Box,"Lumpia, Kue Lumpur",100,9000,900000,SIMULASI
+BK-2025-0136,Prasmanan + Joglo,Paket Spesial 2,"Sup Kimlo, Cap Cay Goreng, Nasi Kebuli, Ayam Goreng Kalasan, Pesmol, Rendang Daging, Es Teller, Gado-Gado",200,41000,8200000,SIMULASI
+BK-2025-0136,Prasmanan + Joglo,Menu Joglo,Kebab,200,10000,2000000,SIMULASI
+BK-2024-0137,Wedding Package,Paket 20 Juta A,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Biryani, Ayam Goreng Kalasan, Fu Yung Hai, Es Puter, Bakso, Batagor, Salad Buah",1,20000000,20000000,SIMULASI
+BK-2024-0138,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Lada Hitam, Fu Yung Hai, Es Teller",304,32000,9728000,SIMULASI
+BK-2024-0138,Prasmanan + Joglo,Menu Joglo,"Crepes, Pempek Palembang",304,20000,6080000,SIMULASI
+BK-2025-0139,Prasmanan + Joglo,Paket Spesial 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Katsu, Ikan Dori/Kakap Saus Bangkok, Daging Sapi Teriyaki, Es Manado, Fruit Salad",272,41000,11152000,SIMULASI
+BK-2025-0139,Prasmanan + Joglo,Menu Joglo,Takoyaki,272,10000,2720000,SIMULASI
+BK-2025-0140,Nasi Box,Paket Istimewa,-,220,30000,6600000,SIMULASI
+BK-2025-0141,Nasi Tumpeng,Nasi Tumpeng 40 Orang,Nasi Tumpeng,1,1200000,1200000,SIMULASI
+BK-2025-0142,Nasi Box,Paket Sederhana,-,140,26000,3640000,SIMULASI
+BK-2025-0143,Prasmanan + Joglo,Paket Spesial 2,"Sup Asparagus, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Rica-Rica, Ikan Dori/Kakap Asam Manis, Semur Daging, Macam-Macam Puding, Gado-Gado",736,41000,30176000,SIMULASI
+BK-2025-0143,Prasmanan + Joglo,Menu Joglo,"Takoyaki, Lontong Kupang",736,25000,18400000,SIMULASI
+BK-2025-0144,Snack Box,Snack Box,"Lapis Kukus, Mac Schotel, Puding Duck 3D",100,14000,1400000,SIMULASI
+BK-2025-0145,Prasmanan Saja,Paket Spesial 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Saus Teriyaki, Ikan Dori/Kakap Dabu-dabu, Rawon Daging, Es Teller, Gado-Gado",256,41000,10496000,SIMULASI
+BK-2025-0146,Snack Box,Snack Box,"Putu Ayu Suji, Lemper Ayam, Rotiboy",210,12000,2520000,SIMULASI
+BK-2024-0147,Prasmanan + Joglo,Paket Spesial 1,"Sup Jamur+Puyuh, Cap Cay Goreng, Nasi Goreng Hongkong, Rolade Ayam, Asam Asam Dori/Kakap, Daging Lada Hitam, Macam-Macam Puding",496,35000,17360000,SIMULASI
+BK-2024-0147,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,496,10000,4960000,SIMULASI
+BK-2024-0148,Wedding Package,Paket 20 Juta B,"Sup Ayam, Cah Jagung Muda Ayam, Nasi Biryani, Koloke, Es Teller, Takoyaki, Batagor, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2025-0149,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cah Kangkung Udang, Nasi Goreng Oriental, Ayam Garang Asem, Ikan Dori/Kakap Acar Kuning, Es Teller",464,32000,14848000,SIMULASI
+BK-2025-0149,Prasmanan + Joglo,Menu Joglo,"Jajan Madura, Siomay",464,17000,7888000,SIMULASI
+BK-2025-0150,Wedding Package,Paket 15 Juta A,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Hongkong, Rolade Ayam, Ikan Dori/Kakap Asam Manis, Es Teller, Siomay, Pempek Palembang, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0151,Nasi Box,Paket Sederhana,-,160,26000,4160000,SIMULASI
+BK-2025-0152,Wedding Package,Paket 15 Juta A,"Sup Ayam, Cah Tofu, Nasi Kuning, Ayam Saus Teriyaki, Pesmol, Es Teller, Semanggi, Lontong Sate, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0153,Prasmanan + Joglo,Paket Spesial 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Oriental, Rolade Ayam, Ikan Dori/Kakap Saus Bangkok, Daging Sapi Teriyaki, Es Melon Kelapa Muda, Rujak Manis",320,41000,13120000,SIMULASI
+BK-2025-0153,Prasmanan + Joglo,Menu Joglo,Rujak Cingur,320,13000,4160000,SIMULASI
+BK-2025-0154,Nasi Box,Paket Sederhana,-,320,26000,8320000,SIMULASI
+BK-2025-0155,Joglo Standar,Menu Joglo,"Batagor, Bakso, Pempek Palembang",256,30000,7680000,SIMULASI
+BK-2025-0156,Wedding Package,Paket 15 Juta A,"Sup Jamur+Puyuh, Cap Cay Goreng, Nasi Kebuli, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Dabu-dabu, Es Melon Kelapa Muda, Takoyaki, Kebab, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0157,Nasi Box,Paket Spesial,-,100,28000,2800000,SIMULASI
+BK-2025-0158,Prasmanan Saja,Paket Ekonomis 2,"Sup Makaroni, Cah Sosis Jagung Muda, Nasi Kuning, Ayam Woku-woku, Ikan Dori/Kakap Asam Manis, Es Manado",248,32000,7936000,SIMULASI
+BK-2024-0159,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Kangkung Udang, Nasi Kuning, Koloke, Ikan Dori/Kakap Asam Manis, Es Buah",272,32000,8704000,SIMULASI
+BK-2024-0159,Prasmanan + Joglo,Menu Joglo,"Siomay, Pempek Palembang",272,20000,5440000,SIMULASI
+BK-2024-0159,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2025-0160,Prasmanan + Joglo,Paket Spesial 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Saus Teriyaki, Ikan Dori/Kakap Asam Manis, Daging Sapi Teriyaki, Es Oyen, Fruit Salad",448,41000,18368000,SIMULASI
+BK-2025-0160,Prasmanan + Joglo,Menu Joglo,Semanggi,448,10000,4480000,SIMULASI
+BK-2025-0161,Nasi Box,Paket Hemat,-,100,25000,2500000,SIMULASI
+BK-2025-0162,Nasi Box,Paket Hemat,-,150,25000,3750000,SIMULASI
+BK-2025-0163,Nasi Box,Paket Spesial,-,180,28000,5040000,SIMULASI
+BK-2025-0164,Prasmanan + Joglo,Paket Spesial 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Goreng Saus Thailand, Fu Yung Hai, Daging Lada Hitam, Es Melon Kelapa Muda",576,35000,20160000,SIMULASI
+BK-2025-0164,Prasmanan + Joglo,Menu Joglo,"Crepes, Siomay",576,20000,11520000,SIMULASI
+BK-2025-0165,Menu Tradisional,Paket Istimewa,-,170,35000,5950000,SIMULASI
+BK-2025-0166,Snack Box,Snack Box,"Klappert Tart, Sosis Mayo, Pie Red Velvet",140,14500,2030000,SIMULASI
+BK-2025-0167,Snack Box,Snack Box,"Lapis Kukus, Nogosari, Roti Pisang",100,12000,1200000,SIMULASI
+BK-2025-0168,Snack Box,Snack Box,"Brownies Lumer Cream Cheese, Klappert Tart",100,11500,1150000,SIMULASI
+BK-2025-0169,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Asparagus, Cap Cay Goreng, Nasi Goreng Hongkong, Koloke, Es Teller",176,29000,5104000,SIMULASI
+BK-2025-0169,Prasmanan + Joglo,Menu Joglo,Kebab,176,10000,1760000,SIMULASI
+BK-2025-0170,Snack Box,Snack Box,"Brownies Lumer Cream Cheese, Klappert Tart, Bolu Pelangi",210,15500,3255000,SIMULASI
+BK-2025-0171,Nasi Box,Paket Sederhana,-,120,26000,3120000,SIMULASI
+BK-2025-0172,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Juanlo, Cah Jamur Brokoli, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Fu Yung Hai, Es Teller",368,32000,11776000,SIMULASI
+BK-2025-0172,Prasmanan + Joglo,Menu Joglo,Lontong Kikil,368,13000,4784000,SIMULASI
+BK-2025-0173,Nasi Box,Paket Sederhana,-,240,26000,6240000,SIMULASI
+BK-2025-0174,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Tepung, Fu Yung Hai, Macam-Macam Puding",240,32000,7680000,SIMULASI
+BK-2025-0174,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Pempek Palembang",240,20000,4800000,SIMULASI
+BK-2025-0175,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Goreng Kremes, Ikan Dori/Kakap Ala Meuniere, Es Melon Kelapa Muda",240,32000,7680000,SIMULASI
+BK-2025-0175,Prasmanan + Joglo,Menu Joglo,"Beef Steak Lidah, Lontong Sate",240,25000,6000000,SIMULASI
+BK-2025-0176,Snack Box,Snack Box,"Soes Choux, Sosis Solo",130,8500,1105000,SIMULASI
+BK-2025-0177,Prasmanan Saja,Paket Ekonomis 1,"Sup Merah, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Es Manado",152,29000,4408000,SIMULASI
+BK-2025-0178,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Juanlo, Cah Jagung Muda Ayam, Nasi Kebuli, Ayam Rica-Rica, Ikan Dori/Kakap Asam Manis, Es Melon Kelapa Muda",304,32000,9728000,SIMULASI
+BK-2025-0178,Prasmanan + Joglo,Menu Joglo,"Takoyaki, Gado-Gado Joglo",304,20000,6080000,SIMULASI
+BK-2025-0179,Snack Box,Snack Box,"Puding Caramel Fruit, Eclairs Pie",100,10500,1050000,SIMULASI
+BK-2025-0180,Prasmanan Saja,Paket Ekonomis 2,"Sup Jamur+Puyuh, Cah Sosis Jagung Muda, Nasi Kebuli, Ayam Canton, Ikan Dori/Kakap Asam Manis, Es Melon Kelapa Muda",152,32000,4864000,SIMULASI
+BK-2025-0180,Prasmanan Saja,Nasi Tumpeng 10 Orang,Nasi Tumpeng,1,300000,300000,SIMULASI
+BK-2025-0181,Wedding Package,Paket 20 Juta B,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Hongkong, Rolade Ayam, Es Campur, Batagor, Gado-Gado Joglo, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2025-0182,Nasi Box,Paket Spesial,-,100,28000,2800000,SIMULASI
+BK-2025-0183,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Jawa, Ayam Lada Hitam, Fu Yung Hai, Es Melon Kelapa Muda",152,32000,4864000,SIMULASI
+BK-2025-0184,Menu Tradisional,Paket Istimewa,-,190,35000,6650000,SIMULASI
+BK-2025-0185,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Merah, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Goreng Kalasan, Es Teller",384,29000,11136000,SIMULASI
+BK-2025-0185,Prasmanan + Joglo,Menu Joglo,"Martabak, Gado-Gado Joglo",384,17000,6528000,SIMULASI
+BK-2025-0186,Wedding Package,Paket 40 Juta B,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Ikan Asin, Ayam Canton, Ikan Dori/Kakap Asam Manis, Krengsengan Daging, Es Teller, Crepes, Semanggi, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2025-0187,Nasi Tumpeng,Nasi Tumpeng 10 Orang,Nasi Tumpeng,1,300000,300000,SIMULASI
+BK-2025-0188,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Ikan Asin, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Sambal Matah, Es Manado",688,32000,22016000,SIMULASI
+BK-2025-0188,Prasmanan + Joglo,Menu Joglo,Siomay,688,10000,6880000,SIMULASI
+BK-2025-0189,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Merah, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Woku-woku, Es Manado",432,29000,12528000,SIMULASI
+BK-2025-0189,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Lontong Sate",432,20000,8640000,SIMULASI
+BK-2025-0190,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Merah, Cah Sosis Jagung Muda, Nasi Biryani, Ayam Lada Hitam, Ikan Dori/Kakap Rica-Rica, Es Manado",352,32000,11264000,SIMULASI
+BK-2025-0190,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Batagor",352,20000,7040000,SIMULASI
+BK-2025-0191,Nasi Box,Paket Hemat,-,100,25000,2500000,SIMULASI
+BK-2025-0192,Nasi Box,Paket Spesial,-,100,28000,2800000,SIMULASI
+BK-2025-0193,Prasmanan Saja,Paket Ekonomis 2,"Sup Ayam, Cah Kangkung Udang, Nasi Goreng Oriental, Koloke, Ikan Dori/Kakap Asam Manis, Macam-Macam Puding",152,32000,4864000,SIMULASI
+BK-2025-0194,Prasmanan + Joglo,Paket Spesial 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Rolade Ayam, Ikan Dori/Kakap Asam Manis, Rolade Daging, Es Puter",184,35000,6440000,SIMULASI
+BK-2025-0194,Prasmanan + Joglo,Menu Joglo,Lontong Kikil,184,13000,2392000,SIMULASI
+BK-2025-0195,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Tofu, Nasi Goreng Hongkong, Ayam Saus Teriyaki, Es Dawet",208,29000,6032000,SIMULASI
+BK-2025-0195,Prasmanan + Joglo,Menu Joglo,Lontong Kikil,208,13000,2704000,SIMULASI
+BK-2025-0196,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Ikan Asin, Ayam Goreng Tepung, Macam-Macam Puding",224,29000,6496000,SIMULASI
+BK-2025-0196,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,224,10000,2240000,SIMULASI
+BK-2025-0196,Prasmanan + Joglo,Nasi Tumpeng 40 Orang,Nasi Tumpeng,1,1200000,1200000,SIMULASI
+BK-2025-0197,Nasi Box,Paket Sederhana,-,160,26000,4160000,SIMULASI
+BK-2025-0198,Nasi Box,Paket Istimewa,-,100,30000,3000000,SIMULASI
+BK-2025-0199,Menu Tradisional,Paket Istimewa,-,200,35000,7000000,SIMULASI
+BK-2025-0200,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Goreng Hongkong, Rolade Ayam, Pesmol, Daging Lada Hitam, Es Teller",208,35000,7280000,SIMULASI
+BK-2025-0200,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,208,10000,2080000,SIMULASI
+BK-2025-0201,Nasi Box,Paket Hemat,-,300,25000,7500000,SIMULASI
+BK-2025-0202,Joglo Standar,Menu Joglo,"Takoyaki, Batagor, Semanggi",352,30000,10560000,SIMULASI
+BK-2025-0203,Wedding Package,Paket 15 Juta B,"Sup Jamur+Puyuh, Cah Jagung Muda Ayam, Nasi Goreng Ikan Asin, Ayam Rica-Rica, Es Puter, Pempek Palembang, Gado-Gado Joglo, Lontong Sate, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0204,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Oriental, Rolade Ayam, Ikan Dori/Kakap Ala Meuniere, Es Orange Nata De Coco",152,32000,4864000,SIMULASI
+BK-2025-0205,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Jawa, Ayam Saus Teriyaki, Ikan Dori/Kakap Rica-Rica, Es Manado",576,32000,18432000,SIMULASI
+BK-2025-0205,Prasmanan + Joglo,Menu Joglo,"Bakso, Lontong Kupang",576,25000,14400000,SIMULASI
+BK-2025-0205,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2025-0206,Prasmanan Saja,Paket Spesial 1,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Kuning, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Asam Manis, Krengsengan Daging, Es Teller",288,35000,10080000,SIMULASI
+BK-2025-0207,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cah Jamur Ayam, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Saus Bangkok, Es Orange Nata De Coco",352,32000,11264000,SIMULASI
+BK-2025-0207,Prasmanan + Joglo,Menu Joglo,"Crepes, Gado-Gado Joglo",352,20000,7040000,SIMULASI
+BK-2025-0208,Prasmanan + Joglo,Paket Spesial 2,"Sup Ayam, Cah Kangkung Udang, Nasi Goreng Hongkong, Koloke, Bandeng Presto, Rendang Daging, Es Buah, Gado-Gado",448,41000,18368000,SIMULASI
+BK-2025-0208,Prasmanan + Joglo,Menu Joglo,Batagor,448,10000,4480000,SIMULASI
+BK-2025-0209,Snack Box,Snack Box,"Lemper Ayam, Risoles",210,8000,1680000,SIMULASI
+BK-2025-0210,Nasi Box,Paket Istimewa,-,340,30000,10200000,SIMULASI
+BK-2025-0211,Nasi Tumpeng,Nasi Tumpeng 20 Orang,Nasi Tumpeng,2,600000,1200000,SIMULASI
+BK-2025-0212,Wedding Package,Paket 15 Juta A,"Sup Kimlo, Cap Cay Goreng, Nasi Kuning, Koloke, Ikan Dori/Kakap Rica-Rica, Es Dawet, Semanggi, Takoyaki, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0213,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Acar Kuning, Es Dawet",216,32000,6912000,SIMULASI
+BK-2025-0214,Wedding Package,Paket 20 Juta B,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Goreng Seafood, Ayam Goreng Saus Inggris, Es Melon Kelapa Muda, Crepes, Lontong Sate, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2025-0215,Nasi Box,Paket Hemat,-,150,25000,3750000,SIMULASI
+BK-2025-0216,Wedding Package,Paket 15 Juta B,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Es Puter, Crepes, Bakso, Lontong Sate, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0217,Nasi Box,Paket Sederhana,-,130,26000,3380000,SIMULASI
+BK-2024-0218,Prasmanan + Joglo,Paket Spesial 2,"Sup Asparagus, Cah Kangkung Udang, Nasi Goreng Seafood, Ayam Canton, Ikan Dori/Kakap Asam Manis, Daging Sapi Teriyaki, Es Orange Nata De Coco, Fruit Salad",368,41000,15088000,SIMULASI
+BK-2024-0218,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Tahu Campur",368,23000,8464000,SIMULASI
+BK-2025-0219,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Kangkung Udang, Nasi Goreng Hongkong, Ayam Lada Hitam, Ikan Dori/Kakap Ala Meuniere, Es Teller",656,32000,20992000,SIMULASI
+BK-2025-0219,Prasmanan + Joglo,Menu Joglo,"Siomay, Semanggi",656,20000,13120000,SIMULASI
+BK-2025-0220,Prasmanan + Joglo,Paket Spesial 2,"Sup Juanlo, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Katsu, Ikan Dori/Kakap Rica-Rica, Steak Lidah, Es Melon Kelapa Muda, Rujak Manis",176,41000,7216000,SIMULASI
+BK-2025-0220,Prasmanan + Joglo,Menu Joglo,Martabak,176,7000,1232000,SIMULASI
+BK-2025-0220,Prasmanan + Joglo,Nasi Tumpeng 40 Orang,Nasi Tumpeng,1,1200000,1200000,SIMULASI
+BK-2025-0221,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Bandeng Presto, Es Dawet",152,32000,4864000,SIMULASI
+BK-2025-0222,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Seafood, Ayam Goreng Kremes, Pesmol, Es Manado",152,32000,4864000,SIMULASI
+BK-2025-0222,Prasmanan + Joglo,Menu Joglo,Semanggi,152,10000,1520000,SIMULASI
+BK-2025-0223,Prasmanan + Joglo,Paket Spesial 1,"Sup Makaroni, Cah Kangkung Udang, Nasi Kebuli, Koloke, Ikan Dori/Kakap Sambal Matah, Daging Sapi Teriyaki, Es Dawet",352,35000,12320000,SIMULASI
+BK-2025-0223,Prasmanan + Joglo,Menu Joglo,"Gado-Gado Joglo, Bakso",352,20000,7040000,SIMULASI
+BK-2025-0224,Prasmanan Saja,Paket Spesial 1,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Goreng Oriental, Koloke, Ikan Dori/Kakap Asam Manis, Krengsengan Daging, Es Manado",152,35000,5320000,SIMULASI
+BK-2025-0224,Prasmanan Saja,Nasi Tumpeng 40 Orang,Nasi Tumpeng,1,1200000,1200000,SIMULASI
+BK-2025-0225,Nasi Box,Paket Istimewa,-,130,30000,3900000,SIMULASI
+BK-2025-0226,Menu Tradisional,Paket Istimewa,-,320,35000,11200000,SIMULASI
+BK-2025-0227,Prasmanan Saja,Paket Ekonomis 2,"Sup Ayam, Cah Jagung Muda Ayam, Nasi Goreng Oriental, Rolade Ayam, Ikan Dori/Kakap Asam Manis, Es Teller",152,32000,4864000,SIMULASI
+BK-2025-0228,Nasi Box,Paket Hemat,-,160,25000,4000000,SIMULASI
+BK-2025-0229,Snack Box,Snack Box,"Burger Mini, Pie Brownies, Roti Keju Coklat",210,15500,3255000,SIMULASI
+BK-2025-0230,Snack Box,Snack Box,"Roti Pisang, Mac Brulee Cheese, Pie Brownies",250,13500,3375000,SIMULASI
+BK-2025-0231,Nasi Box,Paket Hemat,-,340,25000,8500000,SIMULASI
+BK-2025-0232,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Jagung Muda Ayam, Nasi Goreng Hongkong, Ayam Goreng Saus Thailand, Pesmol, Es Melon Kelapa Muda",320,32000,10240000,SIMULASI
+BK-2025-0232,Prasmanan + Joglo,Menu Joglo,"Ice Cone, Siomay",320,15000,4800000,SIMULASI
+BK-2025-0233,Nasi Box,Paket Hemat,-,100,25000,2500000,SIMULASI
+BK-2025-0234,Prasmanan + Joglo,Paket Spesial 1,"Sup Asparagus, Cah Kangkung Udang, Nasi Kebuli, Koloke, Ikan Dori/Kakap Dabu-dabu, Steak Lidah, Es Melon Kelapa Muda",352,35000,12320000,SIMULASI
+BK-2025-0234,Prasmanan + Joglo,Menu Joglo,"Gado-Gado Joglo, Crepes",352,20000,7040000,SIMULASI
+BK-2025-0235,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Ikan Asin, Koloke, Es Oyen",272,29000,7888000,SIMULASI
+BK-2025-0235,Prasmanan + Joglo,Menu Joglo,Lontong Sate,272,10000,2720000,SIMULASI
+BK-2025-0235,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2025-0236,Prasmanan Saja,Paket Spesial 1,"Sup Ayam, Cah Tofu, Nasi Goreng Hongkong, Koloke, Ikan Dori/Kakap Dabu-dabu, Lapis Daging, Es Melon Kelapa Muda",152,35000,5320000,SIMULASI
+BK-2025-0237,Prasmanan Saja,Paket Ekonomis 1,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Es Buah",296,29000,8584000,SIMULASI
+BK-2025-0238,Nasi Box,Paket Spesial,-,100,28000,2800000,SIMULASI
+BK-2025-0239,Wedding Package,Paket 15 Juta A,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Ikan Asin, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Asam Manis, Es Teller, Kebab, Takoyaki, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0240,Prasmanan + Joglo,Paket Spesial 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Woku-woku, Ikan Dori/Kakap Ala Meuniere, Daging Sapi Teriyaki, Es Manado",464,35000,16240000,SIMULASI
+BK-2025-0240,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,464,10000,4640000,SIMULASI
+BK-2025-0241,Nasi Tumpeng,Nasi Tumpeng 10 Orang,Nasi Tumpeng,1,300000,300000,SIMULASI
+BK-2025-0242,Wedding Package,Paket 20 Juta B,"Sup Juanlo, Cah Jagung Muda Ayam, Nasi Kebuli, Rolade Ayam, Es Melon Kelapa Muda, Kebab, Semanggi, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2025-0243,Snack Box,Snack Box,"Bolu Pandan, Burger Mini, Brownies Lumer",200,16000,3200000,SIMULASI
+BK-2024-0244,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Kuning, Ayam Lada Hitam, Ikan Dori/Kakap Asam Manis, Rolade Daging, Es Manado",496,35000,17360000,SIMULASI
+BK-2024-0244,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Crepes",496,20000,9920000,SIMULASI
+BK-2024-0245,Nasi Box,Paket Spesial,-,100,28000,2800000,SIMULASI
+BK-2025-0246,Nasi Tumpeng,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2025-0247,Snack Box,Snack Box,"Cake Roll, Soes Choux",150,8500,1275000,SIMULASI
+BK-2025-0248,Snack Box,Snack Box,"Pastel Ayam, Lemper Ayam, Cake Roll",150,12500,1875000,SIMULASI
+BK-2025-0249,Prasmanan + Joglo,Paket Spesial 2,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Kecap, Ikan Dori/Kakap Saus Bangkok, Rawon Daging, Es Manado, Fruit Salad",176,41000,7216000,SIMULASI
+BK-2025-0249,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,176,10000,1760000,SIMULASI
+BK-2025-0250,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Seafood, Koloke, Es Teller",368,29000,10672000,SIMULASI
+BK-2025-0250,Prasmanan + Joglo,Menu Joglo,"Crepes, Soto Daging",368,23000,8464000,SIMULASI
+BK-2025-0251,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Bakar, Ikan Dori/Kakap Dabu-dabu, Daging Lada Hitam, Es Melon Kelapa Muda",240,35000,8400000,SIMULASI
+BK-2025-0251,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Semanggi",240,20000,4800000,SIMULASI
+BK-2025-0252,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Hongkong, Rolade Ayam, Ikan Dori/Kakap Saus Bangkok, Es Melon Kelapa Muda",200,32000,6400000,SIMULASI
+BK-2025-0252,Prasmanan Saja,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2025-0253,Nasi Box,Paket Sederhana,-,140,26000,3640000,SIMULASI
+BK-2025-0254,Snack Box,Snack Box,"Eclairs Pie, Bolu Pelangi, Puding Caramel Fruit",210,14500,3045000,SIMULASI
+BK-2025-0255,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Kebuli, Ayam Rica-Rica, Ikan Dori/Kakap Rica-Rica, Es Manado",304,32000,9728000,SIMULASI
+BK-2025-0255,Prasmanan + Joglo,Menu Joglo,"Siomay, Pempek Palembang",304,20000,6080000,SIMULASI
+BK-2025-0255,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2025-0256,Wedding Package,Paket 15 Juta B,"Sup Jamur+Puyuh, Cah Jagung Muda Ayam, Nasi Biryani, Ayam Lada Hitam, Es Manado, Gado-Gado Joglo, Pempek Palembang, Takoyaki, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0257,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Juanlo, Cah Jagung Muda Ayam, Nasi Biryani, Ayam Saus Teriyaki, Es Oyen",336,29000,9744000,SIMULASI
+BK-2025-0257,Prasmanan + Joglo,Menu Joglo,Bakso,336,10000,3360000,SIMULASI
+BK-2025-0257,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2025-0258,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Koloke, Es Teller",336,29000,9744000,SIMULASI
+BK-2025-0258,Prasmanan + Joglo,Menu Joglo,"Soto Daging, Crepes",336,23000,7728000,SIMULASI
+BK-2025-0259,Menu Tradisional,Paket Ekonomi,-,380,29000,11020000,SIMULASI
+BK-2024-0260,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Rolade Ayam, Es Manado",560,29000,16240000,SIMULASI
+BK-2024-0260,Prasmanan + Joglo,Menu Joglo,Takoyaki,560,10000,5600000,SIMULASI
+BK-2024-0260,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2025-0261,Prasmanan + Joglo,Paket Spesial 1,"Sup Merah, Cap Cay Goreng, Nasi Goreng Jawa, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Asam Manis, Lapis Daging, Es Teller",464,35000,16240000,SIMULASI
+BK-2025-0261,Prasmanan + Joglo,Menu Joglo,"Tahu Campur, Bakso",464,23000,10672000,SIMULASI
+BK-2025-0261,Prasmanan + Joglo,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2025-0262,Joglo Standar,Menu Joglo,"Pempek Palembang, Crepes, Batagor",592,30000,17760000,SIMULASI
+BK-2025-0263,Nasi Box,Paket Sederhana,-,330,26000,8580000,SIMULASI
+BK-2025-0264,Nasi Box,Paket Hemat,-,200,25000,5000000,SIMULASI
+BK-2025-0265,Prasmanan + Joglo,Paket Spesial 2,"Sup Jamur+Puyuh, Cah Tofu, Nasi Goreng Hongkong, Ayam Goreng Kalasan, Ikan Dori/Kakap Asam Manis, Daging Sapi Teriyaki, Es Teller, Gado-Gado",512,41000,20992000,SIMULASI
+BK-2025-0265,Prasmanan + Joglo,Menu Joglo,"Semanggi, Crepes",512,20000,10240000,SIMULASI
+BK-2025-0266,Nasi Box,Paket Spesial,-,130,28000,3640000,SIMULASI
+BK-2025-0267,Wedding Package,Paket 40 Juta B,"Sup Ayam, Cap Cay Goreng, Nasi Kuning, Ayam Goreng Kremes, Pesmol, Daging Lada Hitam, Es Teller, Pempek Palembang, Lontong Sate, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2025-0268,Nasi Box,Paket Hemat,-,370,25000,9250000,SIMULASI
+BK-2025-0269,Joglo Standar,Menu Joglo,"Siomay, Semanggi, Kebab",464,30000,13920000,SIMULASI
+BK-2025-0270,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Tofu, Nasi Goreng Oriental, Ayam Saus Teriyaki, Es Melon Kelapa Muda",432,29000,12528000,SIMULASI
+BK-2025-0270,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,432,10000,4320000,SIMULASI
+BK-2025-0271,Menu Tradisional,Paket Ekonomi,-,330,29000,9570000,SIMULASI
+BK-2025-0272,Snack Box,Snack Box,"Zupa Zupa, Lemper Ayam, Pie Brownies",200,15500,3100000,SIMULASI
+BK-2025-0273,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Seafood, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Asam Manis, Es Melon Kelapa Muda",152,32000,4864000,SIMULASI
+BK-2025-0274,Menu Tradisional,Paket Ekonomi,-,280,29000,8120000,SIMULASI
+BK-2025-0275,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Asparagus, Cap Cay Goreng, Nasi Kuning, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Sambal Matah, Es Dawet",400,32000,12800000,SIMULASI
+BK-2025-0275,Prasmanan + Joglo,Menu Joglo,Takoyaki,400,10000,4000000,SIMULASI
+BK-2025-0275,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2025-0276,Nasi Box,Paket Sederhana,-,190,26000,4940000,SIMULASI
+BK-2025-0277,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Seafood, Ayam Goreng Saus Thailand, Ikan Dori/Kakap Dabu-dabu, Es Melon Kelapa Muda",152,32000,4864000,SIMULASI
+BK-2025-0277,Prasmanan + Joglo,Menu Joglo,Kebab,152,10000,1520000,SIMULASI
+BK-2025-0278,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Lada Hitam, Fu Yung Hai, Es Teller",544,32000,17408000,SIMULASI
+BK-2025-0278,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,544,10000,5440000,SIMULASI
+BK-2025-0279,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Ikan Asin, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Sambal Matah, Daging Lada Hitam, Es Melon Kelapa Muda",208,35000,7280000,SIMULASI
+BK-2025-0279,Prasmanan + Joglo,Menu Joglo,"Batagor, Kebab",208,20000,4160000,SIMULASI
+BK-2025-0280,Nasi Box,Paket Istimewa,-,180,30000,5400000,SIMULASI
+BK-2025-0281,Nasi Box,Paket Hemat,-,250,25000,6250000,SIMULASI
+BK-2025-0282,Snack Box,Snack Box,"Lemper Ayam, Risoles",160,8000,1280000,SIMULASI
+BK-2025-0283,Menu Tradisional,Paket Ekonomi,-,340,29000,9860000,SIMULASI
+BK-2025-0284,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Jagung Muda Ayam, Nasi Goreng Oriental, Ayam Rica-Rica, Es Orange Nata De Coco",688,29000,19952000,SIMULASI
+BK-2025-0284,Prasmanan + Joglo,Menu Joglo,"Bakso, Lontong Sate",688,20000,13760000,SIMULASI
+BK-2025-0285,Menu Tradisional,Paket Istimewa,-,140,35000,4900000,SIMULASI
+BK-2025-0286,Prasmanan + Joglo,Paket Spesial 2,"Sup Aneka Jamur, Cah Jamur Ayam, Nasi Goreng Ikan Asin, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Asam Manis, Daging Sapi Teriyaki, Es Melon Kelapa Muda, Fruit Salad",432,41000,17712000,SIMULASI
+BK-2025-0286,Prasmanan + Joglo,Menu Joglo,Lontong Sate,432,10000,4320000,SIMULASI
+BK-2025-0287,Snack Box,Snack Box,"Cake Roll, Lapis Kukus Keju",100,8000,800000,SIMULASI
+BK-2025-0288,Wedding Package,Paket 40 Juta A,"Sup Merah, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Goreng Kalasan, Ikan Dori/Kakap Asam Manis, Es Manado, Gado-Gado Joglo, Kebab, Lontong Kupang, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2025-0289,Prasmanan + Joglo,Paket Spesial 2,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Biryani, Ayam Katsu, Ikan Dori/Kakap Saus Bangkok, Rolade Daging, Es Teller, Fruit Salad",448,41000,18368000,SIMULASI
+BK-2025-0289,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,448,10000,4480000,SIMULASI
+BK-2025-0289,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2025-0290,Nasi Box,Paket Sederhana,-,280,26000,7280000,SIMULASI
+BK-2025-0291,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Seafood, Ayam Goreng Kalasan, Bandeng Presto, Es Teller",464,32000,14848000,SIMULASI
+BK-2025-0291,Prasmanan + Joglo,Menu Joglo,"Dimsum, Takoyaki",464,25000,11600000,SIMULASI
+BK-2025-0291,Prasmanan + Joglo,Nasi Tumpeng 10 Orang,Nasi Tumpeng,1,300000,300000,SIMULASI
+BK-2025-0292,Wedding Package,Paket 40 Juta A,"Sup Ayam, Cah Tofu, Nasi Goreng Oriental, Rolade Ayam, Ikan Dori/Kakap Asam Manis, Es Teller, Pempek Palembang, Gado-Gado Joglo, Lontong Kupang, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2025-0293,Nasi Box,Paket Spesial,-,100,28000,2800000,SIMULASI
+BK-2025-0294,Nasi Box,Paket Istimewa,-,160,30000,4800000,SIMULASI
+BK-2025-0295,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Ikan Asin, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Rica-Rica, Es Manado",192,32000,6144000,SIMULASI
+BK-2025-0295,Prasmanan + Joglo,Menu Joglo,Tahu Campur,192,13000,2496000,SIMULASI
+BK-2025-0296,Joglo Standar,Menu Joglo,"Bakso, Gado-Gado Joglo, Rujak Cingur",336,33000,11088000,SIMULASI
+BK-2025-0297,Prasmanan Saja,Paket Ekonomis 2,"Sup Ayam, Cah Tofu, Nasi Goreng Hongkong, Koloke, Fu Yung Hai, Es Manado",152,32000,4864000,SIMULASI
+BK-2025-0298,Prasmanan + Joglo,Paket Spesial 1,"Sup Jamur+Puyuh, Cap Cay Goreng, Nasi Goreng Ikan Asin, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Asam Manis, Daging Lada Hitam, Es Teller",832,35000,29120000,SIMULASI
+BK-2025-0298,Prasmanan + Joglo,Menu Joglo,"Martabak, Crepes",832,17000,14144000,SIMULASI
+BK-2025-0299,Prasmanan + Joglo,Paket Spesial 1,"Sup Jamur+Puyuh, Cah Jagung Muda Ayam, Nasi Biryani, Ayam Garang Asem, Fu Yung Hai, Daging Sapi Teriyaki, Es Puter",448,35000,15680000,SIMULASI
+BK-2025-0299,Prasmanan + Joglo,Menu Joglo,Takoyaki,448,10000,4480000,SIMULASI
+BK-2025-0300,Prasmanan + Joglo,Paket Spesial 1,"Sup Asparagus, Cah Sosis Jagung Muda, Nasi Kebuli, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Asam Manis, Rendang Daging, Es Manado",384,35000,13440000,SIMULASI
+BK-2025-0300,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Lontong Kikil",384,23000,8832000,SIMULASI
+BK-2025-0301,Menu Tradisional,Paket Istimewa,-,110,35000,3850000,SIMULASI
+BK-2025-0302,Menu Tradisional,Paket Ekonomi,-,100,29000,2900000,SIMULASI
+BK-2025-0303,Prasmanan Saja,Paket Ekonomis 1,"Sup Merah, Cap Cay Goreng, Nasi Goreng Hongkong, Koloke, Es Teller",152,29000,4408000,SIMULASI
+BK-2025-0304,Prasmanan Saja,Paket Ekonomis 2,"Sup Asparagus, Cap Cay Goreng, Nasi Goreng Jawa, Ayam Goreng Laos, Pesmol, Es Melon Kelapa Muda",152,32000,4864000,SIMULASI
+BK-2025-0305,Nasi Tumpeng,Nasi Tumpeng 10 Orang,Nasi Tumpeng,2,300000,600000,SIMULASI
+BK-2025-0306,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Makaroni, Cah Jamur Brokoli, Nasi Kebuli, Koloke, Es Oyen",168,29000,4872000,SIMULASI
+BK-2025-0306,Prasmanan + Joglo,Menu Joglo,Lontong Sate,168,10000,1680000,SIMULASI
+BK-2025-0307,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Canton, Ikan Dori/Kakap Saus Bangkok, Es Dawet",384,32000,12288000,SIMULASI
+BK-2025-0307,Prasmanan + Joglo,Menu Joglo,Lontong Kupang,384,15000,5760000,SIMULASI
+BK-2025-0308,Prasmanan + Joglo,Paket Spesial 2,"Sup Aneka Jamur, Cah Jamur Ayam, Nasi Goreng Oriental, Ayam Kecap, Ikan Dori/Kakap Asam Manis, Daging Lada Hitam, Es Orange Nata De Coco, Gado-Gado",272,41000,11152000,SIMULASI
+BK-2025-0308,Prasmanan + Joglo,Menu Joglo,Kebab,272,10000,2720000,SIMULASI
+BK-2025-0309,Prasmanan + Joglo,Paket Spesial 1,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Asam Manis, Sate Daging, Es Manado",576,35000,20160000,SIMULASI
+BK-2025-0309,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,576,10000,5760000,SIMULASI
+BK-2025-0310,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Asam Asam Dori/Kakap, Es Campur",224,32000,7168000,SIMULASI
+BK-2025-0311,Prasmanan + Joglo,Paket Spesial 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Kebuli, Koloke, Ikan Dori/Kakap Asam Manis, Daging Lada Hitam, Es Dawet",416,35000,14560000,SIMULASI
+BK-2025-0311,Prasmanan + Joglo,Menu Joglo,"Bakso, Takoyaki",416,20000,8320000,SIMULASI
+BK-2025-0312,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Juanlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Canton, Ikan Dori/Kakap Ala Meuniere, Es Manado",152,32000,4864000,SIMULASI
+BK-2025-0312,Prasmanan + Joglo,Menu Joglo,Siomay,152,10000,1520000,SIMULASI
+BK-2024-0313,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Tofu, Nasi Goreng Oriental, Ayam Kecap, Es Melon Kelapa Muda",480,29000,13920000,SIMULASI
+BK-2024-0313,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,480,10000,4800000,SIMULASI
+BK-2025-0314,Nasi Box,Paket Spesial,-,180,28000,5040000,SIMULASI
+BK-2025-0315,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Oriental, Koloke, Es Buah",160,29000,4640000,SIMULASI
+BK-2025-0315,Prasmanan + Joglo,Menu Joglo,Soto Daging,160,13000,2080000,SIMULASI
+BK-2025-0316,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cah Tofu, Nasi Kebuli, Rolade Ayam, Asam Asam Dori/Kakap, Es Orange Nata De Coco",272,32000,8704000,SIMULASI
+BK-2025-0316,Prasmanan + Joglo,Menu Joglo,"Kebab, Gado-Gado Joglo",272,20000,5440000,SIMULASI
+BK-2025-0317,Wedding Package,Paket 15 Juta B,"Sup Ayam, Cah Jamur Ayam, Nasi Kebuli, Ayam Goreng Saus Thailand, Es Manado, Lontong Sate, Takoyaki, Bakso, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0318,Joglo Standar,Menu Joglo,"Martabak, Semanggi, Dimsum",528,32000,16896000,SIMULASI
+BK-2025-0319,Prasmanan + Joglo,Paket Spesial 1,"Sup Asparagus, Cah Jagung Muda Ayam, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Bandeng Presto, Daging Lada Hitam, Es Melon Kelapa Muda",480,35000,16800000,SIMULASI
+BK-2025-0319,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,480,10000,4800000,SIMULASI
+BK-2025-0320,Nasi Box,Paket Hemat,-,210,25000,5250000,SIMULASI
+BK-2025-0321,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Es Dawet",544,29000,15776000,SIMULASI
+BK-2025-0321,Prasmanan + Joglo,Menu Joglo,"Bakso, Rujak Cingur",544,23000,12512000,SIMULASI
+BK-2025-0321,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2025-0322,Nasi Box,Paket Spesial,-,110,28000,3080000,SIMULASI
+BK-2025-0323,Nasi Box,Paket Sederhana,-,150,26000,3900000,SIMULASI
+BK-2025-0324,Wedding Package,Paket 15 Juta A,"Sup Kimlo, Cah Jagung Muda Ayam, Nasi Goreng Oriental, Ayam Goreng Kremes, Asam Asam Dori/Kakap, Es Manado, Kebab, Gado-Gado Joglo, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0325,Prasmanan + Joglo,Paket Spesial 1,"Sup Juanlo, Cah Kangkung Udang, Nasi Goreng Oriental, Ayam Kecap, Ikan Dori/Kakap Saus Bangkok, Rolade Daging, Es Melon Kelapa Muda",880,35000,30800000,SIMULASI
+BK-2025-0325,Prasmanan + Joglo,Menu Joglo,Siomay,880,10000,8800000,SIMULASI
+BK-2025-0326,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Bakar, Es Teller",336,29000,9744000,SIMULASI
+BK-2025-0326,Prasmanan + Joglo,Menu Joglo,"Gado-Gado Joglo, Tahu Campur",336,23000,7728000,SIMULASI
+BK-2025-0327,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Seafood, Ayam Garang Asem, Es Manado",464,29000,13456000,SIMULASI
+BK-2025-0327,Prasmanan + Joglo,Menu Joglo,Lontong Sate,464,10000,4640000,SIMULASI
+BK-2025-0328,Snack Box,Snack Box,"Pie Brownies, Burger Mini, Sosis Mayo",100,15500,1550000,SIMULASI
+BK-2025-0329,Wedding Package,Paket 20 Juta B,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Koloke, Es Manado, Pempek Palembang, Takoyaki, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2025-0330,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Biryani, Rolade Ayam, Ikan Dori/Kakap Asam Manis, Rendang Daging, Es Dawet",176,35000,6160000,SIMULASI
+BK-2025-0330,Prasmanan + Joglo,Menu Joglo,"Soto Daging, Gado-Gado Joglo",176,23000,4048000,SIMULASI
+BK-2025-0331,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Jamur+Puyuh, Cap Cay Goreng, Nasi Biryani, Koloke, Es Teller",416,29000,12064000,SIMULASI
+BK-2025-0331,Prasmanan + Joglo,Menu Joglo,Takoyaki,416,10000,4160000,SIMULASI
+BK-2025-0332,Snack Box,Snack Box,"Roti Keju Coklat, Puding Duck 3D",270,9000,2430000,SIMULASI
+BK-2025-0333,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Goreng Ikan Asin, Ayam Saus Teriyaki, Ikan Dori/Kakap Sambal Matah, Rendang Daging, Es Campur",152,35000,5320000,SIMULASI
+BK-2025-0333,Prasmanan + Joglo,Menu Joglo,Siomay,152,10000,1520000,SIMULASI
+BK-2024-0334,Wedding Package,Paket 20 Juta A,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Goreng Kremes, Ikan Dori/Kakap Saus Bangkok, Es Teller, Crepes, Semanggi, Salad Buah",1,20000000,20000000,SIMULASI
+BK-2025-0335,Wedding Package,Paket 20 Juta B,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Es Manado, Gado-Gado Joglo, Bakso, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2025-0336,Prasmanan + Joglo,Paket Spesial 2,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Kebuli, Rolade Ayam, Bandeng Presto, Daging Lada Hitam, Es Manado, Rujak Manis",464,41000,19024000,SIMULASI
+BK-2025-0336,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Batagor",464,20000,9280000,SIMULASI
+BK-2025-0336,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,,2300000,,SIMULASI
+BK-2025-0337,Menu Tradisional,Paket Ekonomi,-,100,29000,2900000,SIMULASI
+BK-2025-0338,Wedding Package,Paket 20 Juta B,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Oriental, Rolade Ayam, Es Buah, Pempek Palembang, Batagor, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2025-0339,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Saus Thailand, Es Teller",352,29000,10208000,SIMULASI
+BK-2025-0339,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,352,10000,3520000,SIMULASI
+BK-2025-0340,Menu Tradisional,Paket Ekonomi,-,360,29000,10440000,SIMULASI
+BK-2025-0341,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Katsu, Ikan Dori/Kakap Asam Manis, Es Oyen",192,32000,6144000,SIMULASI
+BK-2025-0341,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,192,10000,1920000,SIMULASI
+BK-2025-0342,Nasi Box,Paket Sederhana,-,190,26000,4940000,SIMULASI
+BK-2025-0343,Joglo Standar,Menu Joglo,"Pempek Palembang, Soto Daging, Crepes",496,33000,16368000,SIMULASI
+BK-2025-0344,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Ikan Asin, Rolade Ayam, Bandeng Presto, Es Melon Kelapa Muda",152,32000,4864000,SIMULASI
+BK-2025-0345,Snack Box,Snack Box,"Mac Schotel, Pie Red Velvet, Donat Full Coklat",300,14500,4350000,SIMULASI
+BK-2025-0346,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Goreng Hongkong, Rolade Ayam, Fu Yung Hai, Rendang Daging, Es Dawet",608,35000,21280000,SIMULASI
+BK-2025-0346,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,608,10000,6080000,SIMULASI
+BK-2025-0347,Wedding Package,Paket 15 Juta A,"Sup Makaroni, Cah Sosis Jagung Muda, Nasi Kuning, Ayam Goreng Laos, Ikan Dori/Kakap Acar Kuning, Es Puter, Takoyaki, Kebab, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0348,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Jamur+Puyuh, Cah Sosis Jagung Muda, Nasi Goreng Ikan Asin, Ayam Garang Asem, Es Teller",152,29000,4408000,SIMULASI
+BK-2025-0348,Prasmanan + Joglo,Menu Joglo,Tahu Campur,152,13000,1976000,SIMULASI
+BK-2025-0349,Prasmanan + Joglo,Paket Spesial 2,"Sup Jamur+Puyuh, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Goreng Saus Thailand, Ikan Dori/Kakap Saus Bangkok, Lapis Daging, Es Melon Kelapa Muda, Gado-Gado",208,41000,8528000,SIMULASI
+BK-2025-0349,Prasmanan + Joglo,Menu Joglo,"Soto Daging, Kebab",208,23000,4784000,SIMULASI
+BK-2025-0349,Prasmanan + Joglo,Nasi Tumpeng 10 Orang,Nasi Tumpeng,1,300000,300000,SIMULASI
+BK-2025-0350,Prasmanan Saja,Paket Spesial 2,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Ala Meuniere, Rendang Daging, Macam-Macam Puding, Gado-Gado",168,41000,6888000,SIMULASI
+BK-2025-0351,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Goreng Saus Thailand, Es Manado",624,29000,18096000,SIMULASI
+BK-2025-0351,Prasmanan + Joglo,Menu Joglo,"Kebab, Pempek Palembang",624,20000,12480000,SIMULASI
+BK-2025-0352,Snack Box,Snack Box,"Quiche Lorraine, Burger Mini, Pizza Mini",200,16000,3200000,SIMULASI
+BK-2025-0353,Wedding Package,Paket 15 Juta A,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Rolade Ayam, Ikan Dori/Kakap Asam Manis, Es Teller, Crepes, Semanggi, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0354,Wedding Package,Paket 20 Juta B,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Hongkong, Rolade Ayam, Es Teller, Siomay, Batagor, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2025-0355,Nasi Box,Paket Hemat,-,110,25000,2750000,SIMULASI
+BK-2025-0356,Prasmanan + Joglo,Paket Spesial 2,"Sup Kimlo, Cap Cay Goreng, Nasi Kebuli, Koloke, Ikan Dori/Kakap Asam Manis, Daging Lada Hitam, Es Orange Nata De Coco, Gado-Gado",288,41000,11808000,SIMULASI
+BK-2025-0356,Prasmanan + Joglo,Menu Joglo,"Rujak Cingur, Dimsum",288,28000,8064000,SIMULASI
+BK-2025-0357,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Biryani, Koloke, Ikan Dori/Kakap Acar Kuning, Es Buah",432,32000,13824000,SIMULASI
+BK-2025-0357,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,432,10000,4320000,SIMULASI
+BK-2025-0358,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Ikan Asin, Ayam Bakar, Bandeng Presto, Es Manado",384,32000,12288000,SIMULASI
+BK-2025-0358,Prasmanan + Joglo,Menu Joglo,"Semanggi, Bubur Pasar",384,17000,6528000,SIMULASI
+BK-2025-0359,Snack Box,Snack Box,"Lapis Kukus, Pie Buah Vla",100,8500,850000,SIMULASI
+BK-2025-0360,Snack Box,Snack Box,"Puding Coklat Fruits, Mac Schotel, Kroket",120,15000,1800000,SIMULASI
+BK-2025-0361,Prasmanan + Joglo,Paket Spesial 1,"Sup Merah, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Goreng Kalasan, Bandeng Presto, Lapis Daging, Es Manado",432,35000,15120000,SIMULASI
+BK-2025-0361,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,432,10000,4320000,SIMULASI
+BK-2025-0362,Nasi Box,Paket Sederhana,-,140,26000,3640000,SIMULASI
+BK-2025-0363,Nasi Box,Paket Hemat,-,140,25000,3500000,SIMULASI
+BK-2025-0364,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Bakar, Ikan Dori/Kakap Saus Bangkok, Es Buah",1120,32000,35840000,SIMULASI
+BK-2025-0364,Prasmanan + Joglo,Menu Joglo,"Gado-Gado Joglo, Crepes",1120,20000,22400000,SIMULASI
+BK-2025-0365,Menu Tradisional,Paket Ekonomi,-,210,29000,6090000,SIMULASI
+BK-2025-0366,Nasi Box,Paket Sederhana,-,210,26000,5460000,SIMULASI
+BK-2025-0367,Nasi Tumpeng,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2025-0368,Wedding Package,Paket 20 Juta B,"Sup Asparagus, Cap Cay Goreng, Nasi Kuning, Ayam Canton, Es Teller, Kebab, Crepes, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2025-0369,Nasi Box,Paket Spesial,-,320,28000,8960000,SIMULASI
+BK-2025-0370,Prasmanan + Joglo,Paket Spesial 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Saus Teriyaki, Ikan Dori/Kakap Acar Kuning, Lapis Daging, Macam-Macam Puding, Gado-Gado",224,41000,9184000,SIMULASI
+BK-2025-0370,Prasmanan + Joglo,Menu Joglo,Martabak,224,7000,1568000,SIMULASI
+BK-2025-0371,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Makaroni, Cah Sosis Jagung Muda, Nasi Biryani, Ayam Goreng Saus Thailand, Ikan Dori/Kakap Saus Bangkok, Es Teller",160,32000,5120000,SIMULASI
+BK-2025-0371,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,160,10000,1600000,SIMULASI
+BK-2025-0372,Nasi Box,Paket Sederhana,-,800,26000,20800000,SIMULASI
+BK-2025-0373,Nasi Box,Paket Spesial,-,140,28000,3920000,SIMULASI
+BK-2025-0374,Wedding Package,Paket 15 Juta B,"Sup Asparagus, Cah Sosis Jagung Muda, Nasi Goreng Ikan Asin, Koloke, Macam-Macam Puding, Semanggi, Batagor, Crepes, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0375,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Asparagus, Cah Sosis Jagung Muda, Nasi Kebuli, Ayam Saus Teriyaki, Es Campur",368,29000,10672000,SIMULASI
+BK-2025-0375,Prasmanan + Joglo,Menu Joglo,Jajan Madura,368,7000,2576000,SIMULASI
+BK-2025-0376,Menu Tradisional,Paket Ekonomi,-,200,29000,5800000,SIMULASI
+BK-2025-0377,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Kangkung Udang, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Es Teller",352,29000,10208000,SIMULASI
+BK-2025-0377,Prasmanan + Joglo,Menu Joglo,"Takoyaki, Soto Daging",352,23000,8096000,SIMULASI
+BK-2025-0378,Nasi Box,Paket Istimewa,-,100,30000,3000000,SIMULASI
+BK-2025-0379,Snack Box,Snack Box,"Lapis Kukus, Pie Brownies",190,8500,1615000,SIMULASI
+BK-2025-0380,Nasi Box,Paket Spesial,-,310,28000,8680000,SIMULASI
+BK-2025-0381,Prasmanan + Joglo,Paket Spesial 2,"Sup Ayam, Cap Cay Goreng, Nasi Kebuli, Koloke, Ikan Dori/Kakap Dabu-dabu, Rolade Daging, Es Melon Kelapa Muda, Fruit Salad",232,41000,9512000,SIMULASI
+BK-2025-0381,Prasmanan + Joglo,Menu Joglo,Bakso,232,10000,2320000,SIMULASI
+BK-2025-0382,Nasi Box,Paket Sederhana,-,350,26000,9100000,SIMULASI
+BK-2025-0383,Snack Box,Snack Box,"Eclairs Pie, Kue Lumpur",260,10500,2730000,SIMULASI
+BK-2025-0384,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Oriental, Rolade Ayam, Ikan Dori/Kakap Dabu-dabu, Daging Sapi Teriyaki, Es Melon Kelapa Muda",432,35000,15120000,SIMULASI
+BK-2025-0384,Prasmanan + Joglo,Menu Joglo,"Semanggi, Crepes",432,20000,8640000,SIMULASI
+BK-2025-0385,Joglo Standar,Menu Joglo,"Bakso, Kebab, Pempek Palembang",304,30000,9120000,SIMULASI
+BK-2025-0385,Joglo Standar,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2025-0386,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Juanlo, Cah Tofu, Nasi Goreng Hongkong, Ayam Kecap, Ikan Dori/Kakap Acar Kuning, Es Melon Kelapa Muda",216,32000,6912000,SIMULASI
+BK-2025-0386,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,216,10000,2160000,SIMULASI
+BK-2025-0387,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cah Jamur Brokoli, Nasi Goreng Oriental, Ayam Lada Hitam, Ikan Dori/Kakap Rica-Rica, Rawon Daging, Es Manado",272,35000,9520000,SIMULASI
+BK-2025-0387,Prasmanan + Joglo,Menu Joglo,Crepes,272,10000,2720000,SIMULASI
+BK-2025-0387,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2025-0388,Prasmanan Saja,Paket Spesial 2,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Kebuli, Ayam Goreng Kalasan, Fu Yung Hai, Daging Sapi Teriyaki, Es Manado, Rujak Manis",232,41000,9512000,SIMULASI
+BK-2025-0389,Snack Box,Snack Box,"Kue Sus, Soes Choux, Mac Brulee Cheese",230,14500,3335000,SIMULASI
+BK-2025-0390,Nasi Box,Paket Spesial,-,100,28000,2800000,SIMULASI
+BK-2025-0391,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Jamur+Puyuh, Cah Sosis Jagung Muda, Nasi Biryani, Ayam Goreng Saus Inggris, Macam-Macam Puding",448,29000,12992000,SIMULASI
+BK-2025-0391,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Crepes",448,20000,8960000,SIMULASI
+BK-2025-0392,Nasi Box,Paket Sederhana,-,250,26000,6500000,SIMULASI
+BK-2025-0393,Prasmanan Saja,Paket Spesial 1,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Koloke, Ikan Dori/Kakap Sambal Matah, Semur Daging, Es Manado",368,35000,12880000,SIMULASI
+BK-2025-0394,Snack Box,Snack Box,"Putu Ayu Suji, Brownies Lumer Cream Cheese, Nogosari",400,13500,5400000,SIMULASI
+BK-2025-0395,Nasi Box,Paket Istimewa,-,140,30000,4200000,SIMULASI
+BK-2025-0396,Prasmanan Saja,Paket Ekonomis 2,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Jawa, Ayam Goreng Saus Inggris, Pesmol, Es Manado",184,32000,5888000,SIMULASI
+BK-2025-0397,Nasi Box,Paket Sederhana,-,190,26000,4940000,SIMULASI
+BK-2025-0398,Wedding Package,Paket 20 Juta A,"Sup Jamur+Puyuh, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Koloke, Ikan Dori/Kakap Ala Meuniere, Es Melon Kelapa Muda, Gado-Gado Joglo, Kebab, Salad Buah",1,20000000,20000000,SIMULASI
+BK-2025-0399,Menu Tradisional,Paket Ekonomi,-,180,29000,5220000,SIMULASI
+BK-2025-0400,Wedding Package,Paket 40 Juta A,"Sup Makaroni, Cap Cay Goreng, Nasi Goreng Jawa, Ayam Saus Teriyaki, Ikan Dori/Kakap Asam Manis, Es Puter, Batagor, Siomay, Dimsum, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2025-0401,Snack Box,Snack Box,"Kue Lumpur, Pie Brownies",100,9500,950000,SIMULASI
+BK-2025-0402,Nasi Box,Paket Sederhana,-,230,26000,5980000,SIMULASI
+BK-2025-0403,Prasmanan Saja,Paket Ekonomis 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Jawa, Koloke, Es Melon Kelapa Muda",152,29000,4408000,SIMULASI
+BK-2025-0404,Snack Box,Snack Box,"Klappert Tart, Puding Duck 3D",630,11000,6930000,SIMULASI
+BK-2025-0405,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Ikan Asin, Ayam Saus Teriyaki, Es Teller",400,29000,11600000,SIMULASI
+BK-2025-0405,Prasmanan + Joglo,Menu Joglo,"Gado-Gado Joglo, Ice Cone",400,15000,6000000,SIMULASI
+BK-2025-0406,Wedding Package,Paket 40 Juta B,"Sup Asparagus, Cap Cay Goreng, Nasi Kebuli, Ayam Kecap, Pesmol, Semur Daging, Es Melon Kelapa Muda, Gado-Gado Joglo, Kebab, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2025-0407,Wedding Package,Paket 15 Juta A,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Ikan Asin, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Rica-Rica, Es Melon Kelapa Muda, Kebab, Gado-Gado Joglo, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0408,Menu Tradisional,Paket Istimewa,-,300,35000,10500000,SIMULASI
+BK-2025-0409,Menu Tradisional,Paket Istimewa,-,270,35000,9450000,SIMULASI
+BK-2025-0410,Nasi Box,Paket Hemat,-,160,25000,4000000,SIMULASI
+BK-2025-0411,Nasi Box,Paket Istimewa,-,230,30000,6900000,SIMULASI
+BK-2025-0412,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Garang Asem, Es Oyen",208,29000,6032000,SIMULASI
+BK-2025-0412,Prasmanan + Joglo,Menu Joglo,Bakso,208,10000,2080000,SIMULASI
+BK-2025-0413,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Kebuli, Ayam Bakar, Es Oyen",384,29000,11136000,SIMULASI
+BK-2025-0413,Prasmanan + Joglo,Menu Joglo,"Crepes, Siomay",384,20000,7680000,SIMULASI
+BK-2025-0414,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Es Campur",224,29000,6496000,SIMULASI
+BK-2025-0414,Prasmanan + Joglo,Menu Joglo,"Crepes, Semanggi",224,20000,4480000,SIMULASI
+BK-2025-0415,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Kuning, Ayam Kecap, Ikan Dori/Kakap Acar Kuning, Lapis Daging, Es Manado",384,35000,13440000,SIMULASI
+BK-2025-0415,Prasmanan + Joglo,Menu Joglo,Lontong Kikil,384,13000,4992000,SIMULASI
+BK-2025-0416,Wedding Package,Paket 15 Juta A,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Jawa, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Ala Meuniere, Es Teller, Crepes, Semanggi, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0417,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Lada Hitam, Es Oyen",528,29000,15312000,SIMULASI
+BK-2025-0417,Prasmanan + Joglo,Menu Joglo,Ice Cone,528,5000,2640000,SIMULASI
+BK-2025-0418,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cah Kangkung Udang, Nasi Goreng Hongkong, Ayam Bakar, Bandeng Presto, Daging Sapi Teriyaki, Es Orange Nata De Coco",256,35000,8960000,SIMULASI
+BK-2025-0418,Prasmanan + Joglo,Menu Joglo,Siomay,256,10000,2560000,SIMULASI
+BK-2025-0419,Nasi Box,Paket Hemat,-,240,25000,6000000,SIMULASI
+BK-2025-0420,Nasi Box,Paket Spesial,-,250,28000,7000000,SIMULASI
+BK-2025-0421,Prasmanan Saja,Paket Spesial 2,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Katsu, Ikan Dori/Kakap Dabu-dabu, Daging Sapi Teriyaki, Es Melon Kelapa Muda, Rujak Manis",168,41000,6888000,SIMULASI
+BK-2025-0422,Nasi Box,Paket Hemat,-,100,25000,2500000,SIMULASI
+BK-2025-0423,Nasi Box,Paket Istimewa,-,110,30000,3300000,SIMULASI
+BK-2025-0424,Wedding Package,Paket 20 Juta B,"Sup Ayam, Cah Jagung Muda Ayam, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Es Melon Kelapa Muda, Batagor, Crepes, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2025-0425,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Jamur Brokoli, Nasi Goreng Oriental, Rolade Ayam, Es Orange Nata De Coco",384,29000,11136000,SIMULASI
+BK-2025-0425,Prasmanan + Joglo,Menu Joglo,Crepes,384,10000,3840000,SIMULASI
+BK-2025-0426,Nasi Box,Paket Sederhana,-,140,26000,3640000,SIMULASI
+BK-2025-0427,Menu Tradisional,Paket Istimewa,-,150,35000,5250000,SIMULASI
+BK-2025-0428,Snack Box,Snack Box,"Mac Brulee Cheese, Sosis Solo, Eclairs Pie",200,14500,2900000,SIMULASI
+BK-2025-0429,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Es Teller",416,29000,12064000,SIMULASI
+BK-2025-0429,Prasmanan + Joglo,Menu Joglo,Crepes,416,10000,4160000,SIMULASI
+BK-2025-0430,Joglo Standar,Menu Joglo,"Lontong Kikil, Tahu Campur, Batagor",576,36000,20736000,SIMULASI
+BK-2025-0431,Nasi Box,Paket Istimewa,-,250,30000,7500000,SIMULASI
+BK-2025-0432,Prasmanan + Joglo,Paket Spesial 2,"Sup Kimlo, Cah Kangkung Udang, Nasi Goreng Hongkong, Ayam Kecap, Ikan Dori/Kakap Asam Manis, Rendang Daging, Macam-Macam Puding, Gado-Gado",960,41000,39360000,SIMULASI
+BK-2025-0432,Prasmanan + Joglo,Menu Joglo,"Bubur Pasar, Kebab",960,17000,16320000,SIMULASI
+BK-2025-0433,Prasmanan Saja,Paket Spesial 1,"Sup Kimlo, Cah Jagung Muda Ayam, Nasi Kebuli, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Acar Kuning, Rolade Daging, Es Melon Kelapa Muda",152,35000,5320000,SIMULASI
+BK-2025-0434,Snack Box,Snack Box,"Roll Cake Cheese Velvet, Bolu Pandan",210,10000,2100000,SIMULASI
+BK-2025-0435,Menu Tradisional,Paket Istimewa,-,110,35000,3850000,SIMULASI
+BK-2025-0436,Wedding Package,Paket 20 Juta A,"Sup Merah, Cah Sosis Jagung Muda, Nasi Goreng Ikan Asin, Ayam Rica-Rica, Ikan Dori/Kakap Asam Manis, Es Melon Kelapa Muda, Takoyaki, Gado-Gado Joglo, Salad Buah",1,20000000,20000000,SIMULASI
+BK-2025-0437,Snack Box,Snack Box,"Sosis Solo, Mac Brulee Cheese",120,9000,1080000,SIMULASI
+BK-2025-0438,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Ikan Asin, Ayam Lada Hitam, Bandeng Presto, Es Orange Nata De Coco",152,32000,4864000,SIMULASI
+BK-2025-0439,Wedding Package,Paket 15 Juta B,"Sup Kimlo, Cah Tofu, Nasi Goreng Oriental, Koloke, Es Manado, Lontong Sate, Bakso, Pempek Palembang, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0440,Prasmanan Saja,Paket Spesial 1,"Sup Kimlo, Cah Tofu, Nasi Goreng Hongkong, Ayam Goreng Kalasan, Ikan Dori/Kakap Saus Bangkok, Rolade Daging, Es Manado",216,35000,7560000,SIMULASI
+BK-2025-0441,Wedding Package,Paket 40 Juta B,"Sup Juanlo, Cah Jagung Muda Ayam, Nasi Goreng Hongkong, Koloke, Ikan Dori/Kakap Ala Meuniere, Rendang Daging, Es Manado, Gado-Gado Joglo, Semanggi, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2025-0442,Prasmanan + Joglo,Paket Spesial 1,"Sup Ayam, Cah Jamur Brokoli, Nasi Goreng Seafood, Ayam Lada Hitam, Ikan Dori/Kakap Dabu-dabu, Rendang Daging, Es Manado",400,35000,14000000,SIMULASI
+BK-2025-0442,Prasmanan + Joglo,Menu Joglo,Bubur Pasar,400,7000,2800000,SIMULASI
+BK-2025-0443,Nasi Box,Paket Spesial,-,210,28000,5880000,SIMULASI
+BK-2025-0444,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Kuning, Ayam Lada Hitam, Es Manado",152,29000,4408000,SIMULASI
+BK-2025-0444,Prasmanan + Joglo,Menu Joglo,Jajan Madura,152,7000,1064000,SIMULASI
+BK-2025-0445,Menu Tradisional,Paket Istimewa,-,280,35000,9800000,SIMULASI
+BK-2025-0446,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Tofu, Nasi Goreng Oriental, Rolade Ayam, Macam-Macam Puding",416,29000,12064000,SIMULASI
+BK-2025-0446,Prasmanan + Joglo,Menu Joglo,"Takoyaki, Jajan Madura",416,17000,7072000,SIMULASI
+BK-2025-0447,Wedding Package,Paket 15 Juta A,"Sup Kimlo, Cah Tofu, Nasi Goreng Hongkong, Koloke, Ikan Dori/Kakap Rica-Rica, Es Manado, Takoyaki, Semanggi, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0448,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Goreng Oriental, Ayam Katsu, Fu Yung Hai, Daging Lada Hitam, Es Melon Kelapa Muda",368,35000,12880000,SIMULASI
+BK-2025-0448,Prasmanan + Joglo,Menu Joglo,Lontong Sate,368,10000,3680000,SIMULASI
+BK-2025-0449,Prasmanan Saja,Paket Spesial 1,"Sup Kimlo, Cah Jamur Brokoli, Nasi Goreng Oriental, Ayam Goreng Kalasan, Ikan Dori/Kakap Ala Meuniere, Rolade Daging, Es Melon Kelapa Muda",152,35000,5320000,SIMULASI
+BK-2025-0450,Nasi Box,Paket Spesial,-,280,28000,7840000,SIMULASI
+BK-2025-0451,Nasi Tumpeng,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2025-0452,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Kuning, Ayam Goreng Laos, Es Manado",256,29000,7424000,SIMULASI
+BK-2025-0452,Prasmanan + Joglo,Menu Joglo,Tahu Campur,256,13000,3328000,SIMULASI
+BK-2025-0453,Nasi Box,Paket Hemat,-,670,25000,16750000,SIMULASI
+BK-2025-0454,Wedding Package,Paket 15 Juta A,"Sup Merah, Cap Cay Goreng, Nasi Kebuli, Ayam Bakar, Ikan Dori/Kakap Asam Manis, Es Orange Nata De Coco, Pempek Palembang, Gado-Gado Joglo, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0455,Prasmanan Saja,Paket Ekonomis 1,"Sup Asparagus, Cah Jagung Muda Ayam, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Es Oyen",152,29000,4408000,SIMULASI
+BK-2026-0456,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Ikan Asin, Ayam Goreng Kalasan, Bandeng Presto, Es Melon Kelapa Muda",152,32000,4864000,SIMULASI
+BK-2026-0456,Prasmanan + Joglo,Menu Joglo,Bakso,152,10000,1520000,SIMULASI
+BK-2026-0457,Prasmanan Saja,Paket Ekonomis 2,"Sup Merah, Cap Cay Goreng, Nasi Goreng Hongkong, Koloke, Ikan Dori/Kakap Asam Manis, Es Melon Kelapa Muda",152,32000,4864000,SIMULASI
+BK-2025-0458,Nasi Box,Paket Sederhana,-,140,26000,3640000,SIMULASI
+BK-2025-0459,Prasmanan Saja,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Tofu, Nasi Kuning, Rolade Ayam, Es Melon Kelapa Muda",184,29000,5336000,SIMULASI
+BK-2025-0460,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cah Tofu, Nasi Goreng Hongkong, Ayam Goreng Kremes, Ikan Dori/Kakap Asam Manis, Rawon Daging, Es Teller",208,35000,7280000,SIMULASI
+BK-2025-0460,Prasmanan + Joglo,Menu Joglo,"Jajan Madura, Semanggi",208,17000,3536000,SIMULASI
+BK-2026-0461,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Koloke, Es Melon Kelapa Muda",184,29000,5336000,SIMULASI
+BK-2026-0461,Prasmanan + Joglo,Menu Joglo,Takoyaki,184,10000,1840000,SIMULASI
+BK-2026-0461,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,2,2300000,4600000,SIMULASI
+BK-2026-0461,Prasmanan + Joglo,Nasi Tumpeng 10 Orang,Nasi Tumpeng,1,300000,300000,SIMULASI
+BK-2025-0462,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Koloke, Es Melon Kelapa Muda",480,29000,13920000,SIMULASI
+BK-2025-0462,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Kebab",480,20000,9600000,SIMULASI
+BK-2025-0462,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2025-0463,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Merah, Cap Cay Goreng, Nasi Goreng Ikan Asin, Ayam Goreng Saus Inggris, Fu Yung Hai, Es Manado",944,32000,30208000,SIMULASI
+BK-2025-0463,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Lontong Kikil",944,23000,21712000,SIMULASI
+BK-2025-0464,Snack Box,Snack Box,"Bombo, Soes Choux",160,8500,1360000,SIMULASI
+BK-2025-0465,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Merah, Cah Tofu, Nasi Kuning, Ayam Goreng Laos, Es Manado",352,29000,10208000,SIMULASI
+BK-2025-0465,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Siomay",352,20000,7040000,SIMULASI
+BK-2025-0466,Prasmanan Saja,Paket Ekonomis 1,"Sup Ayam, Cah Jamur Ayam, Nasi Kebuli, Ayam Lada Hitam, Es Melon Kelapa Muda",168,29000,4872000,SIMULASI
+BK-2025-0467,Nasi Tumpeng,Nasi Tumpeng 20 Orang,Nasi Tumpeng,,600000,,SIMULASI
+BK-2026-0468,Nasi Box,Paket Spesial,-,150,28000,4200000,SIMULASI
+BK-2025-0469,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Jamur+Puyuh, Cah Tofu, Nasi Goreng Hongkong, Ayam Canton, Ikan Dori/Kakap Dabu-dabu, Es Teller",336,32000,10752000,SIMULASI
+BK-2025-0469,Prasmanan + Joglo,Menu Joglo,"Lontong Kikil, Kebab",336,23000,7728000,SIMULASI
+BK-2025-0470,Nasi Box,Paket Sederhana,-,340,26000,8840000,SIMULASI
+BK-2025-0471,Nasi Box,Paket Spesial,-,130,28000,3640000,SIMULASI
+BK-2026-0472,Prasmanan Saja,Paket Spesial 1,"Sup Aneka Jamur, Cah Jamur Brokoli, Nasi Biryani, Ayam Goreng Saus Inggris, Bandeng Presto, Sate Daging, Es Melon Kelapa Muda",152,35000,5320000,SIMULASI
+BK-2025-0473,Wedding Package,Paket 20 Juta A,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Hongkong, Rolade Ayam, Bandeng Presto, Es Manado, Gado-Gado Joglo, Bakso, Salad Buah",1,20000000,20000000,SIMULASI
+BK-2025-0474,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Seafood, Ayam Canton, Ikan Dori/Kakap Saus Bangkok, Lapis Daging, Es Manado",384,35000,13440000,SIMULASI
+BK-2025-0474,Prasmanan + Joglo,Menu Joglo,"Siomay, Crepes",384,20000,7680000,SIMULASI
+BK-2025-0475,Snack Box,Snack Box,"Lapis Kukus, Bolu Pandan",210,8000,1680000,SIMULASI
+BK-2026-0476,Nasi Box,Paket Hemat,-,100,25000,2500000,SIMULASI
+BK-2025-0477,Prasmanan + Joglo,Paket Spesial 2,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Seafood, Rolade Ayam, Ikan Dori/Kakap Rica-Rica, Daging Lada Hitam, Es Buah, Russian Salad",152,41000,6232000,SIMULASI
+BK-2025-0477,Prasmanan + Joglo,Menu Joglo,Lontong Sate,152,10000,1520000,SIMULASI
+BK-2025-0478,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Hongkong, Koloke, Es Dawet",304,29000,8816000,SIMULASI
+BK-2025-0478,Prasmanan + Joglo,Menu Joglo,Takoyaki,304,10000,3040000,SIMULASI
+BK-2025-0478,Prasmanan + Joglo,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2025-0479,Nasi Box,Paket Spesial,-,330,28000,9240000,SIMULASI
+BK-2025-0480,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Ikan Asin, Ayam Saus Teriyaki, Es Teller",416,29000,12064000,SIMULASI
+BK-2025-0480,Prasmanan + Joglo,Menu Joglo,"Gado-Gado Joglo, Batagor",416,20000,8320000,SIMULASI
+BK-2026-0481,Prasmanan Saja,Paket Ekonomis 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Kuning, Koloke, Es Campur",152,29000,4408000,SIMULASI
+BK-2026-0482,Wedding Package,Paket 15 Juta A,"Sup Merah, Cah Jamur Ayam, Nasi Goreng Oriental, Koloke, Ikan Dori/Kakap Asam Manis, Es Orange Nata De Coco, Lontong Sate, Gado-Gado Joglo, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0483,Menu Tradisional,Paket Istimewa,-,160,35000,5600000,SIMULASI
+BK-2026-0484,Menu Tradisional,Paket Ekonomi,-,160,29000,4640000,SIMULASI
+BK-2026-0485,Nasi Box,Paket Sederhana,-,200,26000,5200000,SIMULASI
+BK-2026-0486,Prasmanan Saja,Paket Ekonomis 2,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Hongkong, Rolade Ayam, Ikan Dori/Kakap Asam Manis, Es Melon Kelapa Muda",240,32000,7680000,SIMULASI
+BK-2026-0487,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Makaroni, Cah Sosis Jagung Muda, Nasi Biryani, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Dabu-dabu, Es Melon Kelapa Muda",272,32000,8704000,SIMULASI
+BK-2026-0487,Prasmanan + Joglo,Menu Joglo,"Bakso, Lontong Sate",272,20000,5440000,SIMULASI
+BK-2026-0488,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cah Jagung Muda Ayam, Nasi Goreng Oriental, Ayam Goreng Laos, Ikan Dori/Kakap Sambal Matah, Es Manado",368,32000,11776000,SIMULASI
+BK-2026-0488,Prasmanan + Joglo,Menu Joglo,Lontong Sate,368,10000,3680000,SIMULASI
+BK-2026-0489,Menu Tradisional,Paket Ekonomi,-,250,29000,7250000,SIMULASI
+BK-2026-0490,Snack Box,Snack Box,"Kue Sus, Brownies Lumer Cream Cheese",200,10500,2100000,SIMULASI
+BK-2026-0491,Snack Box,Snack Box,"Eclairs Pie, Bombo",100,9500,950000,SIMULASI
+BK-2025-0492,Wedding Package,Paket 40 Juta B,"Sup Merah, Cah Sosis Jagung Muda, Nasi Goreng Jawa, Koloke, Ikan Dori/Kakap Dabu-dabu, Daging Lada Hitam, Es Campur, Pempek Palembang, Crepes, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2026-0493,Nasi Box,Paket Spesial,-,170,28000,4760000,SIMULASI
+BK-2026-0494,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Juanlo, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Canton, Es Oyen",152,29000,4408000,SIMULASI
+BK-2026-0494,Prasmanan + Joglo,Menu Joglo,Bakso,152,10000,1520000,SIMULASI
+BK-2026-0494,Prasmanan + Joglo,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2026-0495,Wedding Package,Paket 20 Juta B,"Sup Jamur+Puyuh, Cah Jamur Brokoli, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Es Buah, Pempek Palembang, Takoyaki, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2025-0496,Wedding Package,Paket 15 Juta A,"Sup Kimlo, Cah Tofu, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Pesmol, Es Dawet, Semanggi, Crepes, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2026-0497,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Tofu, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Es Dawet",192,29000,5568000,SIMULASI
+BK-2026-0497,Prasmanan + Joglo,Menu Joglo,"Gado-Gado Joglo, Takoyaki",192,20000,3840000,SIMULASI
+BK-2026-0497,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2025-0498,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Jamur Brokoli, Nasi Kuning, Ayam Garang Asem, Es Manado",176,29000,5104000,SIMULASI
+BK-2025-0498,Prasmanan + Joglo,Menu Joglo,Bakso,176,10000,1760000,SIMULASI
+BK-2026-0499,Prasmanan + Joglo,Paket Spesial 2,"Sup Merah, Cap Cay Goreng, Nasi Goreng Ikan Asin, Ayam Garang Asem, Ikan Dori/Kakap Ala Meuniere, Sate Daging, Es Orange Nata De Coco, Fruit Salad",416,41000,17056000,SIMULASI
+BK-2026-0499,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Pempek Palembang",416,20000,8320000,SIMULASI
+BK-2026-0500,Nasi Box,Paket Sederhana,-,330,26000,8580000,SIMULASI
+BK-2026-0501,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Jawa, Koloke, Es Campur",232,29000,6728000,SIMULASI
+BK-2026-0501,Prasmanan + Joglo,Menu Joglo,Bakso,232,10000,2320000,SIMULASI
+BK-2026-0502,Snack Box,Snack Box,"Bombo, Roti Pisang, Pastel Ayam",110,12500,1375000,SIMULASI
+BK-2026-0503,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Merah, Cap Cay Goreng, Nasi Biryani, Koloke, Es Manado",272,29000,7888000,SIMULASI
+BK-2026-0503,Prasmanan + Joglo,Menu Joglo,"Batagor, Crepes",272,20000,5440000,SIMULASI
+BK-2026-0504,Snack Box,Snack Box,"Klappert Tart, Risoles, Puding Coklat Fruits",150,15000,2250000,SIMULASI
+BK-2026-0505,Snack Box,Snack Box,"Burger Mini, Mac Schotel",140,12000,1680000,SIMULASI
+BK-2026-0506,Wedding Package,Paket 20 Juta B,"Sup Juanlo, Cah Kangkung Udang, Nasi Biryani, Ayam Goreng Saus Inggris, Es Manado, Crepes, Gado-Gado Joglo, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2026-0507,Wedding Package,Paket 40 Juta A,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Seafood, Ayam Bakar, Asam Asam Dori/Kakap, Es Oyen, Crepes, Bakso, Lontong Kupang, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2026-0508,Snack Box,Snack Box,"Kue Lumpur, Klappert Tart, Puding Caramel Fruit",140,16000,2240000,SIMULASI
+BK-2026-0509,Prasmanan + Joglo,Paket Spesial 1,"Sup Jamur+Puyuh, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Bakar, Fu Yung Hai, Rendang Daging, Es Dawet",256,35000,8960000,SIMULASI
+BK-2026-0509,Prasmanan + Joglo,Menu Joglo,"Crepes, Tahu Campur",256,23000,5888000,SIMULASI
+BK-2025-0510,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Jamur Brokoli, Nasi Goreng Oriental, Rolade Ayam, Es Melon Kelapa Muda",336,29000,9744000,SIMULASI
+BK-2025-0510,Prasmanan + Joglo,Menu Joglo,Lontong Kikil,336,13000,4368000,SIMULASI
+BK-2025-0511,Wedding Package,Paket 40 Juta B,"Sup Juanlo, Cah Kangkung Udang, Nasi Kuning, Ayam Bakar, Ikan Dori/Kakap Ala Meuniere, Rolade Daging, Es Teller, Batagor, Lontong Sate, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2025-0512,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Seafood, Ayam Goreng Kremes, Ikan Dori/Kakap Rica-Rica, Lapis Daging, Es Orange Nata De Coco",272,35000,9520000,SIMULASI
+BK-2025-0512,Prasmanan + Joglo,Menu Joglo,"Semanggi, Soto Daging",272,23000,6256000,SIMULASI
+BK-2026-0513,Prasmanan Saja,Paket Spesial 1,"Sup Aneka Jamur, Cah Kangkung Udang, Nasi Goreng Jawa, Koloke, Ikan Dori/Kakap Rica-Rica, Krengsengan Daging, Es Teller",216,35000,7560000,SIMULASI
+BK-2025-0514,Wedding Package,Paket 20 Juta A,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Oriental, Rolade Ayam, Ikan Dori/Kakap Asam Manis, Es Teller, Bakso, Lontong Sate, Salad Buah",1,20000000,20000000,SIMULASI
+BK-2026-0515,Snack Box,Snack Box,"Pizza Mini, Donat Full Coklat",100,9000,900000,SIMULASI
+BK-2026-0516,Prasmanan + Joglo,Paket Spesial 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Biryani, Ayam Lada Hitam, Ikan Dori/Kakap Saus Bangkok, Daging Lada Hitam, Es Buah",152,35000,5320000,SIMULASI
+BK-2026-0516,Prasmanan + Joglo,Menu Joglo,Lontong Sate,152,10000,1520000,SIMULASI
+BK-2026-0517,Prasmanan Saja,Paket Ekonomis 2,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Goreng Kalasan, Ikan Dori/Kakap Asam Manis, Es Teller",176,32000,5632000,SIMULASI
+BK-2026-0518,Prasmanan + Joglo,Paket Spesial 1,"Sup Merah, Cap Cay Goreng, Nasi Goreng Oriental, Koloke, Fu Yung Hai, Daging Sapi Teriyaki, Es Teller",544,35000,19040000,SIMULASI
+BK-2026-0518,Prasmanan + Joglo,Menu Joglo,"Bakso, Batagor",544,20000,10880000,SIMULASI
+BK-2026-0519,Nasi Tumpeng,Nasi Tumpeng 40 Orang,Nasi Tumpeng,1,1200000,1200000,SIMULASI
+BK-2026-0520,Prasmanan Saja,Paket Ekonomis 1,"Sup Merah, Cah Sosis Jagung Muda, Nasi Kebuli, Ayam Canton, Es Manado",248,29000,7192000,SIMULASI
+BK-2026-0521,Nasi Box,Paket Sederhana,-,560,26000,14560000,SIMULASI
+BK-2025-0522,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Oriental, Koloke, Es Oyen",304,29000,8816000,SIMULASI
+BK-2025-0522,Prasmanan + Joglo,Menu Joglo,"Semanggi, Soto Daging",304,23000,6992000,SIMULASI
+BK-2026-0523,Nasi Box,Paket Hemat,-,190,25000,4750000,SIMULASI
+BK-2026-0524,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Asparagus, Cah Jagung Muda Ayam, Nasi Goreng Hongkong, Rolade Ayam, Es Orange Nata De Coco",208,29000,6032000,SIMULASI
+BK-2026-0524,Prasmanan + Joglo,Menu Joglo,Crepes,208,10000,2080000,SIMULASI
+BK-2025-0525,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Jamur Ayam, Nasi Goreng Oriental, Ayam Saus Teriyaki, Es Teller",160,29000,4640000,SIMULASI
+BK-2025-0525,Prasmanan + Joglo,Menu Joglo,"Kebab, Lontong Kupang",160,25000,4000000,SIMULASI
+BK-2025-0525,Prasmanan + Joglo,Nasi Tumpeng 40 Orang,Nasi Tumpeng,1,1200000,1200000,SIMULASI
+BK-2026-0526,Prasmanan Saja,Paket Ekonomis 2,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Biryani, Ayam Goreng Saus Inggris, Asam Asam Dori/Kakap, Es Melon Kelapa Muda",328,32000,10496000,SIMULASI
+BK-2025-0527,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Ikan Asin, Ayam Bakar, Es Orange Nata De Coco",512,29000,14848000,SIMULASI
+BK-2025-0527,Prasmanan + Joglo,Menu Joglo,"Lontong Kikil, Batagor",512,23000,11776000,SIMULASI
+BK-2026-0528,Nasi Box,Paket Spesial,-,130,28000,3640000,SIMULASI
+BK-2026-0529,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Goreng Seafood, Ayam Canton, Ikan Dori/Kakap Rica-Rica, Es Melon Kelapa Muda",464,32000,14848000,SIMULASI
+BK-2026-0529,Prasmanan + Joglo,Menu Joglo,"Crepes, Rujak Cingur",464,23000,10672000,SIMULASI
+BK-2026-0530,Prasmanan Saja,Paket Spesial 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Koloke, Ikan Dori/Kakap Asam Manis, Rendang Daging, Es Campur",152,35000,5320000,SIMULASI
+BK-2026-0530,Prasmanan Saja,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2026-0531,Snack Box,Snack Box,"Mac Brulee Cheese, Pie Brownies, Zupa Zupa",130,16500,2145000,SIMULASI
+BK-2026-0532,Snack Box,Snack Box,"Roti Pisang, Pie Brownies, Risoles",140,12500,1750000,SIMULASI
+BK-2026-0533,Snack Box,Snack Box,"Pastel Ayam, Soes Choux, Kue Lumpur",160,14000,2240000,SIMULASI
+BK-2026-0534,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Seafood, Ayam Goreng Saus Inggris, Fu Yung Hai, Es Teller",280,32000,8960000,SIMULASI
+BK-2025-0535,Wedding Package,Paket 20 Juta B,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Koloke, Es Dawet, Pempek Palembang, Siomay, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2025-0536,Prasmanan + Joglo,Paket Spesial 2,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Jawa, Rolade Ayam, Ikan Dori/Kakap Acar Kuning, Daging Sapi Teriyaki, Es Teller, Fruit Salad",512,41000,20992000,SIMULASI
+BK-2025-0536,Prasmanan + Joglo,Menu Joglo,"Lontong Kikil, Semanggi",512,23000,11776000,SIMULASI
+BK-2026-0537,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Asparagus, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Bakar, Es Manado",368,29000,10672000,SIMULASI
+BK-2026-0537,Prasmanan + Joglo,Menu Joglo,"Crepes, Beef Steak Lidah",368,25000,9200000,SIMULASI
+BK-2026-0538,Nasi Box,Paket Istimewa,-,110,30000,3300000,SIMULASI
+BK-2026-0539,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Seafood, Ayam Goreng Saus Thailand, Ikan Dori/Kakap Acar Kuning, Rendang Daging, Es Puter",688,35000,24080000,SIMULASI
+BK-2026-0539,Prasmanan + Joglo,Menu Joglo,"Semanggi, Kebab",688,20000,13760000,SIMULASI
+BK-2026-0540,Nasi Box,Paket Spesial,-,160,28000,4480000,SIMULASI
+BK-2026-0541,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Macam-Macam Puding",432,29000,12528000,SIMULASI
+BK-2026-0541,Prasmanan + Joglo,Menu Joglo,"Batagor, Pempek Palembang",432,20000,8640000,SIMULASI
+BK-2025-0542,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cah Kangkung Udang, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Pesmol, Daging Lada Hitam, Es Buah",704,35000,24640000,SIMULASI
+BK-2025-0542,Prasmanan + Joglo,Menu Joglo,Martabak,704,7000,4928000,SIMULASI
+BK-2025-0543,Wedding Package,Paket 15 Juta A,"Sup Ayam, Cah Tofu, Nasi Goreng Oriental, Koloke, Ikan Dori/Kakap Rica-Rica, Es Manado, Crepes, Kebab, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0544,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Juanlo, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Saus Bangkok, Es Manado",464,32000,14848000,SIMULASI
+BK-2025-0544,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,464,10000,4640000,SIMULASI
+BK-2026-0545,Wedding Package,Paket 15 Juta A,"Sup Asparagus, Cap Cay Goreng, Nasi Kuning, Ayam Rica-Rica, Ikan Dori/Kakap Asam Manis, Es Manado, Semanggi, Pempek Palembang, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2026-0546,Snack Box,Snack Box,"Lumpia, Soes Choux",140,8500,1190000,SIMULASI
+BK-2026-0547,Nasi Box,Paket Sederhana,-,140,26000,3640000,SIMULASI
+BK-2026-0548,Nasi Box,Paket Sederhana,-,210,26000,5460000,SIMULASI
+BK-2026-0549,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Merah, Cah Sosis Jagung Muda, Nasi Goreng Ikan Asin, Ayam Goreng Tepung, Es Buah",184,29000,5336000,SIMULASI
+BK-2026-0549,Prasmanan + Joglo,Menu Joglo,Crepes,184,10000,1840000,SIMULASI
+BK-2026-0550,Snack Box,Snack Box,"Donat Cheese, Pie Buah Vla, Putu Ayu Suji",100,13500,1350000,SIMULASI
+BK-2026-0551,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Kangkung Udang, Nasi Goreng Hongkong, Koloke, Es Melon Kelapa Muda",176,29000,5104000,SIMULASI
+BK-2026-0551,Prasmanan + Joglo,Menu Joglo,Semanggi,176,10000,1760000,SIMULASI
+BK-2026-0551,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2026-0552,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cah Tofu, Nasi Goreng Seafood, Ayam Goreng Saus Thailand, Bandeng Presto, Es Melon Kelapa Muda",672,32000,21504000,SIMULASI
+BK-2026-0552,Prasmanan + Joglo,Menu Joglo,"Soto Daging, Semanggi",672,23000,15456000,SIMULASI
+BK-2026-0553,Prasmanan Saja,Paket Ekonomis 1,"Sup Makaroni, Cah Sosis Jagung Muda, Nasi Goreng Seafood, Koloke, Es Melon Kelapa Muda",264,29000,7656000,SIMULASI
+BK-2026-0554,Nasi Box,Paket Hemat,-,100,25000,2500000,SIMULASI
+BK-2026-0555,Nasi Box,Paket Spesial,-,100,28000,2800000,SIMULASI
+BK-2026-0556,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cah Jamur Ayam, Nasi Goreng Seafood, Ayam Kecap, Ikan Dori/Kakap Saus Bangkok, Daging Sapi Teriyaki, Es Manado",688,35000,24080000,SIMULASI
+BK-2026-0556,Prasmanan + Joglo,Menu Joglo,"Crepes, Lontong Kikil",688,23000,15824000,SIMULASI
+BK-2026-0557,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Jamur+Puyuh, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Kremes, Es Teller",240,29000,6960000,SIMULASI
+BK-2026-0557,Prasmanan + Joglo,Menu Joglo,"Siomay, Pempek Palembang",240,20000,4800000,SIMULASI
+BK-2026-0558,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Makaroni, Cap Cay Goreng, Nasi Goreng Hongkong, Rolade Ayam, Ikan Dori/Kakap Sambal Matah, Es Melon Kelapa Muda",240,32000,7680000,SIMULASI
+BK-2026-0558,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,240,10000,2400000,SIMULASI
+BK-2025-0559,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Jagung Muda Ayam, Nasi Goreng Ikan Asin, Ayam Goreng Kremes, Es Teller",448,29000,12992000,SIMULASI
+BK-2025-0559,Prasmanan + Joglo,Menu Joglo,"Crepes, Gado-Gado Joglo",448,20000,8960000,SIMULASI
+BK-2026-0560,Snack Box,Snack Box,"Sosis Solo, Mac Brulee Cheese",240,9000,2160000,SIMULASI
+BK-2026-0561,Nasi Box,Paket Spesial,-,250,28000,7000000,SIMULASI
+BK-2025-0562,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Koloke, Es Dawet",208,29000,6032000,SIMULASI
+BK-2025-0562,Prasmanan + Joglo,Menu Joglo,Tahu Campur,208,13000,2704000,SIMULASI
+BK-2026-0563,Snack Box,Snack Box,"Sosis Mayo, Pie Red Velvet, Putu Ayu Suji",200,12500,2500000,SIMULASI
+BK-2026-0564,Snack Box,Snack Box,"Roti Pisang, Lapis Kukus Keju, Putu Ayu Suji",110,12000,1320000,SIMULASI
+BK-2026-0565,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cah Tofu, Nasi Kuning, Ayam Kecap, Ikan Dori/Kakap Asam Manis, Daging Sapi Teriyaki, Es Manado",352,35000,12320000,SIMULASI
+BK-2026-0565,Prasmanan + Joglo,Menu Joglo,Dimsum,352,15000,5280000,SIMULASI
+BK-2025-0566,Wedding Package,Paket 40 Juta B,"Sup Aneka Jamur, Cah Jamur Ayam, Nasi Goreng Oriental, Ayam Woku-woku, Ikan Dori/Kakap Asam Manis, Daging Sapi Teriyaki, Es Buah, Bakso, Lontong Sate, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2026-0567,Prasmanan + Joglo,Paket Spesial 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Asam Asam Dori/Kakap, Krengsengan Daging, Es Orange Nata De Coco",224,35000,7840000,SIMULASI
+BK-2026-0567,Prasmanan + Joglo,Menu Joglo,Siomay,224,10000,2240000,SIMULASI
+BK-2026-0568,Menu Tradisional,Paket Ekonomi,-,110,29000,3190000,SIMULASI
+BK-2026-0569,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cap Cay Goreng, Nasi Kebuli, Koloke, Asam Asam Dori/Kakap, Es Teller",384,32000,12288000,SIMULASI
+BK-2026-0569,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,384,10000,3840000,SIMULASI
+BK-2026-0570,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Goreng Hongkong, Ayam Garang Asem, Es Buah",368,29000,10672000,SIMULASI
+BK-2026-0570,Prasmanan + Joglo,Menu Joglo,Crepes,368,10000,3680000,SIMULASI
+BK-2026-0571,Snack Box,Snack Box,"Cake Roll, Donat Full Coklat",130,9000,1170000,SIMULASI
+BK-2026-0572,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Tofu, Nasi Kuning, Ayam Woku-woku, Es Puter",240,29000,6960000,SIMULASI
+BK-2026-0572,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,240,10000,2400000,SIMULASI
+BK-2026-0572,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2026-0573,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cah Jamur Ayam, Nasi Kebuli, Ayam Katsu, Ikan Dori/Kakap Sambal Matah, Semur Daging, Es Manado",368,35000,12880000,SIMULASI
+BK-2026-0573,Prasmanan + Joglo,Menu Joglo,Batagor,368,10000,3680000,SIMULASI
+BK-2026-0574,Nasi Box,Paket Spesial,-,100,28000,2800000,SIMULASI
+BK-2026-0575,Nasi Box,Paket Hemat,-,120,25000,3000000,SIMULASI
+BK-2026-0576,Menu Tradisional,Paket Ekonomi,-,130,29000,3770000,SIMULASI
+BK-2026-0577,Nasi Box,Paket Hemat,-,130,25000,3250000,SIMULASI
+BK-2026-0578,Nasi Box,Paket Sederhana,-,130,26000,3380000,SIMULASI
+BK-2026-0579,Nasi Box,Paket Sederhana,-,180,26000,4680000,SIMULASI
+BK-2025-0580,Nasi Box,Paket Sederhana,-,140,26000,3640000,SIMULASI
+BK-2025-0581,Prasmanan + Joglo,Paket Spesial 2,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Hongkong, Koloke, Ikan Dori/Kakap Rica-Rica, Daging Sapi Teriyaki, Es Manado, Russian Salad",432,41000,17712000,SIMULASI
+BK-2025-0581,Prasmanan + Joglo,Menu Joglo,Beef Steak Lidah,432,15000,6480000,SIMULASI
+BK-2026-0582,Prasmanan + Joglo,Paket Spesial 2,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Kebuli, Ayam Kecap, Ikan Dori/Kakap Asam Manis, Sate Daging, Es Orange Nata De Coco, Mixed Salad",432,41000,17712000,SIMULASI
+BK-2026-0582,Prasmanan + Joglo,Menu Joglo,Crepes,432,10000,4320000,SIMULASI
+BK-2026-0583,Prasmanan + Joglo,Paket Spesial 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Seafood, Ayam Woku-woku, Ikan Dori/Kakap Asam Manis, Rendang Daging, Es Melon Kelapa Muda",176,35000,6160000,SIMULASI
+BK-2026-0583,Prasmanan + Joglo,Menu Joglo,"Gado-Gado Joglo, Semanggi",176,20000,3520000,SIMULASI
+BK-2026-0584,Nasi Tumpeng,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2026-0585,Nasi Box,Paket Sederhana,-,330,26000,8580000,SIMULASI
+BK-2026-0586,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Kebuli, Ayam Saus Teriyaki, Es Buah",168,29000,4872000,SIMULASI
+BK-2026-0586,Prasmanan + Joglo,Menu Joglo,Lontong Sate,168,10000,1680000,SIMULASI
+BK-2025-0587,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Asparagus, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Goreng Kalasan, Es Manado",176,29000,5104000,SIMULASI
+BK-2025-0587,Prasmanan + Joglo,Menu Joglo,"Siomay, Batagor",176,20000,3520000,SIMULASI
+BK-2025-0587,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2026-0588,Wedding Package,Paket 40 Juta A,"Sup Merah, Cah Kangkung Udang, Nasi Goreng Hongkong, Ayam Kecap, Ikan Dori/Kakap Acar Kuning, Macam-Macam Puding, Pempek Palembang, Semanggi, Beef Steak Lidah, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2026-0589,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Kangkung Udang, Nasi Goreng Jawa, Rolade Ayam, Macam-Macam Puding",384,29000,11136000,SIMULASI
+BK-2026-0589,Prasmanan + Joglo,Menu Joglo,"Soto Daging, Bakso",384,23000,8832000,SIMULASI
+BK-2026-0590,Menu Tradisional,Paket Ekonomi,-,380,29000,11020000,SIMULASI
+BK-2026-0591,Nasi Tumpeng,Nasi Tumpeng 40 Orang,Nasi Tumpeng,1,1200000,1200000,SIMULASI
+BK-2025-0592,Nasi Box,Paket Sederhana,-,230,26000,5980000,SIMULASI
+BK-2025-0593,Menu Tradisional,Paket Istimewa,-,250,35000,8750000,SIMULASI
+BK-2026-0594,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Jawa, Ayam Canton, Es Manado",240,29000,6960000,SIMULASI
+BK-2026-0594,Prasmanan + Joglo,Menu Joglo,Batagor,240,10000,2400000,SIMULASI
+BK-2026-0595,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Koloke, Bandeng Presto, Daging Sapi Teriyaki, Macam-Macam Puding",576,35000,20160000,SIMULASI
+BK-2026-0595,Prasmanan + Joglo,Menu Joglo,Bakso,576,10000,5760000,SIMULASI
+BK-2026-0596,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cah Jamur Ayam, Nasi Goreng Ikan Asin, Koloke, Ikan Dori/Kakap Asam Manis, Es Teller",192,32000,6144000,SIMULASI
+BK-2026-0596,Prasmanan + Joglo,Menu Joglo,"Batagor, Crepes",192,20000,3840000,SIMULASI
+BK-2026-0597,Prasmanan + Joglo,Paket Spesial 1,"Sup Merah, Cah Sosis Jagung Muda, Nasi Biryani, Ayam Canton, Asam Asam Dori/Kakap, Daging Sapi Teriyaki, Es Melon Kelapa Muda",152,35000,5320000,SIMULASI
+BK-2026-0597,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,152,10000,1520000,SIMULASI
+BK-2026-0598,Snack Box,Snack Box,"Quiche Lorraine, Pastel Ayam",100,9500,950000,SIMULASI
+BK-2026-0599,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Goreng Jawa, Koloke, Es Manado",256,29000,7424000,SIMULASI
+BK-2026-0599,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,256,10000,2560000,SIMULASI
+BK-2026-0600,Menu Tradisional,Paket Istimewa,-,130,35000,4550000,SIMULASI
+BK-2026-0601,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Rica-Rica, Fu Yung Hai, Daging Lada Hitam, Es Manado",280,35000,9800000,SIMULASI
+BK-2026-0601,Prasmanan + Joglo,Menu Joglo,Beef Steak Lidah,280,15000,4200000,SIMULASI
+BK-2026-0602,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cah Jagung Muda Ayam, Nasi Goreng Oriental, Ayam Kecap, Ikan Dori/Kakap Rica-Rica, Es Melon Kelapa Muda",152,32000,4864000,SIMULASI
+BK-2026-0602,Prasmanan + Joglo,Menu Joglo,Bakso,152,10000,1520000,SIMULASI
+BK-2025-0603,Prasmanan + Joglo,Paket Spesial 2,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Goreng Ikan Asin, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Acar Kuning, Daging Sapi Teriyaki, Es Puter, Gado-Gado",352,41000,14432000,SIMULASI
+BK-2025-0603,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Takoyaki",352,20000,7040000,SIMULASI
+BK-2026-0604,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Kalasan, Bandeng Presto, Es Melon Kelapa Muda",272,32000,8704000,SIMULASI
+BK-2026-0604,Prasmanan + Joglo,Menu Joglo,"Gado-Gado Joglo, Martabak",272,17000,4624000,SIMULASI
+BK-2026-0605,Prasmanan Saja,Paket Ekonomis 2,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Kuning, Koloke, Ikan Dori/Kakap Asam Manis, Es Dawet",200,32000,6400000,SIMULASI
+BK-2026-0606,Nasi Box,Paket Hemat,-,150,25000,3750000,SIMULASI
+BK-2026-0607,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Goreng Laos, Es Teller",432,29000,12528000,SIMULASI
+BK-2026-0607,Prasmanan + Joglo,Menu Joglo,Lontong Sate,432,10000,4320000,SIMULASI
+BK-2026-0607,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2026-0608,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Jamur Brokoli, Nasi Goreng Hongkong, Ayam Goreng Kalasan, Es Melon Kelapa Muda",416,29000,12064000,SIMULASI
+BK-2026-0608,Prasmanan + Joglo,Menu Joglo,"Semanggi, Gado-Gado Joglo",416,20000,8320000,SIMULASI
+BK-2026-0609,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Jamur+Puyuh, Cah Sosis Jagung Muda, Nasi Kuning, Ayam Garang Asem, Asam Asam Dori/Kakap, Es Campur",320,32000,10240000,SIMULASI
+BK-2026-0609,Prasmanan + Joglo,Menu Joglo,"Kebab, Lontong Kupang",320,25000,8000000,SIMULASI
+BK-2026-0610,Nasi Box,Paket Istimewa,-,220,30000,6600000,SIMULASI
+BK-2026-0611,Snack Box,Snack Box,"Bombo, Roti Pisang",260,8000,2080000,SIMULASI
+BK-2026-0612,Snack Box,Snack Box,"Sosis Mayo, Roll Cake Cheese Velvet, Kue Lumpur",160,15000,2400000,SIMULASI
+BK-2026-0613,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Rica-Rica, Ikan Dori/Kakap Acar Kuning, Es Melon Kelapa Muda",320,32000,10240000,SIMULASI
+BK-2026-0613,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,320,10000,3200000,SIMULASI
+BK-2026-0613,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2026-0614,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Jamur Brokoli, Nasi Kebuli, Ayam Goreng Saus Inggris, Es Melon Kelapa Muda",160,29000,4640000,SIMULASI
+BK-2026-0614,Prasmanan + Joglo,Menu Joglo,"Beef Steak Lidah, Jajan Madura",160,22000,3520000,SIMULASI
+BK-2026-0615,Nasi Box,Paket Hemat,-,200,25000,5000000,SIMULASI
+BK-2026-0616,Snack Box,Snack Box,"Eclairs Pie, Pie Brownies",320,10000,3200000,SIMULASI
+BK-2026-0617,Snack Box,Snack Box,"Cake Roll, Brownies Lumer",120,9000,1080000,SIMULASI
+BK-2026-0618,Nasi Box,Paket Spesial,-,300,28000,8400000,SIMULASI
+BK-2026-0619,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cah Jamur Brokoli, Nasi Goreng Hongkong, Rolade Ayam, Asam Asam Dori/Kakap, Daging Rica-Rica, Macam-Macam Puding",544,35000,19040000,SIMULASI
+BK-2026-0619,Prasmanan + Joglo,Menu Joglo,"Soto Daging, Crepes",544,23000,12512000,SIMULASI
+BK-2026-0620,Joglo Standar,Menu Joglo,"Takoyaki, Batagor, Lontong Sate",320,30000,9600000,SIMULASI
+BK-2026-0621,Nasi Box,Paket Sederhana,-,100,26000,2600000,SIMULASI
+BK-2026-0622,Nasi Box,Paket Spesial,-,200,28000,5600000,SIMULASI
+BK-2026-0623,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Kecap, Ikan Dori/Kakap Asam Manis, Es Manado",528,32000,16896000,SIMULASI
+BK-2026-0623,Prasmanan + Joglo,Menu Joglo,Lontong Sate,528,10000,5280000,SIMULASI
+BK-2026-0623,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,2,2300000,4600000,SIMULASI
+BK-2026-0624,Wedding Package,Paket 40 Juta B,"Sup Asparagus, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Woku-woku, Pesmol, Daging Rica-Rica, Es Teller, Crepes, Lontong Sate, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2026-0625,Nasi Box,Paket Hemat,-,160,25000,4000000,SIMULASI
+BK-2026-0626,Nasi Box,Paket Sederhana,-,200,26000,5200000,SIMULASI
+BK-2026-0627,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Kangkung Udang, Nasi Goreng Oriental, Rolade Ayam, Fu Yung Hai, Es Teller",152,32000,4864000,SIMULASI
+BK-2026-0627,Prasmanan + Joglo,Menu Joglo,Lontong Sate,152,10000,1520000,SIMULASI
+BK-2025-0628,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Juanlo, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Rica-Rica, Macam-Macam Puding",384,29000,11136000,SIMULASI
+BK-2025-0628,Prasmanan + Joglo,Menu Joglo,"Bakso, Semanggi",384,20000,7680000,SIMULASI
+BK-2026-0629,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Rolade Ayam, Ikan Dori/Kakap Asam Manis, Es Dawet",416,32000,13312000,SIMULASI
+BK-2026-0629,Prasmanan + Joglo,Menu Joglo,"Batagor, Bakso",416,20000,8320000,SIMULASI
+BK-2026-0630,Nasi Tumpeng,Nasi Tumpeng 20 Orang,Nasi Tumpeng,2,600000,1200000,SIMULASI
+BK-2026-0631,Snack Box,Snack Box,"Brownies Lumer Cream Cheese, Rotiboy, Cake Roll",180,13500,2430000,SIMULASI
+BK-2026-0632,Nasi Box,Paket Istimewa,-,330,30000,9900000,SIMULASI
+BK-2026-0633,Nasi Box,Paket Sederhana,-,320,26000,8320000,SIMULASI
+BK-2026-0634,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Kecap, Ikan Dori/Kakap Rica-Rica, Es Melon Kelapa Muda",592,32000,18944000,SIMULASI
+BK-2026-0634,Prasmanan + Joglo,Menu Joglo,"Takoyaki, Bubur Pasar",592,17000,10064000,SIMULASI
+BK-2026-0635,Nasi Box,Paket Spesial,-,390,28000,10920000,SIMULASI
+BK-2026-0636,Prasmanan Saja,Paket Ekonomis 1,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Seafood, Rolade Ayam, Es Campur",152,29000,4408000,SIMULASI
+BK-2026-0636,Prasmanan Saja,Tambahan,Kambing Guling 1 Ekor,2,2300000,4600000,SIMULASI
+BK-2026-0637,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Asparagus, Cah Jamur Ayam, Nasi Goreng Seafood, Ayam Bakar, Ikan Dori/Kakap Asam Manis, Es Manado",152,32000,4864000,SIMULASI
+BK-2026-0637,Prasmanan + Joglo,Menu Joglo,Batagor,152,10000,1520000,SIMULASI
+BK-2026-0638,Wedding Package,Paket 15 Juta A,"Sup Makaroni, Cah Jagung Muda Ayam, Nasi Kebuli, Ayam Garang Asem, Bandeng Presto, Es Campur, Gado-Gado Joglo, Takoyaki, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2026-0639,Menu Tradisional,Paket Istimewa,-,180,35000,6300000,SIMULASI
+BK-2026-0640,Snack Box,Snack Box,"Brownies Lumer Cream Cheese, Mac Schotel",310,10500,3255000,SIMULASI
+BK-2026-0641,Prasmanan Saja,Paket Ekonomis 1,"Sup Asparagus, Cap Cay Goreng, Nasi Goreng Oriental, Koloke, Es Teller",264,29000,7656000,SIMULASI
+BK-2026-0642,Prasmanan + Joglo,Paket Spesial 1,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Oriental, Rolade Ayam, Bandeng Presto, Rolade Daging, Es Manado",224,35000,7840000,SIMULASI
+BK-2026-0642,Prasmanan + Joglo,Menu Joglo,"Siomay, Batagor",224,20000,4480000,SIMULASI
+BK-2026-0643,Menu Tradisional,Paket Ekonomi,-,670,29000,19430000,SIMULASI
+BK-2026-0644,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Kecap, Asam Asam Dori/Kakap, Semur Daging, Es Dawet",368,35000,12880000,SIMULASI
+BK-2026-0644,Prasmanan + Joglo,Menu Joglo,Siomay,368,10000,3680000,SIMULASI
+BK-2026-0645,Nasi Box,Paket Spesial,-,110,28000,3080000,SIMULASI
+BK-2026-0646,Wedding Package,Paket 20 Juta B,"Sup Asparagus, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Es Oyen, Batagor, Lontong Sate, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2026-0647,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Katsu, Ikan Dori/Kakap Asam Manis, Es Teller",176,32000,5632000,SIMULASI
+BK-2026-0647,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,176,10000,1760000,SIMULASI
+BK-2026-0648,Snack Box,Snack Box,"Puding Coklat Fruits, Sosis Mayo",380,9000,3420000,SIMULASI
+BK-2026-0649,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Garang Asem, Bandeng Presto, Es Teller",152,32000,4864000,SIMULASI
+BK-2026-0650,Snack Box,Snack Box,"Puding Coklat Fruits, Brownies Lumer Cream Cheese, Soes Pie",100,15000,1500000,SIMULASI
+BK-2026-0651,Nasi Box,Paket Hemat,-,170,25000,4250000,SIMULASI
+BK-2026-0652,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cah Jagung Muda Ayam, Nasi Goreng Ikan Asin, Ayam Goreng Kremes, Ikan Dori/Kakap Rica-Rica, Es Buah",192,32000,6144000,SIMULASI
+BK-2026-0652,Prasmanan + Joglo,Menu Joglo,"Takoyaki, Pempek Palembang",192,20000,3840000,SIMULASI
+BK-2026-0653,Snack Box,Snack Box,"Kue Lumpur, Roll Cake Cheese Velvet, Soes Choux",210,15500,3255000,SIMULASI
+BK-2026-0654,Wedding Package,Paket 15 Juta B,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Ikan Asin, Ayam Goreng Saus Inggris, Es Dawet, Kebab, Semanggi, Pempek Palembang, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2026-0655,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Goreng Tepung, Bandeng Presto, Daging Sapi Teriyaki, Es Manado",752,35000,26320000,SIMULASI
+BK-2026-0655,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Dimsum",752,25000,18800000,SIMULASI
+BK-2026-0656,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Juanlo, Cah Jamur Ayam, Nasi Goreng Hongkong, Ayam Woku-woku, Es Manado",384,29000,11136000,SIMULASI
+BK-2026-0656,Prasmanan + Joglo,Menu Joglo,"Kebab, Crepes",384,20000,7680000,SIMULASI
+BK-2026-0657,Nasi Box,Paket Sederhana,-,310,26000,8060000,SIMULASI
+BK-2026-0658,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Jamur Brokoli, Nasi Kuning, Ayam Canton, Es Teller",240,29000,6960000,SIMULASI
+BK-2026-0658,Prasmanan + Joglo,Menu Joglo,Takoyaki,240,10000,2400000,SIMULASI
+BK-2026-0659,Snack Box,Snack Box,"Kue Sus, Risoles, Roti Pisang",160,13000,2080000,SIMULASI
+BK-2026-0660,Wedding Package,Paket 20 Juta B,"Sup Aneka Jamur, Cah Jamur Ayam, Nasi Goreng Oriental, Ayam Goreng Tepung, Es Buah, Bakso, Kebab, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2026-0661,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Garang Asem, Es Campur",416,29000,12064000,SIMULASI
+BK-2026-0661,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Kebab",416,20000,8320000,SIMULASI
+BK-2026-0662,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Jawa, Ayam Goreng Tepung, Asam Asam Dori/Kakap, Es Manado",152,32000,4864000,SIMULASI
+BK-2026-0662,Prasmanan + Joglo,Menu Joglo,Lontong Sate,152,10000,1520000,SIMULASI
+BK-2026-0663,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Jawa, Ayam Goreng Saus Thailand, Es Manado",464,29000,13456000,SIMULASI
+BK-2026-0663,Prasmanan + Joglo,Menu Joglo,"Gado-Gado Joglo, Martabak",464,17000,7888000,SIMULASI
+BK-2026-0664,Nasi Box,Paket Spesial,-,110,28000,3080000,SIMULASI
+BK-2026-0665,Prasmanan + Joglo,Paket Spesial 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Kecap, Ikan Dori/Kakap Asam Manis, Daging Lada Hitam, Macam-Macam Puding, Gado-Gado",528,41000,21648000,SIMULASI
+BK-2026-0665,Prasmanan + Joglo,Menu Joglo,"Martabak, Crepes",528,17000,8976000,SIMULASI
+BK-2026-0666,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Merah, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Garang Asem, Es Melon Kelapa Muda",192,29000,5568000,SIMULASI
+BK-2026-0666,Prasmanan + Joglo,Menu Joglo,Bakso,192,10000,1920000,SIMULASI
+BK-2026-0666,Prasmanan + Joglo,Nasi Tumpeng 40 Orang,Nasi Tumpeng,1,1200000,1200000,SIMULASI
+BK-2026-0667,Nasi Box,Paket Spesial,-,130,28000,3640000,SIMULASI
+BK-2026-0668,Nasi Box,Paket Istimewa,-,130,30000,3900000,SIMULASI
+BK-2026-0669,Wedding Package,Paket 40 Juta B,"Sup Merah, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Koloke, Ikan Dori/Kakap Acar Kuning, Krengsengan Daging, Es Orange Nata De Coco, Gado-Gado Joglo, Crepes, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2026-0670,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Juanlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Lada Hitam, Es Teller",544,29000,15776000,SIMULASI
+BK-2026-0670,Prasmanan + Joglo,Menu Joglo,Siomay,544,10000,5440000,SIMULASI
+BK-2026-0671,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Tofu, Nasi Goreng Jawa, Ayam Woku-woku, Es Teller",528,29000,15312000,SIMULASI
+BK-2026-0671,Prasmanan + Joglo,Menu Joglo,Beef Steak Lidah,528,15000,7920000,SIMULASI
+BK-2026-0672,Prasmanan Saja,Paket Spesial 2,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Asam Manis, Daging Lada Hitam, Es Melon Kelapa Muda, Asinan Jakarta",280,41000,11480000,SIMULASI
+BK-2026-0672,Prasmanan Saja,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2026-0673,Nasi Box,Paket Hemat,-,120,25000,3000000,SIMULASI
+BK-2026-0674,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Jamur Ayam, Nasi Goreng Hongkong, Koloke, Es Teller",272,29000,7888000,SIMULASI
+BK-2026-0674,Prasmanan + Joglo,Menu Joglo,Semanggi,272,10000,2720000,SIMULASI
+BK-2026-0675,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Goreng Tepung, Ikan Dori/Kakap Saus Bangkok, Es Teller",272,32000,8704000,SIMULASI
+BK-2026-0675,Prasmanan + Joglo,Menu Joglo,"Takoyaki, Gado-Gado Joglo",272,20000,5440000,SIMULASI
+BK-2026-0676,Snack Box,Snack Box,"Pie Red Velvet, Lemper Ayam, Sosis Solo",120,12500,1500000,SIMULASI
+BK-2026-0677,Snack Box,Snack Box,"Roti Keju Coklat, Kue Lumpur, Roll Cake Cheese Velvet",100,15000,1500000,SIMULASI
+BK-2026-0678,Nasi Box,Paket Sederhana,-,130,26000,3380000,SIMULASI
+BK-2026-0679,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Merah, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Lada Hitam, Es Dawet",704,29000,20416000,SIMULASI
+BK-2026-0679,Prasmanan + Joglo,Menu Joglo,Crepes,704,10000,7040000,SIMULASI
+BK-2026-0680,Wedding Package,Paket 40 Juta A,"Sup Asparagus, Cap Cay Goreng, Nasi Goreng Oriental, Koloke, Ikan Dori/Kakap Asam Manis, Es Melon Kelapa Muda, Pempek Palembang, Crepes, Dimsum, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2026-0681,Wedding Package,Paket 15 Juta A,"Sup Aneka Jamur, Cah Kangkung Udang, Nasi Goreng Jawa, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Acar Kuning, Es Teller, Lontong Sate, Batagor, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2026-0682,Nasi Box,Paket Hemat,-,140,25000,3500000,SIMULASI
+BK-2026-0683,Prasmanan + Joglo,Paket Spesial 2,"Sup Asparagus, Cah Tofu, Nasi Goreng Oriental, Ayam Garang Asem, Pesmol, Sate Daging, Es Melon Kelapa Muda, Gado-Gado",416,41000,17056000,SIMULASI
+BK-2026-0683,Prasmanan + Joglo,Menu Joglo,"Lontong Kupang, Gado-Gado Joglo",416,25000,10400000,SIMULASI
+BK-2026-0684,Wedding Package,Paket 20 Juta B,"Sup Juanlo, Cap Cay Goreng, Nasi Biryani, Ayam Garang Asem, Es Dawet, Kebab, Gado-Gado Joglo, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2026-0685,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Asam Manis, Es Puter",168,32000,5376000,SIMULASI
+BK-2026-0686,Nasi Box,Paket Spesial,-,130,28000,3640000,SIMULASI
+BK-2026-0687,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Jagung Muda Ayam, Nasi Kuning, Rolade Ayam, Es Dawet",152,29000,4408000,SIMULASI
+BK-2026-0687,Prasmanan + Joglo,Menu Joglo,Lontong Kikil,152,13000,1976000,SIMULASI
+BK-2026-0688,Nasi Tumpeng,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2026-0689,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cap Cay Goreng, Nasi Biryani, Rolade Ayam, Fu Yung Hai, Es Teller",272,32000,8704000,SIMULASI
+BK-2026-0689,Prasmanan + Joglo,Menu Joglo,Siomay,272,10000,2720000,SIMULASI
+BK-2026-0689,Prasmanan + Joglo,Nasi Tumpeng 40 Orang,Nasi Tumpeng,1,1200000,1200000,SIMULASI
+BK-2026-0690,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Kangkung Udang, Nasi Goreng Oriental, Ayam Bakar, Ikan Dori/Kakap Asam Manis, Es Manado",208,32000,6656000,SIMULASI
+BK-2026-0690,Prasmanan + Joglo,Menu Joglo,Batagor,208,10000,2080000,SIMULASI
+BK-2026-0690,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2026-0691,Nasi Box,Paket Hemat,-,280,25000,7000000,SIMULASI
+BK-2025-0692,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cap Cay Goreng, Nasi Biryani, Koloke, Es Teller",336,29000,9744000,SIMULASI
+BK-2025-0692,Prasmanan + Joglo,Menu Joglo,"Bakso, Batagor",336,20000,6720000,SIMULASI
+BK-2026-0693,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Asparagus, Cah Tofu, Nasi Goreng Hongkong, Ayam Katsu, Es Melon Kelapa Muda",160,29000,4640000,SIMULASI
+BK-2026-0693,Prasmanan + Joglo,Menu Joglo,"Bakso, Takoyaki",160,20000,3200000,SIMULASI
+BK-2026-0694,Snack Box,Snack Box,"Pie Red Velvet, Bolu Pelangi",430,8500,3655000,SIMULASI
+BK-2026-0695,Menu Tradisional,Paket Ekonomi,-,470,29000,13630000,SIMULASI
+BK-2026-0696,Prasmanan + Joglo,Paket Spesial 1,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Rica-Rica, Ikan Dori/Kakap Sambal Matah, Lapis Daging, Es Teller",192,35000,6720000,SIMULASI
+BK-2026-0696,Prasmanan + Joglo,Menu Joglo,"Batagor, Dimsum",192,25000,4800000,SIMULASI
+BK-2026-0697,Prasmanan + Joglo,Paket Spesial 2,"Sup Juanlo, Cah Tofu, Nasi Goreng Ikan Asin, Ayam Goreng Kremes, Ikan Dori/Kakap Dabu-dabu, Daging Lada Hitam, Es Manado, Asinan Jakarta",192,41000,7872000,SIMULASI
+BK-2026-0697,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Jajan Madura",192,17000,3264000,SIMULASI
+BK-2026-0698,Wedding Package,Paket 15 Juta B,"Sup Juanlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Es Orange Nata De Coco, Lontong Sate, Gado-Gado Joglo, Crepes, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2026-0699,Nasi Box,Paket Istimewa,-,100,30000,3000000,SIMULASI
+BK-2026-0700,Wedding Package,Paket 40 Juta A,"Sup Merah, Cah Kangkung Udang, Nasi Goreng Oriental, Ayam Lada Hitam, Ikan Dori/Kakap Asam Manis, Es Melon Kelapa Muda, Lontong Sate, Siomay, Lontong Kupang, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2026-0701,Wedding Package,Paket 40 Juta B,"Sup Ayam, Cah Jamur Ayam, Nasi Goreng Hongkong, Ayam Goreng Kalasan, Ikan Dori/Kakap Asam Manis, Daging Sapi Teriyaki, Es Dawet, Crepes, Lontong Sate, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2026-0702,Prasmanan Saja,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Jamur Brokoli, Nasi Goreng Seafood, Ayam Goreng Saus Inggris, Es Teller",152,29000,4408000,SIMULASI
+BK-2026-0703,Prasmanan Saja,Paket Ekonomis 2,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Koloke, Ikan Dori/Kakap Dabu-dabu, Es Campur",152,32000,4864000,SIMULASI
+BK-2026-0703,Prasmanan Saja,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2025-0704,Prasmanan + Joglo,Paket Spesial 1,"Sup Merah, Cah Jamur Brokoli, Nasi Goreng Hongkong, Ayam Saus Teriyaki, Ikan Dori/Kakap Asam Manis, Rolade Daging, Es Orange Nata De Coco",352,35000,12320000,SIMULASI
+BK-2025-0704,Prasmanan + Joglo,Menu Joglo,Rujak Cingur,352,13000,4576000,SIMULASI
+BK-2026-0705,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Asparagus, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Koloke, Es Manado",352,29000,10208000,SIMULASI
+BK-2026-0705,Prasmanan + Joglo,Menu Joglo,"Siomay, Pempek Palembang",352,20000,7040000,SIMULASI
+BK-2026-0706,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Jamur+Puyuh, Cah Jamur Brokoli, Nasi Kebuli, Ayam Goreng Kalasan, Es Buah",240,29000,6960000,SIMULASI
+BK-2026-0706,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Gado-Gado Joglo",240,20000,4800000,SIMULASI
+BK-2026-0707,Wedding Package,Paket 20 Juta A,"Sup Ayam, Cap Cay Goreng, Nasi Biryani, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Asam Manis, Es Campur, Lontong Sate, Semanggi, Salad Buah",1,20000000,20000000,SIMULASI
+BK-2026-0708,Prasmanan Saja,Paket Ekonomis 1,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Macam-Macam Puding",152,29000,4408000,SIMULASI
+BK-2026-0708,Prasmanan Saja,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2026-0709,Menu Tradisional,Paket Ekonomi,-,370,29000,10730000,SIMULASI
+BK-2026-0710,Wedding Package,Paket 15 Juta B,"Sup Aneka Jamur, Cah Kangkung Udang, Nasi Goreng Seafood, Rolade Ayam, Es Melon Kelapa Muda, Batagor, Bakso, Crepes, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2026-0711,Joglo Standar,Menu Joglo,"Bakso, Tahu Campur, Siomay",304,33000,10032000,SIMULASI
+BK-2026-0712,Prasmanan + Joglo,Paket Spesial 2,"Sup Merah, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Rolade Ayam, Bandeng Presto, Rolade Daging, Es Manado, Fruit Salad",544,41000,22304000,SIMULASI
+BK-2026-0712,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Kebab",544,20000,10880000,SIMULASI
+BK-2026-0713,Nasi Box,Paket Hemat,-,120,25000,3000000,SIMULASI
+BK-2026-0714,Nasi Box,Paket Hemat,-,100,25000,2500000,SIMULASI
+BK-2026-0715,Joglo Standar,Menu Joglo,"Pempek Palembang, Kebab, Siomay",656,30000,19680000,SIMULASI
+BK-2026-0716,Prasmanan Saja,Paket Ekonomis 1,"Sup Juanlo, Cap Cay Goreng, Nasi Goreng Oriental, Koloke, Es Orange Nata De Coco",152,29000,4408000,SIMULASI
+BK-2026-0717,Nasi Box,Paket Hemat,-,100,25000,2500000,SIMULASI
+BK-2026-0718,Prasmanan Saja,Paket Spesial 2,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Rica-Rica, Ikan Dori/Kakap Ala Meuniere, Daging Lada Hitam, Es Teller, Gado-Gado",152,41000,6232000,SIMULASI
+BK-2026-0718,Prasmanan Saja,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2026-0719,Wedding Package,Paket 40 Juta B,"Sup Jamur+Puyuh, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Rolade Ayam, Ikan Dori/Kakap Ala Meuniere, Daging Sapi Teriyaki, Es Melon Kelapa Muda, Bakso, Semanggi, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2026-0720,Wedding Package,Paket 15 Juta B,"Sup Juanlo, Cah Jagung Muda Ayam, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Es Campur, Pempek Palembang, Batagor, Bakso, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2026-0721,Snack Box,Snack Box,"Sosis Solo, Lumpia, Klappert Tart",160,14000,2240000,SIMULASI
+BK-2026-0722,Nasi Box,Paket Hemat,-,180,25000,4500000,SIMULASI
+BK-2026-0723,Snack Box,Snack Box,"Pizza Mini, Bolu Pandan",200,8000,1600000,SIMULASI
+BK-2026-0724,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Jamur Ayam, Nasi Goreng Seafood, Rolade Ayam, Es Dawet",288,29000,8352000,SIMULASI
+BK-2026-0724,Prasmanan + Joglo,Menu Joglo,"Lontong Kikil, Martabak",288,20000,5760000,SIMULASI
+BK-2026-0725,Snack Box,Snack Box,"Roti Keju Coklat, Donat Full Coklat",170,9000,1530000,SIMULASI
+BK-2026-0726,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cah Tofu, Nasi Goreng Oriental, Ayam Rica-Rica, Ikan Dori/Kakap Asam Manis, Daging Sapi Teriyaki, Es Teller",496,35000,17360000,SIMULASI
+BK-2026-0726,Prasmanan + Joglo,Menu Joglo,"Bakso, Batagor",496,20000,9920000,SIMULASI
+BK-2026-0727,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Tofu, Nasi Biryani, Ayam Katsu, Ikan Dori/Kakap Dabu-dabu, Es Teller",320,32000,10240000,SIMULASI
+BK-2026-0727,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Gado-Gado Joglo",320,20000,6400000,SIMULASI
+BK-2026-0728,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Goreng Jawa, Ayam Goreng Tepung, Es Teller",176,29000,5104000,SIMULASI
+BK-2026-0728,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,176,10000,1760000,SIMULASI
+BK-2026-0729,Prasmanan Saja,Paket Spesial 2,"Sup Ayam, Cah Tofu, Nasi Goreng Hongkong, Koloke, Ikan Dori/Kakap Asam Manis, Daging Sapi Teriyaki, Macam-Macam Puding, Mixed Salad",200,41000,8200000,SIMULASI
+BK-2026-0730,Snack Box,Snack Box,"Pie Brownies, Pie Red Velvet, Putu Ayu Suji",210,13000,2730000,SIMULASI
+BK-2026-0731,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Jamur Brokoli, Nasi Goreng Hongkong, Ayam Katsu, Es Manado",192,29000,5568000,SIMULASI
+BK-2026-0731,Prasmanan + Joglo,Menu Joglo,Takoyaki,192,10000,1920000,SIMULASI
+BK-2026-0731,Prasmanan + Joglo,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2026-0732,Nasi Box,Paket Istimewa,-,140,30000,4200000,SIMULASI
+BK-2026-0733,Prasmanan Saja,Paket Ekonomis 2,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Rolade Ayam, Ikan Dori/Kakap Asam Manis, Es Dawet",256,32000,8192000,SIMULASI
+BK-2026-0733,Prasmanan Saja,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2026-0734,Snack Box,Snack Box,"Brownies Lumer Cream Cheese, Lemper Ayam",370,9500,3515000,SIMULASI
+BK-2026-0735,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Asparagus, Cah Kangkung Udang, Nasi Biryani, Koloke, Es Melon Kelapa Muda",400,29000,11600000,SIMULASI
+BK-2026-0735,Prasmanan + Joglo,Menu Joglo,"Bakso, Dimsum",400,25000,10000000,SIMULASI
+BK-2026-0736,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Tofu, Nasi Goreng Hongkong, Rolade Ayam, Es Oyen",320,29000,9280000,SIMULASI
+BK-2026-0736,Prasmanan + Joglo,Menu Joglo,Takoyaki,320,10000,3200000,SIMULASI
+BK-2026-0737,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Makaroni, Cap Cay Goreng, Nasi Goreng Ikan Asin, Ayam Katsu, Es Melon Kelapa Muda",512,29000,14848000,SIMULASI
+BK-2026-0737,Prasmanan + Joglo,Menu Joglo,"Semanggi, Crepes",512,20000,10240000,SIMULASI
+BK-2026-0738,Snack Box,Snack Box,"Pie Brownies, Pizza Mini",100,8500,850000,SIMULASI
+BK-2026-0739,Snack Box,Snack Box,"Bolu Pelangi, Eclairs Pie",140,9500,1330000,SIMULASI
+BK-2026-0740,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Kebuli, Ayam Goreng Saus Thailand, Ikan Dori/Kakap Dabu-dabu, Es Melon Kelapa Muda",152,32000,4864000,SIMULASI
+BK-2026-0740,Prasmanan + Joglo,Menu Joglo,Lontong Kikil,152,13000,1976000,SIMULASI
+BK-2026-0741,Prasmanan Saja,Paket Ekonomis 1,"Sup Kimlo, Cah Jagung Muda Ayam, Nasi Biryani, Ayam Goreng Saus Thailand, Es Teller",152,29000,4408000,SIMULASI
+BK-2026-0742,Wedding Package,Paket 15 Juta B,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Kuning, Ayam Canton, Es Teller, Lontong Sate, Crepes, Gado-Gado Joglo, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2025-0743,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Asparagus, Cap Cay Goreng, Nasi Goreng Hongkong, Rolade Ayam, Es Teller",272,29000,7888000,SIMULASI
+BK-2025-0743,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Tahu Campur",272,23000,6256000,SIMULASI
+BK-2025-0743,Prasmanan + Joglo,Nasi Tumpeng 10 Orang,Nasi Tumpeng,1,300000,300000,SIMULASI
+BK-2026-0744,Nasi Box,Paket Hemat,-,250,25000,6250000,SIMULASI
+BK-2026-0745,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cah Jamur Ayam, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Saus Bangkok, Daging Sapi Teriyaki, Es Orange Nata De Coco",320,35000,11200000,SIMULASI
+BK-2026-0745,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,320,10000,3200000,SIMULASI
+BK-2026-0746,Snack Box,Snack Box,"Pizza Mini, Sosis Solo, Roll Cake Cheese Velvet",200,14000,2800000,SIMULASI
+BK-2026-0747,Nasi Box,Paket Spesial,-,130,28000,3640000,SIMULASI
+BK-2026-0748,Nasi Box,Paket Spesial,-,310,28000,8680000,SIMULASI
+BK-2026-0749,Nasi Box,Paket Spesial,-,190,28000,5320000,SIMULASI
+BK-2026-0750,Snack Box,Snack Box,"Mac Schotel, Kue Sus",120,10000,1200000,SIMULASI
+BK-2026-0751,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cah Jagung Muda Ayam, Nasi Goreng Hongkong, Ayam Lada Hitam, Ikan Dori/Kakap Asam Manis, Rendang Daging, Es Manado",208,35000,7280000,SIMULASI
+BK-2026-0751,Prasmanan + Joglo,Menu Joglo,Takoyaki,208,10000,2080000,SIMULASI
+BK-2026-0752,Nasi Box,Paket Spesial,-,150,28000,4200000,SIMULASI
+BK-2026-0753,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Koloke, Es Melon Kelapa Muda",184,29000,5336000,SIMULASI
+BK-2026-0753,Prasmanan + Joglo,Menu Joglo,Bubur Pasar,184,7000,1288000,SIMULASI
+BK-2026-0754,Snack Box,Snack Box,"Mac Schotel, Lapis Kukus Keju",140,9000,1260000,SIMULASI
+BK-2026-0755,Prasmanan Saja,Paket Ekonomis 1,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Rica-Rica, Es Dawet",184,29000,5336000,SIMULASI
+BK-2026-0755,Prasmanan Saja,Nasi Tumpeng 10 Orang,Nasi Tumpeng,1,300000,300000,SIMULASI
+BK-2026-0756,Nasi Box,Paket Spesial,-,200,28000,5600000,SIMULASI
+BK-2026-0757,Prasmanan + Joglo,Paket Spesial 1,"Sup Asparagus, Cah Jagung Muda Ayam, Nasi Goreng Oriental, Ayam Goreng Kremes, Ikan Dori/Kakap Saus Bangkok, Daging Lada Hitam, Es Melon Kelapa Muda",464,35000,16240000,SIMULASI
+BK-2026-0757,Prasmanan + Joglo,Menu Joglo,"Lontong Kupang, Soto Daging",464,28000,12992000,SIMULASI
+BK-2026-0757,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2026-0758,Snack Box,Snack Box,"Puding Duck 3D, Cake Roll, Risoles",160,13000,2080000,SIMULASI
+BK-2026-0759,Snack Box,Snack Box,"Lapis Kukus Keju, Mac Brulee Cheese",340,9000,3060000,SIMULASI
+BK-2026-0760,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Kebuli, Ayam Goreng Kremes, Es Oyen",224,29000,6496000,SIMULASI
+BK-2026-0760,Prasmanan + Joglo,Menu Joglo,"Bakso, Lontong Sate",224,20000,4480000,SIMULASI
+BK-2026-0761,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cah Tofu, Nasi Goreng Seafood, Ayam Saus Teriyaki, Es Manado",352,29000,10208000,SIMULASI
+BK-2026-0761,Prasmanan + Joglo,Menu Joglo,Jajan Madura,352,7000,2464000,SIMULASI
+BK-2026-0762,Nasi Box,Paket Hemat,-,200,25000,5000000,SIMULASI
+BK-2026-0763,Snack Box,Snack Box,"Quiche Lorraine, Klappert Tart",100,11000,1100000,SIMULASI
+BK-2026-0764,Joglo Standar,Menu Joglo,"Pempek Palembang, Kebab, Crepes",592,30000,17760000,SIMULASI
+BK-2026-0765,Nasi Box,Paket Sederhana,-,110,26000,2860000,SIMULASI
+BK-2026-0766,Nasi Box,Paket Spesial,-,240,28000,6720000,SIMULASI
+BK-2026-0767,Wedding Package,Paket 20 Juta B,"Sup Jamur+Puyuh, Cah Jagung Muda Ayam, Nasi Goreng Hongkong, Ayam Goreng Kalasan, Es Manado, Lontong Sate, Takoyaki, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2026-0768,Prasmanan + Joglo,Paket Spesial 2,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Jawa, Ayam Goreng Kalasan, Asam Asam Dori/Kakap, Daging Sapi Teriyaki, Es Campur, Gado-Gado",384,41000,15744000,SIMULASI
+BK-2026-0768,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,384,10000,3840000,SIMULASI
+BK-2026-0769,Nasi Box,Paket Spesial,-,120,28000,3360000,SIMULASI
+BK-2026-0770,Nasi Box,Paket Sederhana,-,100,26000,2600000,SIMULASI
+BK-2026-0771,Joglo Standar,Menu Joglo,"Takoyaki, Crepes, Batagor",352,30000,10560000,SIMULASI
+BK-2026-0772,Joglo Standar,Menu Joglo,"Gado-Gado Joglo, Beef Steak Lidah, Lontong Sate",272,35000,9520000,SIMULASI
+BK-2026-0773,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cap Cay Goreng, Nasi Kuning, Koloke, Bandeng Presto, Es Dawet",208,32000,6656000,SIMULASI
+BK-2026-0773,Prasmanan + Joglo,Menu Joglo,Siomay,208,10000,2080000,SIMULASI
+BK-2026-0774,Snack Box,Snack Box,"Brownies Lumer Cream Cheese, Soes Choux",150,10000,1500000,SIMULASI
+BK-2026-0775,Snack Box,Snack Box,"Soes Pie, Puding Duck 3D, Lemper Ayam",140,13500,1890000,SIMULASI
+BK-2026-0776,Nasi Box,Paket Spesial,-,370,28000,10360000,SIMULASI
+BK-2026-0777,Snack Box,Snack Box,"Lapis Kukus Keju, Sosis Solo",190,8000,1520000,SIMULASI
+BK-2026-0778,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Makaroni, Cah Sosis Jagung Muda, Nasi Goreng Seafood, Koloke, Es Dawet",720,29000,20880000,SIMULASI
+BK-2026-0778,Prasmanan + Joglo,Menu Joglo,Crepes,720,10000,7200000,SIMULASI
+BK-2026-0779,Snack Box,Snack Box,"Zupa Zupa, Bolu Pelangi",170,11000,1870000,SIMULASI
+BK-2026-0780,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Hongkong, Rolade Ayam, Es Teller",192,29000,5568000,SIMULASI
+BK-2026-0780,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,192,10000,1920000,SIMULASI
+BK-2026-0781,Nasi Tumpeng,Nasi Tumpeng 10 Orang,Nasi Tumpeng,1,300000,300000,SIMULASI
+BK-2026-0782,Prasmanan + Joglo,Paket Spesial 1,"Sup Jamur+Puyuh, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Rolade Ayam, Ikan Dori/Kakap Asam Manis, Rendang Daging, Es Melon Kelapa Muda",176,35000,6160000,SIMULASI
+BK-2026-0782,Prasmanan + Joglo,Menu Joglo,Martabak,176,7000,1232000,SIMULASI
+BK-2026-0783,Wedding Package,Paket 40 Juta A,"Sup Makaroni, Cah Kangkung Udang, Nasi Goreng Oriental, Ayam Rica-Rica, Ikan Dori/Kakap Rica-Rica, Es Teller, Batagor, Takoyaki, Lontong Kupang, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2026-0784,Nasi Box,Paket Sederhana,-,420,26000,10920000,SIMULASI
+BK-2026-0785,Prasmanan + Joglo,Paket Spesial 2,"Sup Kimlo, Cap Cay Goreng, Nasi Kuning, Ayam Goreng Saus Inggris, Pesmol, Daging Lada Hitam, Es Melon Kelapa Muda, Russian Salad",336,41000,13776000,SIMULASI
+BK-2026-0785,Prasmanan + Joglo,Menu Joglo,"Siomay, Gado-Gado Joglo",336,20000,6720000,SIMULASI
+BK-2026-0786,Prasmanan + Joglo,Paket Spesial 1,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Koloke, Fu Yung Hai, Rendang Daging, Es Manado",688,35000,24080000,SIMULASI
+BK-2026-0786,Prasmanan + Joglo,Menu Joglo,Semanggi,688,10000,6880000,SIMULASI
+BK-2026-0787,Prasmanan + Joglo,Paket Spesial 1,"Sup Jamur+Puyuh, Cah Tofu, Nasi Goreng Seafood, Ayam Goreng Kremes, Bandeng Presto, Semur Daging, Es Teller",480,35000,16800000,SIMULASI
+BK-2026-0787,Prasmanan + Joglo,Menu Joglo,Rujak Cingur,480,13000,6240000,SIMULASI
+BK-2026-0788,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Jawa, Ayam Goreng Kalasan, Asam Asam Dori/Kakap, Es Manado",272,32000,8704000,SIMULASI
+BK-2026-0788,Prasmanan + Joglo,Menu Joglo,Siomay,272,10000,2720000,SIMULASI
+BK-2026-0789,Wedding Package,Paket 40 Juta A,"Sup Asparagus, Cap Cay Goreng, Nasi Goreng Jawa, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Ala Meuniere, Es Manado, Takoyaki, Gado-Gado Joglo, Dimsum, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2026-0790,Menu Tradisional,Paket Ekonomi,-,200,29000,5800000,SIMULASI
+BK-2026-0791,Menu Tradisional,Paket Ekonomi,-,190,29000,5510000,SIMULASI
+BK-2026-0792,Prasmanan + Joglo,Paket Spesial 2,"Sup Ayam, Cah Tofu, Nasi Goreng Jawa, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Saus Bangkok, Rendang Daging, Macam-Macam Puding, Gado-Gado",384,41000,15744000,SIMULASI
+BK-2026-0792,Prasmanan + Joglo,Menu Joglo,"Lontong Kikil, Jajan Madura",384,20000,7680000,SIMULASI
+BK-2026-0793,Menu Tradisional,Paket Ekonomi,-,200,29000,5800000,SIMULASI
+BK-2026-0794,Prasmanan + Joglo,Paket Spesial 2,"Sup Asparagus, Cah Jagung Muda Ayam, Nasi Kuning, Koloke, Ikan Dori/Kakap Saus Bangkok, Rendang Daging, Es Melon Kelapa Muda, Asinan Jakarta",496,41000,20336000,SIMULASI
+BK-2026-0794,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Batagor",496,20000,9920000,SIMULASI
+BK-2026-0795,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Hongkong, Koloke, Es Puter",152,29000,4408000,SIMULASI
+BK-2026-0795,Prasmanan + Joglo,Menu Joglo,Tahu Campur,152,13000,1976000,SIMULASI
+BK-2026-0796,Nasi Box,Paket Sederhana,-,530,26000,13780000,SIMULASI
+BK-2026-0797,Snack Box,Snack Box,"Lemper Ayam, Bolu Pelangi, Pie Red Velvet",100,12500,1250000,SIMULASI
+BK-2026-0798,Nasi Box,Paket Spesial,-,190,28000,5320000,SIMULASI
+BK-2026-0799,Prasmanan Saja,Paket Spesial 1,"Sup Aneka Jamur, Cah Jagung Muda Ayam, Nasi Goreng Hongkong, Rolade Ayam, Ikan Dori/Kakap Asam Manis, Rawon Daging, Es Campur",152,35000,5320000,SIMULASI
+BK-2026-0800,Nasi Box,Paket Spesial,-,170,28000,4760000,SIMULASI
+BK-2026-0801,Snack Box,Snack Box,"Donat Cheese, Soes Choux",110,9500,1045000,SIMULASI
+BK-2026-0802,Prasmanan + Joglo,Paket Spesial 1,"Sup Ayam, Cap Cay Goreng, Nasi Biryani, Koloke, Ikan Dori/Kakap Sambal Matah, Daging Rica-Rica, Es Manado",368,35000,12880000,SIMULASI
+BK-2026-0802,Prasmanan + Joglo,Menu Joglo,Siomay,368,10000,3680000,SIMULASI
+BK-2026-0803,Wedding Package,Paket 15 Juta A,"Sup Ayam, Cah Kangkung Udang, Nasi Goreng Ikan Asin, Ayam Goreng Tepung, Ikan Dori/Kakap Saus Bangkok, Es Melon Kelapa Muda, Gado-Gado Joglo, Takoyaki, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2026-0804,Nasi Box,Paket Sederhana,-,130,26000,3380000,SIMULASI
+BK-2026-0805,Nasi Tumpeng,Nasi Tumpeng 10 Orang,Nasi Tumpeng,,300000,,SIMULASI
+BK-2025-0806,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Hongkong, Koloke, Fu Yung Hai, Es Teller",272,32000,8704000,SIMULASI
+BK-2025-0806,Prasmanan + Joglo,Menu Joglo,Rujak Cingur,272,13000,3536000,SIMULASI
+BK-2026-0807,Wedding Package,Paket 15 Juta B,"Sup Merah, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Goreng Kalasan, Es Melon Kelapa Muda, Takoyaki, Semanggi, Pempek Palembang, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2026-0808,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Jamur+Puyuh, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Koloke, Ikan Dori/Kakap Asam Manis, Es Manado",496,32000,15872000,SIMULASI
+BK-2026-0808,Prasmanan + Joglo,Menu Joglo,Siomay,496,10000,4960000,SIMULASI
+BK-2026-0809,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Goreng Tepung, Asam Asam Dori/Kakap, Es Manado",224,32000,7168000,SIMULASI
+BK-2026-0809,Prasmanan + Joglo,Menu Joglo,"Kebab, Lontong Sate",224,20000,4480000,SIMULASI
+BK-2026-0809,Prasmanan + Joglo,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2026-0810,Prasmanan + Joglo,Paket Spesial 2,"Sup Merah, Cah Jagung Muda Ayam, Nasi Goreng Hongkong, Ayam Rica-Rica, Ikan Dori/Kakap Rica-Rica, Steak Lidah, Es Buah, Fruit Salad",256,41000,10496000,SIMULASI
+BK-2026-0810,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,256,10000,2560000,SIMULASI
+BK-2026-0811,Prasmanan Saja,Paket Ekonomis 1,"Sup Kimlo, Cah Jagung Muda Ayam, Nasi Goreng Oriental, Ayam Kecap, Es Melon Kelapa Muda",152,29000,4408000,SIMULASI
+BK-2026-0811,Prasmanan Saja,Nasi Tumpeng 40 Orang,Nasi Tumpeng,1,1200000,1200000,SIMULASI
+BK-2026-0812,Snack Box,Snack Box,"Mac Schotel, Putu Ayu Suji",120,9000,1080000,SIMULASI
+BK-2026-0813,Menu Tradisional,Paket Istimewa,-,100,35000,3500000,SIMULASI
+BK-2026-0814,Nasi Box,Paket Sederhana,-,160,26000,4160000,SIMULASI
+BK-2026-0815,Menu Tradisional,Paket Ekonomi,-,230,29000,6670000,SIMULASI
+BK-2026-0816,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Goreng Laos, Ikan Dori/Kakap Acar Kuning, Es Melon Kelapa Muda",224,32000,7168000,SIMULASI
+BK-2026-0817,Nasi Tumpeng,Nasi Tumpeng 40 Orang,Nasi Tumpeng,,1200000,,SIMULASI
+BK-2026-0818,Prasmanan Saja,Paket Ekonomis 2,"Sup Ayam, Cah Jamur Ayam, Nasi Goreng Oriental, Rolade Ayam, Ikan Dori/Kakap Asam Manis, Es Melon Kelapa Muda",200,32000,6400000,SIMULASI
+BK-2026-0819,Snack Box,Snack Box,"Kue Lumpur, Sosis Solo, Pastel Ayam",110,13500,1485000,SIMULASI
+BK-2026-0820,Nasi Box,Paket Sederhana,-,180,26000,4680000,SIMULASI
+BK-2026-0821,Snack Box,Snack Box,"Pie Cheese, Lemper Ayam, Rotiboy",120,12500,1500000,SIMULASI
+BK-2026-0822,Wedding Package,Paket 20 Juta B,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Rolade Ayam, Es Orange Nata De Coco, Lontong Sate, Pempek Palembang, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2026-0823,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Seafood, Ayam Lada Hitam, Es Campur",528,29000,15312000,SIMULASI
+BK-2026-0823,Prasmanan + Joglo,Menu Joglo,"Batagor, Pempek Palembang",528,20000,10560000,SIMULASI
+BK-2026-0823,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2026-0824,Nasi Box,Paket Spesial,-,170,28000,4760000,SIMULASI
+BK-2026-0825,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Asparagus, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Koloke, Es Puter",576,29000,16704000,SIMULASI
+BK-2026-0825,Prasmanan + Joglo,Menu Joglo,Crepes,576,10000,5760000,SIMULASI
+BK-2026-0826,Snack Box,Snack Box,"Zupa Zupa, Bolu Pelangi",150,11000,1650000,SIMULASI
+BK-2026-0827,Nasi Box,Paket Hemat,-,110,25000,2750000,SIMULASI
+BK-2026-0828,Menu Tradisional,Paket Ekonomi,-,100,29000,2900000,SIMULASI
+BK-2026-0829,Prasmanan Saja,Paket Ekonomis 1,"Sup Kimlo, Cah Kangkung Udang, Nasi Goreng Oriental, Rolade Ayam, Es Manado",152,29000,4408000,SIMULASI
+BK-2026-0830,Snack Box,Snack Box,"Puding Coklat Fruits, Eclairs Pie, Rotiboy",100,14500,1450000,SIMULASI
+BK-2026-0831,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Jawa, Ayam Goreng Saus Inggris, Es Campur",152,29000,4408000,SIMULASI
+BK-2026-0831,Prasmanan + Joglo,Menu Joglo,Kebab,152,10000,1520000,SIMULASI
+BK-2026-0832,Prasmanan Saja,Paket Ekonomis 1,"Sup Ayam, Cah Jamur Ayam, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Es Teller",152,29000,4408000,SIMULASI
+BK-2026-0832,Prasmanan Saja,Nasi Tumpeng 10 Orang,Nasi Tumpeng,1,300000,300000,SIMULASI
+BK-2026-0833,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Bakar, Es Manado",240,29000,6960000,SIMULASI
+BK-2026-0833,Prasmanan + Joglo,Menu Joglo,Takoyaki,240,10000,2400000,SIMULASI
+BK-2026-0833,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2026-0834,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Merah, Cah Jamur Brokoli, Nasi Goreng Oriental, Ayam Goreng Laos, Fu Yung Hai, Es Orange Nata De Coco",448,32000,14336000,SIMULASI
+BK-2026-0834,Prasmanan + Joglo,Menu Joglo,Lontong Sate,448,10000,4480000,SIMULASI
+BK-2026-0835,Menu Tradisional,Paket Ekonomi,-,230,29000,6670000,SIMULASI
+BK-2026-0836,Menu Tradisional,Paket Istimewa,-,180,35000,6300000,SIMULASI
+BK-2026-0837,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Saus Teriyaki, Bandeng Presto, Es Teller",416,32000,13312000,SIMULASI
+BK-2026-0837,Prasmanan + Joglo,Menu Joglo,"Batagor, Crepes",416,20000,8320000,SIMULASI
+BK-2026-0838,Prasmanan + Joglo,Paket Spesial 1,"Sup Jamur+Puyuh, Cah Sosis Jagung Muda, Nasi Goreng Jawa, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Asam Manis, Rolade Daging, Es Melon Kelapa Muda",176,35000,6160000,SIMULASI
+BK-2026-0838,Prasmanan + Joglo,Menu Joglo,"Martabak, Crepes",176,17000,2992000,SIMULASI
+BK-2026-0838,Prasmanan + Joglo,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2026-0839,Snack Box,Snack Box,"Puding Coklat Fruits, Lemper Ayam",120,9000,1080000,SIMULASI
+BK-2026-0840,Snack Box,Snack Box,"Klappert Tart, Sosis Mayo",130,10000,1300000,SIMULASI
+BK-2026-0841,Menu Tradisional,Paket Ekonomi,-,170,29000,4930000,SIMULASI
+BK-2026-0842,Snack Box,Snack Box,"Cake Roll, Kroket",100,9000,900000,SIMULASI
+BK-2026-0843,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Ikan Asin, Ayam Goreng Saus Thailand, Ikan Dori/Kakap Rica-Rica, Semur Daging, Es Oyen",544,35000,19040000,SIMULASI
+BK-2026-0843,Prasmanan + Joglo,Menu Joglo,"Batagor, Jajan Madura",544,17000,9248000,SIMULASI
+BK-2026-0843,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2026-0844,Joglo Standar,Menu Joglo,"Semanggi, Takoyaki, Lontong Sate",384,30000,11520000,SIMULASI
+BK-2026-0845,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Jamur Brokoli, Nasi Goreng Oriental, Rolade Ayam, Es Manado",336,29000,9744000,SIMULASI
+BK-2026-0845,Prasmanan + Joglo,Menu Joglo,Kebab,336,10000,3360000,SIMULASI
+BK-2026-0846,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Asam Manis, Es Manado",400,32000,12800000,SIMULASI
+BK-2026-0846,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,400,10000,4000000,SIMULASI
+BK-2026-0847,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Juanlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Ala Meuniere, Es Manado",256,32000,8192000,SIMULASI
+BK-2026-0847,Prasmanan + Joglo,Menu Joglo,"Gado-Gado Joglo, Bubur Pasar",256,17000,4352000,SIMULASI
+BK-2026-0848,Prasmanan Saja,Paket Ekonomis 2,"Sup Kimlo, Cah Jamur Brokoli, Nasi Goreng Ikan Asin, Ayam Canton, Ikan Dori/Kakap Ala Meuniere, Es Melon Kelapa Muda",152,32000,4864000,SIMULASI
+BK-2026-0849,Snack Box,Snack Box,"Donat Cheese, Roti Keju Coklat",250,9000,2250000,SIMULASI
+BK-2026-0850,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cah Jamur Ayam, Nasi Goreng Hongkong, Ayam Goreng Kremes, Pesmol, Es Oyen",688,32000,22016000,SIMULASI
+BK-2026-0850,Prasmanan + Joglo,Menu Joglo,Lontong Kupang,688,15000,10320000,SIMULASI
+BK-2026-0851,Wedding Package,Paket 20 Juta B,"Sup Kimlo, Cah Tofu, Nasi Biryani, Ayam Goreng Saus Inggris, Es Teller, Bakso, Lontong Sate, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2026-0852,Snack Box,Snack Box,"Puding Duck 3D, Mac Schotel, Lapis Kukus",120,14000,1680000,SIMULASI
+BK-2026-0853,Nasi Box,Paket Sederhana,-,270,26000,7020000,SIMULASI
+BK-2026-0854,Nasi Box,Paket Hemat,-,220,25000,5500000,SIMULASI
+BK-2026-0855,Nasi Box,Paket Spesial,-,400,28000,11200000,SIMULASI
+BK-2026-0856,Nasi Box,Paket Sederhana,-,350,26000,9100000,SIMULASI
+BK-2026-0857,Nasi Box,Paket Spesial,-,250,28000,7000000,SIMULASI
+BK-2026-0858,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Jawa, Ayam Goreng Tepung, Ikan Dori/Kakap Asam Manis, Daging Sapi Teriyaki, Es Melon Kelapa Muda",240,35000,8400000,SIMULASI
+BK-2026-0858,Prasmanan + Joglo,Menu Joglo,Crepes,240,10000,2400000,SIMULASI
+BK-2026-0858,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,2,2300000,4600000,SIMULASI
+BK-2026-0859,Nasi Box,Paket Sederhana,-,120,26000,3120000,SIMULASI
+BK-2026-0860,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Merah, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Asam Manis, Macam-Macam Puding",448,32000,14336000,SIMULASI
+BK-2026-0860,Prasmanan + Joglo,Menu Joglo,"Batagor, Bakso",448,20000,8960000,SIMULASI
+BK-2026-0861,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cap Cay Goreng, Nasi Kebuli, Ayam Goreng Saus Inggris, Es Melon Kelapa Muda",240,29000,6960000,SIMULASI
+BK-2026-0861,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Batagor",240,20000,4800000,SIMULASI
+BK-2026-0862,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Bakar, Ikan Dori/Kakap Asam Manis, Daging Lada Hitam, Es Teller",416,35000,14560000,SIMULASI
+BK-2026-0862,Prasmanan + Joglo,Menu Joglo,"Jajan Madura, Crepes",416,17000,7072000,SIMULASI
+BK-2026-0862,Prasmanan + Joglo,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2026-0863,Nasi Box,Paket Sederhana,-,100,26000,2600000,SIMULASI
+BK-2026-0864,Nasi Box,Paket Sederhana,-,180,26000,4680000,SIMULASI
+BK-2026-0865,Joglo Standar,Menu Joglo,"Lontong Sate, Pempek Palembang, Batagor",272,30000,8160000,SIMULASI
+BK-2026-0866,Prasmanan + Joglo,Paket Spesial 1,"Sup Juanlo, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Goreng Tepung, Ikan Dori/Kakap Asam Manis, Semur Daging, Es Teller",304,35000,10640000,SIMULASI
+BK-2026-0866,Prasmanan + Joglo,Menu Joglo,Batagor,304,10000,3040000,SIMULASI
+BK-2026-0867,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Rica-Rica, Es Teller",304,32000,9728000,SIMULASI
+BK-2026-0867,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Gado-Gado Joglo",304,20000,6080000,SIMULASI
+BK-2026-0867,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2026-0868,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Acar Kuning, Es Melon Kelapa Muda",224,32000,7168000,SIMULASI
+BK-2026-0868,Prasmanan + Joglo,Menu Joglo,"Bakso, Tahu Campur",224,23000,5152000,SIMULASI
+BK-2026-0869,Prasmanan Saja,Paket Ekonomis 1,"Sup Ayam, Cap Cay Goreng, Nasi Biryani, Rolade Ayam, Es Dawet",152,29000,4408000,SIMULASI
+BK-2026-0870,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Jamur Ayam, Nasi Goreng Hongkong, Ayam Saus Teriyaki, Ikan Dori/Kakap Ala Meuniere, Es Puter",352,32000,11264000,SIMULASI
+BK-2026-0870,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,352,10000,3520000,SIMULASI
+BK-2026-0871,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Bandeng Presto, Es Orange Nata De Coco",288,32000,9216000,SIMULASI
+BK-2026-0871,Prasmanan + Joglo,Menu Joglo,"Crepes, Semanggi",288,20000,5760000,SIMULASI
+BK-2026-0872,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Merah, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Goreng Saus Inggris, Es Melon Kelapa Muda",224,29000,6496000,SIMULASI
+BK-2026-0872,Prasmanan + Joglo,Menu Joglo,Rujak Cingur,224,13000,2912000,SIMULASI
+BK-2026-0873,Joglo Standar,Menu Joglo,"Kebab, Gado-Gado Joglo, Jajan Madura",800,27000,21600000,SIMULASI
+BK-2026-0874,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Juanlo, Cah Kangkung Udang, Nasi Goreng Ikan Asin, Koloke, Es Teller",384,29000,11136000,SIMULASI
+BK-2026-0874,Prasmanan + Joglo,Menu Joglo,Bakso,384,10000,3840000,SIMULASI
+BK-2026-0875,Nasi Box,Paket Spesial,-,100,28000,2800000,SIMULASI
+BK-2026-0876,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Kuning, Ayam Garang Asem, Ikan Dori/Kakap Asam Manis, Es Teller",544,32000,17408000,SIMULASI
+BK-2026-0876,Prasmanan + Joglo,Menu Joglo,Semanggi,544,10000,5440000,SIMULASI
+BK-2026-0877,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Ayam Goreng Kremes, Ikan Dori/Kakap Asam Manis, Es Manado",464,32000,14848000,SIMULASI
+BK-2026-0877,Prasmanan + Joglo,Menu Joglo,"Tahu Campur, Lontong Kikil",464,26000,12064000,SIMULASI
+BK-2026-0878,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cah Sosis Jagung Muda, Nasi Kebuli, Koloke, Bandeng Presto, Es Dawet",576,32000,18432000,SIMULASI
+BK-2026-0878,Prasmanan + Joglo,Menu Joglo,Takoyaki,576,10000,5760000,SIMULASI
+BK-2026-0879,Wedding Package,Paket 15 Juta B,"Sup Merah, Cah Sosis Jagung Muda, Nasi Kebuli, Ayam Rica-Rica, Es Oyen, Pempek Palembang, Kebab, Semanggi, Salad Buah",1,15000000,15000000,SIMULASI
+BK-2026-0880,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Jamur+Puyuh, Cah Jamur Brokoli, Nasi Kuning, Ayam Goreng Kalasan, Es Manado",464,29000,13456000,SIMULASI
+BK-2026-0880,Prasmanan + Joglo,Menu Joglo,"Batagor, Semanggi",464,20000,9280000,SIMULASI
+BK-2026-0881,Prasmanan + Joglo,Paket Spesial 2,"Sup Asparagus, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Goreng Saus Thailand, Ikan Dori/Kakap Asam Manis, Rendang Daging, Es Campur, Gado-Gado",512,41000,20992000,SIMULASI
+BK-2026-0881,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Gado-Gado Joglo",512,20000,10240000,SIMULASI
+BK-2026-0882,Wedding Package,Paket 40 Juta B,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Woku-woku, Ikan Dori/Kakap Rica-Rica, Rendang Daging, Es Melon Kelapa Muda, Batagor, Bakso, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2026-0883,Snack Box,Snack Box,"Roti Keju Coklat, Eclairs Pie",240,9500,2280000,SIMULASI
+BK-2026-0884,Menu Tradisional,Paket Istimewa,-,360,35000,12600000,SIMULASI
+BK-2026-0885,Wedding Package,Paket 40 Juta A,"Sup Ayam, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Bakar, Ikan Dori/Kakap Acar Kuning, Es Teller, Batagor, Bakso, Lontong Kupang, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2026-0886,Menu Tradisional,Paket Istimewa,-,200,35000,7000000,SIMULASI
+BK-2026-0887,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Aneka Jamur, Cah Jamur Ayam, Nasi Goreng Seafood, Ayam Woku-woku, Es Teller",160,29000,4640000,SIMULASI
+BK-2026-0887,Prasmanan + Joglo,Menu Joglo,Batagor,160,10000,1600000,SIMULASI
+BK-2026-0887,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2026-0887,Prasmanan + Joglo,Nasi Tumpeng 40 Orang,Nasi Tumpeng,1,1200000,1200000,SIMULASI
+BK-2026-0888,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Woku-woku, Es Manado",640,29000,18560000,SIMULASI
+BK-2026-0888,Prasmanan + Joglo,Menu Joglo,"Bubur Pasar, Batagor",640,17000,10880000,SIMULASI
+BK-2026-0889,Wedding Package,Paket 20 Juta B,"Sup Aneka Jamur, Cah Kangkung Udang, Nasi Goreng Jawa, Koloke, Es Manado, Crepes, Bakso, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2026-0890,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cap Cay Goreng, Nasi Biryani, Ayam Rica-Rica, Ikan Dori/Kakap Asam Manis, Macam-Macam Puding",496,32000,15872000,SIMULASI
+BK-2026-0890,Prasmanan + Joglo,Menu Joglo,Tahu Campur,496,13000,6448000,SIMULASI
+BK-2026-0890,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2026-0891,Nasi Box,Paket Sederhana,-,230,26000,5980000,SIMULASI
+BK-2026-0892,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Kangkung Udang, Nasi Biryani, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Rica-Rica, Macam-Macam Puding",160,32000,5120000,SIMULASI
+BK-2026-0892,Prasmanan + Joglo,Menu Joglo,"Jajan Madura, Lontong Sate",160,17000,2720000,SIMULASI
+BK-2026-0892,Prasmanan + Joglo,Nasi Tumpeng 20 Orang,Nasi Tumpeng,1,600000,600000,SIMULASI
+BK-2026-0893,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Jamur+Puyuh, Cah Sosis Jagung Muda, Nasi Goreng Ikan Asin, Ayam Garang Asem, Es Melon Kelapa Muda",704,29000,20416000,SIMULASI
+BK-2026-0893,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Lontong Kupang",704,25000,17600000,SIMULASI
+BK-2026-0894,Nasi Box,Paket Sederhana,-,170,26000,4420000,SIMULASI
+BK-2026-0895,Wedding Package,Paket 20 Juta B,"Sup Kimlo, Cah Sosis Jagung Muda, Nasi Goreng Oriental, Ayam Saus Teriyaki, Es Manado, Semanggi, Siomay, Salad Buah, Ice Cone",1,20000000,20000000,SIMULASI
+BK-2026-0896,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Hongkong, Koloke, Pesmol, Es Orange Nata De Coco",576,32000,18432000,SIMULASI
+BK-2026-0896,Prasmanan + Joglo,Menu Joglo,Soto Daging,576,13000,7488000,SIMULASI
+BK-2026-0897,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Tepung, Es Buah",704,29000,20416000,SIMULASI
+BK-2026-0897,Prasmanan + Joglo,Menu Joglo,Tahu Campur,704,13000,9152000,SIMULASI
+BK-2026-0898,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Jamur Brokoli, Nasi Goreng Hongkong, Rolade Ayam, Fu Yung Hai, Es Manado",160,32000,5120000,SIMULASI
+BK-2026-0898,Prasmanan + Joglo,Menu Joglo,"Pempek Palembang, Lontong Sate",160,20000,3200000,SIMULASI
+BK-2026-0899,Prasmanan + Joglo,Paket Ekonomis 1,"Sup Jamur+Puyuh, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Es Melon Kelapa Muda",464,29000,13456000,SIMULASI
+BK-2026-0899,Prasmanan + Joglo,Menu Joglo,Rujak Cingur,464,13000,6032000,SIMULASI
+BK-2026-0900,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Jamur+Puyuh, Cah Sosis Jagung Muda, Nasi Goreng Seafood, Ayam Goreng Laos, Bandeng Presto, Es Melon Kelapa Muda",432,32000,13824000,SIMULASI
+BK-2026-0900,Prasmanan + Joglo,Menu Joglo,"Ice Cone, Lontong Sate",432,15000,6480000,SIMULASI
+BK-2026-0901,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Aneka Jamur, Cah Jamur Ayam, Nasi Goreng Oriental, Koloke, Ikan Dori/Kakap Asam Manis, Es Buah",256,32000,8192000,SIMULASI
+BK-2026-0901,Prasmanan + Joglo,Menu Joglo,Martabak,256,7000,1792000,SIMULASI
+BK-2026-0902,Prasmanan + Joglo,Paket Spesial 1,"Sup Asparagus, Cap Cay Goreng, Nasi Goreng Jawa, Rolade Ayam, Ikan Dori/Kakap Rica-Rica, Daging Sapi Teriyaki, Es Orange Nata De Coco",288,35000,10080000,SIMULASI
+BK-2026-0902,Prasmanan + Joglo,Menu Joglo,"Crepes, Lontong Kikil",288,23000,6624000,SIMULASI
+BK-2026-0903,Wedding Package,Paket 20 Juta A,"Sup Asparagus, Cah Kangkung Udang, Nasi Goreng Hongkong, Koloke, Fu Yung Hai, Es Manado, Takoyaki, Gado-Gado Joglo, Salad Buah",1,20000000,20000000,SIMULASI
+BK-2026-0904,Prasmanan + Joglo,Paket Spesial 1,"Sup Merah, Cah Kangkung Udang, Nasi Kuning, Ayam Goreng Saus Inggris, Pesmol, Rolade Daging, Es Buah",272,35000,9520000,SIMULASI
+BK-2026-0904,Prasmanan + Joglo,Menu Joglo,"Batagor, Gado-Gado Joglo",272,20000,5440000,SIMULASI
+BK-2026-0905,Prasmanan + Joglo,Paket Spesial 1,"Sup Jamur+Puyuh, Cap Cay Goreng, Nasi Kuning, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Sambal Matah, Daging Rica-Rica, Es Teller",400,35000,14000000,SIMULASI
+BK-2026-0905,Prasmanan + Joglo,Menu Joglo,"Crepes, Pempek Palembang",400,20000,8000000,SIMULASI
+BK-2026-0906,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Juanlo, Cah Jamur Brokoli, Nasi Goreng Seafood, Rolade Ayam, Ikan Dori/Kakap Sambal Matah, Es Orange Nata De Coco",224,32000,7168000,SIMULASI
+BK-2026-0906,Prasmanan + Joglo,Menu Joglo,Bakso,224,10000,2240000,SIMULASI
+BK-2026-0907,Joglo Standar,Menu Joglo,"Soto Daging, Bakso, Lontong Sate",464,33000,15312000,SIMULASI
+BK-2026-0908,Prasmanan + Joglo,Paket Spesial 1,"Sup Asparagus, Cap Cay Goreng, Nasi Kuning, Ayam Rica-Rica, Asam Asam Dori/Kakap, Rendang Daging, Es Campur",320,35000,11200000,SIMULASI
+BK-2026-0908,Prasmanan + Joglo,Menu Joglo,Lontong Sate,320,10000,3200000,SIMULASI
+BK-2026-0909,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Ayam, Cah Jamur Ayam, Nasi Goreng Hongkong, Koloke, Ikan Dori/Kakap Sambal Matah, Es Teller",608,32000,19456000,SIMULASI
+BK-2026-0909,Prasmanan + Joglo,Menu Joglo,"Lontong Sate, Pempek Palembang",608,20000,12160000,SIMULASI
+BK-2026-0909,Prasmanan + Joglo,Nasi Tumpeng 40 Orang,Nasi Tumpeng,1,1200000,1200000,SIMULASI
+BK-2026-0910,Wedding Package,Paket 40 Juta B,"Sup Ayam, Cah Sosis Jagung Muda, Nasi Goreng Seafood, Ayam Lada Hitam, Ikan Dori/Kakap Acar Kuning, Daging Sapi Teriyaki, Es Manado, Batagor, Takoyaki, Salad Buah, Ice Cone",1,40000000,40000000,SIMULASI
+BK-2026-0911,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Hongkong, Ayam Goreng Saus Inggris, Fu Yung Hai, Es Puter",336,32000,10752000,SIMULASI
+BK-2026-0911,Prasmanan + Joglo,Menu Joglo,Kebab,336,10000,3360000,SIMULASI
+BK-2026-0911,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,1,2300000,2300000,SIMULASI
+BK-2026-0912,Wedding Package,Paket 20 Juta A,"Sup Kimlo, Cah Jagung Muda Ayam, Nasi Biryani, Ayam Goreng Saus Inggris, Ikan Dori/Kakap Sambal Matah, Es Manado, Semanggi, Kebab, Salad Buah",1,20000000,20000000,SIMULASI
+BK-2026-0913,Prasmanan + Joglo,Paket Spesial 1,"Sup Aneka Jamur, Cah Kangkung Udang, Nasi Goreng Hongkong, Ayam Saus Teriyaki, Ikan Dori/Kakap Acar Kuning, Rendang Daging, Es Manado",336,35000,11760000,SIMULASI
+BK-2026-0913,Prasmanan + Joglo,Menu Joglo,Crepes,336,10000,3360000,SIMULASI
+BK-2026-0913,Prasmanan + Joglo,Tambahan,Kambing Guling 1 Ekor,2,2300000,4600000,SIMULASI
+BK-2026-0914,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Jawa, Rolade Ayam, Ikan Dori/Kakap Dabu-dabu, Krengsengan Daging, Es Teller",736,35000,25760000,SIMULASI
+BK-2026-0914,Prasmanan + Joglo,Menu Joglo,Gado-Gado Joglo,736,10000,7360000,SIMULASI
+BK-2026-0915,Prasmanan + Joglo,Paket Ekonomis 2,"Sup Asparagus, Cah Jamur Ayam, Nasi Goreng Oriental, Rolade Ayam, Ikan Dori/Kakap Saus Bangkok, Es Teller",160,32000,5120000,SIMULASI
+BK-2026-0915,Prasmanan + Joglo,Menu Joglo,Pempek Palembang,160,10000,1600000,SIMULASI
+BK-2026-0916,Prasmanan + Joglo,Paket Spesial 1,"Sup Kimlo, Cap Cay Goreng, Nasi Goreng Oriental, Ayam Goreng Tepung, Ikan Dori/Kakap Saus Bangkok, Daging Sapi Teriyaki, Es Melon Kelapa Muda",352,35000,12320000,SIMULASI
+BK-2026-0916,Prasmanan + Joglo,Menu Joglo,"Bakso, Lontong Sate",352,20000,7040000,SIMULASI
+BK-2026-0917,Nasi Box,Paket Hemat,-,300,25000,7500000,SIMULASI

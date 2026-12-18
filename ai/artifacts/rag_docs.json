@@ -1,0 +1,1840 @@
+[
+  {
+    "id": "paket-p01",
+    "type": "paket",
+    "title": "Paket Ekonomis 1",
+    "nama_item": "Paket Ekonomis 1",
+    "kategori": "Paket Prasmanan",
+    "kelompok": "Paket Utama",
+    "paket_id": "P01",
+    "text": "Paket Utama: Paket Ekonomis 1\nKelompok: Paket Prasmanan\nHarga: Rp 31.000 per pax\nMinimum order: 150 porsi\nCara memilih menu: Komponen PILIH_MENU, PILIH_DARI_DAFTAR, dan PILIH_JOGLO dapat dipilih sesuai jumlah pilihan yang tercantum; komponen TETAP sudah termasuk dalam paket dan tidak dapat diganti.\nDaftar lengkap isi/komponen paket (8 komponen):\n1. PILIH_MENU: Aneka Sup — pilih 1 menu dari kategori aneka Aneka Sup\n2. PILIH_MENU: Aneka Cah / Aneka Mie — pilih 1 menu dari kategori aneka Aneka Cah; Aneka Mie\n3. PILIH_MENU: Aneka Nasi — pilih 1 menu dari kategori aneka Aneka Nasi\n4. PILIH_MENU: Aneka Ayam — pilih 1 menu dari kategori aneka Aneka Ayam\n5. PILIH_MENU: Aneka Dessert — pilih 1 menu dari kategori aneka Aneka Dessert\n6. TETAP: Nasi Putih (komponen tetap, sudah termasuk)\n7. TETAP: Air Mineral (komponen tetap, sudah termasuk)\n8. TETAP: Acar (komponen tetap, sudah termasuk)"
+  },
+  {
+    "id": "paket-p02",
+    "type": "paket",
+    "title": "Paket Ekonomis 2",
+    "nama_item": "Paket Ekonomis 2",
+    "kategori": "Paket Prasmanan",
+    "kelompok": "Paket Utama",
+    "paket_id": "P02",
+    "text": "Paket Utama: Paket Ekonomis 2\nKelompok: Paket Prasmanan\nHarga: Rp 34.000 per pax\nMinimum order: 150 porsi\nCara memilih menu: Komponen PILIH_MENU, PILIH_DARI_DAFTAR, dan PILIH_JOGLO dapat dipilih sesuai jumlah pilihan yang tercantum; komponen TETAP sudah termasuk dalam paket dan tidak dapat diganti.\nDaftar lengkap isi/komponen paket (9 komponen):\n1. PILIH_MENU: Aneka Sup — pilih 1 menu dari kategori aneka Aneka Sup\n2. PILIH_MENU: Aneka Cah / Aneka Mie — pilih 1 menu dari kategori aneka Aneka Cah; Aneka Mie\n3. PILIH_MENU: Aneka Nasi — pilih 1 menu dari kategori aneka Aneka Nasi\n4. PILIH_MENU: Aneka Ayam — pilih 1 menu dari kategori aneka Aneka Ayam\n5. PILIH_MENU: Aneka Ikan — pilih 1 menu dari kategori aneka Aneka Ikan\n6. PILIH_MENU: Aneka Dessert — pilih 1 menu dari kategori aneka Aneka Dessert\n7. TETAP: Nasi Putih (komponen tetap, sudah termasuk)\n8. TETAP: Air Mineral (komponen tetap, sudah termasuk)\n9. TETAP: Acar (komponen tetap, sudah termasuk)"
+  },
+  {
+    "id": "paket-p03",
+    "type": "paket",
+    "title": "Paket Spesial 1",
+    "nama_item": "Paket Spesial 1",
+    "kategori": "Paket Prasmanan",
+    "kelompok": "Paket Utama",
+    "paket_id": "P03",
+    "text": "Paket Utama: Paket Spesial 1\nKelompok: Paket Prasmanan\nHarga: Rp 37.000 per pax\nMinimum order: 150 porsi\nCara memilih menu: Komponen PILIH_MENU, PILIH_DARI_DAFTAR, dan PILIH_JOGLO dapat dipilih sesuai jumlah pilihan yang tercantum; komponen TETAP sudah termasuk dalam paket dan tidak dapat diganti.\nDaftar lengkap isi/komponen paket (10 komponen):\n1. PILIH_MENU: Aneka Sup — pilih 1 menu dari kategori aneka Aneka Sup\n2. PILIH_MENU: Aneka Cah / Aneka Mie — pilih 1 menu dari kategori aneka Aneka Cah; Aneka Mie\n3. PILIH_MENU: Aneka Nasi — pilih 1 menu dari kategori aneka Aneka Nasi\n4. PILIH_MENU: Aneka Ayam — pilih 1 menu dari kategori aneka Aneka Ayam\n5. PILIH_MENU: Aneka Ikan — pilih 1 menu dari kategori aneka Aneka Ikan\n6. PILIH_MENU: Aneka Daging — pilih 1 menu dari kategori aneka Aneka Daging\n7. PILIH_MENU: Aneka Dessert — pilih 1 menu dari kategori aneka Aneka Dessert\n8. TETAP: Nasi Putih (komponen tetap, sudah termasuk)\n9. TETAP: Air Mineral (komponen tetap, sudah termasuk)\n10. TETAP: Acar (komponen tetap, sudah termasuk)"
+  },
+  {
+    "id": "paket-p04",
+    "type": "paket",
+    "title": "Paket Spesial 2",
+    "nama_item": "Paket Spesial 2",
+    "kategori": "Paket Prasmanan",
+    "kelompok": "Paket Utama",
+    "paket_id": "P04",
+    "text": "Paket Utama: Paket Spesial 2\nKelompok: Paket Prasmanan\nHarga: Rp 43.000 per pax\nMinimum order: 150 porsi\nCara memilih menu: Komponen PILIH_MENU, PILIH_DARI_DAFTAR, dan PILIH_JOGLO dapat dipilih sesuai jumlah pilihan yang tercantum; komponen TETAP sudah termasuk dalam paket dan tidak dapat diganti.\nDaftar lengkap isi/komponen paket (12 komponen):\n1. PILIH_MENU: Aneka Sup — pilih 1 menu dari kategori aneka Aneka Sup\n2. PILIH_MENU: Aneka Cah / Aneka Mie — pilih 1 menu dari kategori aneka Aneka Cah; Aneka Mie\n3. PILIH_MENU: Aneka Nasi — pilih 1 menu dari kategori aneka Aneka Nasi\n4. PILIH_MENU: Aneka Ayam — pilih 1 menu dari kategori aneka Aneka Ayam\n5. PILIH_MENU: Aneka Ikan — pilih 1 menu dari kategori aneka Aneka Ikan\n6. PILIH_MENU: Aneka Daging — pilih 1 menu dari kategori aneka Aneka Daging\n7. PILIH_MENU: Aneka Dessert — pilih 1 menu dari kategori aneka Aneka Dessert\n8. PILIH_MENU: Aneka Salad — pilih 1 menu dari kategori aneka Aneka Salad\n9. TETAP: Pudding Vla (komponen tetap, sudah termasuk)\n10. TETAP: Nasi Putih (komponen tetap, sudah termasuk)\n11. TETAP: Air Mineral (komponen tetap, sudah termasuk)\n12. TETAP: Acar (komponen tetap, sudah termasuk)"
+  },
+  {
+    "id": "paket-p05",
+    "type": "paket",
+    "title": "Nasi Box Paket Hemat",
+    "nama_item": "Nasi Box Paket Hemat",
+    "kategori": "Paket Nasi Box",
+    "kelompok": "Paket Utama",
+    "paket_id": "P05",
+    "text": "Paket Utama: Nasi Box Paket Hemat\nKelompok: Paket Nasi Box\nHarga: Rp 27.000 per box\nMinimum order: 100 box\nCara memilih menu: Komponen PILIH_MENU, PILIH_DARI_DAFTAR, dan PILIH_JOGLO dapat dipilih sesuai jumlah pilihan yang tercantum; komponen TETAP sudah termasuk dalam paket dan tidak dapat diganti.\nDaftar lengkap isi/komponen paket (6 komponen):\n1. PILIH_DARI_DAFTAR: Nasi — pilih 1 dari daftar: Nasi Putih; Nasi Kebuli; Nasi Kuning; Nasi Uduk\n2. TETAP: Olahan Telur (komponen tetap, sudah termasuk)\n3. TETAP: Olahan Ayam (komponen tetap, sudah termasuk)\n4. TETAP: Olahan Sayur/Mie (komponen tetap, sudah termasuk)\n5. TETAP: Olahan Kering (komponen tetap, sudah termasuk)\n6. TETAP: Kerupuk Udang (komponen tetap, sudah termasuk)"
+  },
+  {
+    "id": "paket-p06",
+    "type": "paket",
+    "title": "Nasi Box Paket Sederhana",
+    "nama_item": "Nasi Box Paket Sederhana",
+    "kategori": "Paket Nasi Box",
+    "kelompok": "Paket Utama",
+    "paket_id": "P06",
+    "text": "Paket Utama: Nasi Box Paket Sederhana\nKelompok: Paket Nasi Box\nHarga: Rp 28.000 per box\nMinimum order: 100 box\nCara memilih menu: Komponen PILIH_MENU, PILIH_DARI_DAFTAR, dan PILIH_JOGLO dapat dipilih sesuai jumlah pilihan yang tercantum; komponen TETAP sudah termasuk dalam paket dan tidak dapat diganti.\nDaftar lengkap isi/komponen paket (6 komponen):\n1. PILIH_DARI_DAFTAR: Nasi — pilih 1 dari daftar: Nasi Putih; Nasi Kebuli; Nasi Kuning; Nasi Uduk\n2. TETAP: Olahan Telur (komponen tetap, sudah termasuk)\n3. TETAP: Bandeng Presto (komponen tetap, sudah termasuk)\n4. TETAP: Sambel Terasi (komponen tetap, sudah termasuk)\n5. TETAP: Lalapan (komponen tetap, sudah termasuk)\n6. TETAP: Krupuk Udang (komponen tetap, sudah termasuk)"
+  },
+  {
+    "id": "paket-p07",
+    "type": "paket",
+    "title": "Nasi Box Paket Spesial",
+    "nama_item": "Nasi Box Paket Spesial",
+    "kategori": "Paket Nasi Box",
+    "kelompok": "Paket Utama",
+    "paket_id": "P07",
+    "text": "Paket Utama: Nasi Box Paket Spesial\nKelompok: Paket Nasi Box\nHarga: Rp 30.000 per box\nMinimum order: 100 box\nCara memilih menu: Komponen PILIH_MENU, PILIH_DARI_DAFTAR, dan PILIH_JOGLO dapat dipilih sesuai jumlah pilihan yang tercantum; komponen TETAP sudah termasuk dalam paket dan tidak dapat diganti.\nDaftar lengkap isi/komponen paket (6 komponen):\n1. PILIH_DARI_DAFTAR: Nasi — pilih 1 dari daftar: Nasi Putih; Nasi Kebuli; Nasi Kuning; Nasi Uduk\n2. TETAP: Olahan Ayam (komponen tetap, sudah termasuk)\n3. TETAP: Olahan Daging (komponen tetap, sudah termasuk)\n4. TETAP: Olahan Telur (komponen tetap, sudah termasuk)\n5. TETAP: Sambel (komponen tetap, sudah termasuk)\n6. TETAP: Kerupuk Udang (komponen tetap, sudah termasuk)"
+  },
+  {
+    "id": "paket-p08",
+    "type": "paket",
+    "title": "Nasi Box Paket Istimewa",
+    "nama_item": "Nasi Box Paket Istimewa",
+    "kategori": "Paket Nasi Box",
+    "kelompok": "Paket Utama",
+    "paket_id": "P08",
+    "text": "Paket Utama: Nasi Box Paket Istimewa\nKelompok: Paket Nasi Box\nHarga: Rp 32.000 per box\nMinimum order: 100 box\nCara memilih menu: Komponen PILIH_MENU, PILIH_DARI_DAFTAR, dan PILIH_JOGLO dapat dipilih sesuai jumlah pilihan yang tercantum; komponen TETAP sudah termasuk dalam paket dan tidak dapat diganti.\nDaftar lengkap isi/komponen paket (7 komponen):\n1. PILIH_DARI_DAFTAR: Nasi — pilih 1 dari daftar: Nasi Putih; Nasi Kebuli; Nasi Kuning; Nasi Uduk\n2. TETAP: Olahan Ayam (komponen tetap, sudah termasuk)\n3. TETAP: Olahan Daging (komponen tetap, sudah termasuk)\n4. TETAP: Olahan Udang (komponen tetap, sudah termasuk)\n5. TETAP: Olahan Sayur/Mie (komponen tetap, sudah termasuk)\n6. TETAP: Sambel (komponen tetap, sudah termasuk)\n7. TETAP: Kerupuk Udang (komponen tetap, sudah termasuk)"
+  },
+  {
+    "id": "paket-p09",
+    "type": "paket",
+    "title": "Menu Tradisional Paket Sederhana",
+    "nama_item": "Menu Tradisional Paket Sederhana",
+    "kategori": "Paket Menu Tradisional",
+    "kelompok": "Paket Utama",
+    "paket_id": "P09",
+    "text": "Paket Utama: Menu Tradisional Paket Sederhana\nKelompok: Paket Menu Tradisional\nHarga: Rp 32.000 per box\nMinimum order: 100 box\nCara memilih menu: Komponen PILIH_MENU, PILIH_DARI_DAFTAR, dan PILIH_JOGLO dapat dipilih sesuai jumlah pilihan yang tercantum; komponen TETAP sudah termasuk dalam paket dan tidak dapat diganti.\nDaftar lengkap isi/komponen paket (8 komponen):\n1. TETAP: Nasi Putih (komponen tetap, sudah termasuk)\n2. TETAP: Sayur Asem Jakarta (komponen tetap, sudah termasuk)\n3. TETAP: Ayam Bakar (komponen tetap, sudah termasuk)\n4. TETAP: Pepes Tongkol (komponen tetap, sudah termasuk)\n5. TETAP: Tempe Bacem (komponen tetap, sudah termasuk)\n6. TETAP: Sambel Bajak (komponen tetap, sudah termasuk)\n7. TETAP: Krupuk (komponen tetap, sudah termasuk)\n8. TETAP: Es Manado (komponen tetap, sudah termasuk)"
+  },
+  {
+    "id": "paket-p10",
+    "type": "paket",
+    "title": "Menu Tradisional Paket Istimewa",
+    "nama_item": "Menu Tradisional Paket Istimewa",
+    "kategori": "Paket Menu Tradisional",
+    "kelompok": "Paket Utama",
+    "paket_id": "P10",
+    "text": "Paket Utama: Menu Tradisional Paket Istimewa\nKelompok: Paket Menu Tradisional\nHarga: Rp 37.000 per box\nMinimum order: 100 box\nCara memilih menu: Komponen PILIH_MENU, PILIH_DARI_DAFTAR, dan PILIH_JOGLO dapat dipilih sesuai jumlah pilihan yang tercantum; komponen TETAP sudah termasuk dalam paket dan tidak dapat diganti.\nDaftar lengkap isi/komponen paket (8 komponen):\n1. TETAP: Nasi Putih (komponen tetap, sudah termasuk)\n2. TETAP: Sayur Bayam Campur (komponen tetap, sudah termasuk)\n3. TETAP: Ayam Bakar (komponen tetap, sudah termasuk)\n4. TETAP: Pepes Udang Tahu (komponen tetap, sudah termasuk)\n5. TETAP: Empal (komponen tetap, sudah termasuk)\n6. TETAP: Sambel Bajak (komponen tetap, sudah termasuk)\n7. TETAP: Krupuk (komponen tetap, sudah termasuk)\n8. TETAP: Es Manado (komponen tetap, sudah termasuk)"
+  },
+  {
+    "id": "paket-p11",
+    "type": "paket",
+    "title": "Nasi Tumpeng 10 Orang",
+    "nama_item": "Nasi Tumpeng 10 Orang",
+    "kategori": "Nasi Tumpeng",
+    "kelompok": "Paket Utama",
+    "paket_id": "P11",
+    "text": "Paket Utama: Nasi Tumpeng 10 Orang\nKelompok: Nasi Tumpeng\nHarga: Rp 400.000 per tumpeng\nMinimum order: 1 tumpeng\nKapasitas: 10 orang\nCara memilih menu / catatan: Rincian isi paket ini belum tercantum pada data 2_isi_paket.csv; konfirmasi isi paket kepada admin Reza Catering."
+  },
+  {
+    "id": "paket-p12",
+    "type": "paket",
+    "title": "Nasi Tumpeng 20 Orang",
+    "nama_item": "Nasi Tumpeng 20 Orang",
+    "kategori": "Nasi Tumpeng",
+    "kelompok": "Paket Utama",
+    "paket_id": "P12",
+    "text": "Paket Utama: Nasi Tumpeng 20 Orang\nKelompok: Nasi Tumpeng\nHarga: Rp 800.000 per tumpeng\nMinimum order: 1 tumpeng\nKapasitas: 20 orang\nCara memilih menu / catatan: Rincian isi paket ini belum tercantum pada data 2_isi_paket.csv; konfirmasi isi paket kepada admin Reza Catering."
+  },
+  {
+    "id": "paket-p13",
+    "type": "paket",
+    "title": "Nasi Tumpeng 40 Orang",
+    "nama_item": "Nasi Tumpeng 40 Orang",
+    "kategori": "Nasi Tumpeng",
+    "kelompok": "Paket Utama",
+    "paket_id": "P13",
+    "text": "Paket Utama: Nasi Tumpeng 40 Orang\nKelompok: Nasi Tumpeng\nHarga: Rp 1.600.000 per tumpeng\nMinimum order: 1 tumpeng\nKapasitas: 40 orang\nCara memilih menu / catatan: Rincian isi paket ini belum tercantum pada data 2_isi_paket.csv; konfirmasi isi paket kepada admin Reza Catering."
+  },
+  {
+    "id": "paket-p14",
+    "type": "paket",
+    "title": "Wedding Package Intimate A",
+    "nama_item": "Wedding Package Intimate A",
+    "kategori": "Paket Bundling",
+    "kelompok": "Paket Utama",
+    "paket_id": "P14",
+    "text": "Paket Utama: Wedding Package Intimate A\nKelompok: Paket Bundling\nHarga: Rp 18.000.000 per paket\nMinimum order: 1 paket\nCara memilih menu: Komponen PILIH_MENU, PILIH_DARI_DAFTAR, dan PILIH_JOGLO dapat dipilih sesuai jumlah pilihan yang tercantum; komponen TETAP sudah termasuk dalam paket dan tidak dapat diganti.\nDaftar lengkap isi/komponen paket (5 komponen):\n1. PAKET: Termasuk Paket Ekonomis 1 (ref P01) untuk 350 pax\n2. PILIH_JOGLO: Menu Joglo Rp12.000 — pilih 1 Menu Joglo (Rp 12.000) untuk 200 pax\n3. PILIH_JOGLO: Menu Joglo Rp12.000 — pilih 1 Menu Joglo (Rp 12.000) untuk 200 pax\n4. PILIH_JOGLO: Menu Joglo Rp15.000 — pilih 1 Menu Joglo (Rp 15.000) untuk 150 pax\n5. TETAP: Fruit Platter (komponen tetap, sudah termasuk)"
+  },
+  {
+    "id": "paket-p15",
+    "type": "paket",
+    "title": "Wedding Package Intimate B",
+    "nama_item": "Wedding Package Intimate B",
+    "kategori": "Paket Bundling",
+    "kelompok": "Paket Utama",
+    "paket_id": "P15",
+    "text": "Paket Utama: Wedding Package Intimate B\nKelompok: Paket Bundling\nHarga: Rp 18.000.000 per paket\nMinimum order: 1 paket\nCara memilih menu: Komponen PILIH_MENU, PILIH_DARI_DAFTAR, dan PILIH_JOGLO dapat dipilih sesuai jumlah pilihan yang tercantum; komponen TETAP sudah termasuk dalam paket dan tidak dapat diganti.\nDaftar lengkap isi/komponen paket (5 komponen):\n1. PAKET: Termasuk Paket Ekonomis 2 (ref P02) untuk 350 pax\n2. PILIH_JOGLO: Menu Joglo Rp12.000 — pilih 1 Menu Joglo (Rp 12.000) untuk 200 pax\n3. PILIH_JOGLO: Menu Joglo Rp12.000 — pilih 1 Menu Joglo (Rp 12.000) untuk 200 pax\n4. PILIH_JOGLO: Menu Joglo Rp12.000 — pilih 1 Menu Joglo (Rp 12.000) untuk 100 pax\n5. TETAP: Fruit Platter (komponen tetap, sudah termasuk)"
+  },
+  {
+    "id": "paket-p16",
+    "type": "paket",
+    "title": "Wedding Package Silver A",
+    "nama_item": "Wedding Package Silver A",
+    "kategori": "Paket Bundling",
+    "kelompok": "Paket Utama",
+    "paket_id": "P16",
+    "text": "Paket Utama: Wedding Package Silver A\nKelompok: Paket Bundling\nHarga: Rp 25.000.000 per paket\nMinimum order: 1 paket\nCara memilih menu: Komponen PILIH_MENU, PILIH_DARI_DAFTAR, dan PILIH_JOGLO dapat dipilih sesuai jumlah pilihan yang tercantum; komponen TETAP sudah termasuk dalam paket dan tidak dapat diganti.\nDaftar lengkap isi/komponen paket (6 komponen):\n1. PAKET: Termasuk Paket Ekonomis 1 (ref P01) untuk 500 pax\n2. PILIH_JOGLO: Menu Joglo Rp12.000 — pilih 1 Menu Joglo (Rp 12.000) untuk 200 pax\n3. PILIH_JOGLO: Menu Joglo Rp12.000 — pilih 1 Menu Joglo (Rp 12.000) untuk 200 pax\n4. PILIH_JOGLO: Menu Joglo Rp12.000 — pilih 1 Menu Joglo (Rp 12.000) untuk 100 pax\n5. PILIH_JOGLO: Menu Joglo Rp15.000 — pilih 1 Menu Joglo (Rp 15.000) untuk 200 pax\n6. TETAP: Fruit Platter (komponen tetap, sudah termasuk)"
+  },
+  {
+    "id": "paket-p17",
+    "type": "paket",
+    "title": "Wedding Package Silver B",
+    "nama_item": "Wedding Package Silver B",
+    "kategori": "Paket Bundling",
+    "kelompok": "Paket Utama",
+    "paket_id": "P17",
+    "text": "Paket Utama: Wedding Package Silver B\nKelompok: Paket Bundling\nHarga: Rp 25.000.000 per paket\nMinimum order: 1 paket\nCara memilih menu: Komponen PILIH_MENU, PILIH_DARI_DAFTAR, dan PILIH_JOGLO dapat dipilih sesuai jumlah pilihan yang tercantum; komponen TETAP sudah termasuk dalam paket dan tidak dapat diganti.\nDaftar lengkap isi/komponen paket (5 komponen):\n1. PAKET: Termasuk Paket Ekonomis 2 (ref P02) untuk 500 pax\n2. PILIH_JOGLO: Menu Joglo Rp12.000 — pilih 1 Menu Joglo (Rp 12.000) untuk 200 pax\n3. PILIH_JOGLO: Menu Joglo Rp12.000 — pilih 1 Menu Joglo (Rp 12.000) untuk 200 pax\n4. PILIH_JOGLO: Menu Joglo Rp15.000 — pilih 1 Menu Joglo (Rp 15.000) untuk 200 pax\n5. TETAP: Fruit Platter (komponen tetap, sudah termasuk)"
+  },
+  {
+    "id": "paket-p18",
+    "type": "paket",
+    "title": "Wedding Package Gold A",
+    "nama_item": "Wedding Package Gold A",
+    "kategori": "Paket Bundling",
+    "kelompok": "Paket Utama",
+    "paket_id": "P18",
+    "text": "Paket Utama: Wedding Package Gold A\nKelompok: Paket Bundling\nHarga: Rp 42.000.000 per paket\nMinimum order: 1 paket\nCara memilih menu: Komponen PILIH_MENU, PILIH_DARI_DAFTAR, dan PILIH_JOGLO dapat dipilih sesuai jumlah pilihan yang tercantum; komponen TETAP sudah termasuk dalam paket dan tidak dapat diganti.\nDaftar lengkap isi/komponen paket (6 komponen):\n1. PAKET: Termasuk Paket Ekonomis 1 (ref P01) untuk 1000 pax\n2. PILIH_JOGLO: Menu Joglo Rp12.000 — pilih 1 Menu Joglo (Rp 12.000) untuk 200 pax\n3. PILIH_JOGLO: Menu Joglo Rp12.000 — pilih 1 Menu Joglo (Rp 12.000) untuk 200 pax\n4. PILIH_JOGLO: Menu Joglo Rp12.000 — pilih 1 Menu Joglo (Rp 12.000) untuk 200 pax\n5. PILIH_JOGLO: Menu Joglo Rp15.000 — pilih 1 Menu Joglo (Rp 15.000) untuk 150 pax\n6. TETAP: Ice Cone (komponen tetap, sudah termasuk)"
+  },
+  {
+    "id": "paket-p19",
+    "type": "paket",
+    "title": "Wedding Package Gold B",
+    "nama_item": "Wedding Package Gold B",
+    "kategori": "Paket Bundling",
+    "kelompok": "Paket Utama",
+    "paket_id": "P19",
+    "text": "Paket Utama: Wedding Package Gold B\nKelompok: Paket Bundling\nHarga: Rp 42.000.000 per paket\nMinimum order: 1 paket\nCara memilih menu: Komponen PILIH_MENU, PILIH_DARI_DAFTAR, dan PILIH_JOGLO dapat dipilih sesuai jumlah pilihan yang tercantum; komponen TETAP sudah termasuk dalam paket dan tidak dapat diganti.\nDaftar lengkap isi/komponen paket (5 komponen):\n1. PAKET: Termasuk Paket Ekonomis 2 (ref P02) untuk 1000 pax\n2. PILIH_JOGLO: Menu Joglo Rp12.000 — pilih 1 Menu Joglo (Rp 12.000) untuk 150 pax\n3. PILIH_JOGLO: Menu Joglo Rp12.000 — pilih 1 Menu Joglo (Rp 12.000) untuk 150 pax\n4. PILIH_JOGLO: Menu Joglo Rp15.000 — pilih 1 Menu Joglo (Rp 15.000) untuk 200 pax\n5. TETAP: Ice Cone (komponen tetap, sudah termasuk)"
+  },
+  {
+    "id": "menu-pilihan-mp001",
+    "type": "menu_pilihan",
+    "title": "Sup Juanlo",
+    "nama_item": "Sup Juanlo",
+    "kategori": "Aneka Sup",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP001",
+    "text": "Menu Pilihan: Sup Juanlo\nKelompok: Menu Pilihan\nKategori aneka: Aneka Sup\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp002",
+    "type": "menu_pilihan",
+    "title": "Sup Kimlo",
+    "nama_item": "Sup Kimlo",
+    "kategori": "Aneka Sup",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP002",
+    "text": "Menu Pilihan: Sup Kimlo\nKelompok: Menu Pilihan\nKategori aneka: Aneka Sup\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp003",
+    "type": "menu_pilihan",
+    "title": "Sup Asparagus",
+    "nama_item": "Sup Asparagus",
+    "kategori": "Aneka Sup",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP003",
+    "text": "Menu Pilihan: Sup Asparagus\nKelompok: Menu Pilihan\nKategori aneka: Aneka Sup\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp004",
+    "type": "menu_pilihan",
+    "title": "Sup Jamur+Puyuh",
+    "nama_item": "Sup Jamur+Puyuh",
+    "kategori": "Aneka Sup",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP004",
+    "text": "Menu Pilihan: Sup Jamur+Puyuh\nKelompok: Menu Pilihan\nKategori aneka: Aneka Sup\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp005",
+    "type": "menu_pilihan",
+    "title": "Sup Merah",
+    "nama_item": "Sup Merah",
+    "kategori": "Aneka Sup",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP005",
+    "text": "Menu Pilihan: Sup Merah\nKelompok: Menu Pilihan\nKategori aneka: Aneka Sup\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp006",
+    "type": "menu_pilihan",
+    "title": "Sup Aneka Jamur",
+    "nama_item": "Sup Aneka Jamur",
+    "kategori": "Aneka Sup",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP006",
+    "text": "Menu Pilihan: Sup Aneka Jamur\nKelompok: Menu Pilihan\nKategori aneka: Aneka Sup\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp007",
+    "type": "menu_pilihan",
+    "title": "Sup Makaroni",
+    "nama_item": "Sup Makaroni",
+    "kategori": "Aneka Sup",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP007",
+    "text": "Menu Pilihan: Sup Makaroni\nKelompok: Menu Pilihan\nKategori aneka: Aneka Sup\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp008",
+    "type": "menu_pilihan",
+    "title": "Sup Ayam",
+    "nama_item": "Sup Ayam",
+    "kategori": "Aneka Sup",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP008",
+    "text": "Menu Pilihan: Sup Ayam\nKelompok: Menu Pilihan\nKategori aneka: Aneka Sup\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp009",
+    "type": "menu_pilihan",
+    "title": "Cah Sosis Jagung Muda",
+    "nama_item": "Cah Sosis Jagung Muda",
+    "kategori": "Aneka Cah",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP009",
+    "text": "Menu Pilihan: Cah Sosis Jagung Muda\nKelompok: Menu Pilihan\nKategori aneka: Aneka Cah\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp010",
+    "type": "menu_pilihan",
+    "title": "Cap Cay Goreng",
+    "nama_item": "Cap Cay Goreng",
+    "kategori": "Aneka Cah",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP010",
+    "text": "Menu Pilihan: Cap Cay Goreng\nKelompok: Menu Pilihan\nKategori aneka: Aneka Cah\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp011",
+    "type": "menu_pilihan",
+    "title": "Cah Jamur Brokoli",
+    "nama_item": "Cah Jamur Brokoli",
+    "kategori": "Aneka Cah",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP011",
+    "text": "Menu Pilihan: Cah Jamur Brokoli\nKelompok: Menu Pilihan\nKategori aneka: Aneka Cah\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp012",
+    "type": "menu_pilihan",
+    "title": "Cah Kangkung Udang",
+    "nama_item": "Cah Kangkung Udang",
+    "kategori": "Aneka Cah",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP012",
+    "text": "Menu Pilihan: Cah Kangkung Udang\nKelompok: Menu Pilihan\nKategori aneka: Aneka Cah\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp013",
+    "type": "menu_pilihan",
+    "title": "Cah Tofu",
+    "nama_item": "Cah Tofu",
+    "kategori": "Aneka Cah",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP013",
+    "text": "Menu Pilihan: Cah Tofu\nKelompok: Menu Pilihan\nKategori aneka: Aneka Cah\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp014",
+    "type": "menu_pilihan",
+    "title": "Cah Jamur Ayam",
+    "nama_item": "Cah Jamur Ayam",
+    "kategori": "Aneka Cah",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP014",
+    "text": "Menu Pilihan: Cah Jamur Ayam\nKelompok: Menu Pilihan\nKategori aneka: Aneka Cah\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp015",
+    "type": "menu_pilihan",
+    "title": "Cah Jagung Muda Ayam",
+    "nama_item": "Cah Jagung Muda Ayam",
+    "kategori": "Aneka Cah",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP015",
+    "text": "Menu Pilihan: Cah Jagung Muda Ayam\nKelompok: Menu Pilihan\nKategori aneka: Aneka Cah\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp016",
+    "type": "menu_pilihan",
+    "title": "Mie Goreng Special",
+    "nama_item": "Mie Goreng Special",
+    "kategori": "Aneka Mie",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP016",
+    "text": "Menu Pilihan: Mie Goreng Special\nKelompok: Menu Pilihan\nKategori aneka: Aneka Mie\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp017",
+    "type": "menu_pilihan",
+    "title": "Mie Goreng Singapura",
+    "nama_item": "Mie Goreng Singapura",
+    "kategori": "Aneka Mie",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP017",
+    "text": "Menu Pilihan: Mie Goreng Singapura\nKelompok: Menu Pilihan\nKategori aneka: Aneka Mie\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp018",
+    "type": "menu_pilihan",
+    "title": "Mie Goreng Jawa",
+    "nama_item": "Mie Goreng Jawa",
+    "kategori": "Aneka Mie",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP018",
+    "text": "Menu Pilihan: Mie Goreng Jawa\nKelompok: Menu Pilihan\nKategori aneka: Aneka Mie\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp019",
+    "type": "menu_pilihan",
+    "title": "Bihun Goreng",
+    "nama_item": "Bihun Goreng",
+    "kategori": "Aneka Mie",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP019",
+    "text": "Menu Pilihan: Bihun Goreng\nKelompok: Menu Pilihan\nKategori aneka: Aneka Mie\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp020",
+    "type": "menu_pilihan",
+    "title": "Bihun Singapura",
+    "nama_item": "Bihun Singapura",
+    "kategori": "Aneka Mie",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP020",
+    "text": "Menu Pilihan: Bihun Singapura\nKelompok: Menu Pilihan\nKategori aneka: Aneka Mie\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp021",
+    "type": "menu_pilihan",
+    "title": "Soun Ayam Jamur",
+    "nama_item": "Soun Ayam Jamur",
+    "kategori": "Aneka Mie",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP021",
+    "text": "Menu Pilihan: Soun Ayam Jamur\nKelompok: Menu Pilihan\nKategori aneka: Aneka Mie\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp022",
+    "type": "menu_pilihan",
+    "title": "Ifu Mie Tofu",
+    "nama_item": "Ifu Mie Tofu",
+    "kategori": "Aneka Mie",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP022",
+    "text": "Menu Pilihan: Ifu Mie Tofu\nKelompok: Menu Pilihan\nKategori aneka: Aneka Mie\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp023",
+    "type": "menu_pilihan",
+    "title": "Nasi Goreng Oriental",
+    "nama_item": "Nasi Goreng Oriental",
+    "kategori": "Aneka Nasi",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP023",
+    "text": "Menu Pilihan: Nasi Goreng Oriental\nKelompok: Menu Pilihan\nKategori aneka: Aneka Nasi\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp024",
+    "type": "menu_pilihan",
+    "title": "Nasi Goreng Jawa",
+    "nama_item": "Nasi Goreng Jawa",
+    "kategori": "Aneka Nasi",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP024",
+    "text": "Menu Pilihan: Nasi Goreng Jawa\nKelompok: Menu Pilihan\nKategori aneka: Aneka Nasi\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp025",
+    "type": "menu_pilihan",
+    "title": "Nasi Goreng Hongkong",
+    "nama_item": "Nasi Goreng Hongkong",
+    "kategori": "Aneka Nasi",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP025",
+    "text": "Menu Pilihan: Nasi Goreng Hongkong\nKelompok: Menu Pilihan\nKategori aneka: Aneka Nasi\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp026",
+    "type": "menu_pilihan",
+    "title": "Nasi Goreng Ikan Asin",
+    "nama_item": "Nasi Goreng Ikan Asin",
+    "kategori": "Aneka Nasi",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP026",
+    "text": "Menu Pilihan: Nasi Goreng Ikan Asin\nKelompok: Menu Pilihan\nKategori aneka: Aneka Nasi\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp027",
+    "type": "menu_pilihan",
+    "title": "Nasi Biryani",
+    "nama_item": "Nasi Biryani",
+    "kategori": "Aneka Nasi",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP027",
+    "text": "Menu Pilihan: Nasi Biryani\nKelompok: Menu Pilihan\nKategori aneka: Aneka Nasi\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp028",
+    "type": "menu_pilihan",
+    "title": "Nasi Kuning",
+    "nama_item": "Nasi Kuning",
+    "kategori": "Aneka Nasi",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP028",
+    "text": "Menu Pilihan: Nasi Kuning\nKelompok: Menu Pilihan\nKategori aneka: Aneka Nasi\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp029",
+    "type": "menu_pilihan",
+    "title": "Nasi Goreng Seafood",
+    "nama_item": "Nasi Goreng Seafood",
+    "kategori": "Aneka Nasi",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP029",
+    "text": "Menu Pilihan: Nasi Goreng Seafood\nKelompok: Menu Pilihan\nKategori aneka: Aneka Nasi\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp030",
+    "type": "menu_pilihan",
+    "title": "Nasi Kebuli",
+    "nama_item": "Nasi Kebuli",
+    "kategori": "Aneka Nasi",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP030",
+    "text": "Menu Pilihan: Nasi Kebuli\nKelompok: Menu Pilihan\nKategori aneka: Aneka Nasi\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp031",
+    "type": "menu_pilihan",
+    "title": "Ayam Goreng Laos",
+    "nama_item": "Ayam Goreng Laos",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP031",
+    "text": "Menu Pilihan: Ayam Goreng Laos\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp032",
+    "type": "menu_pilihan",
+    "title": "Ayam Woku-woku",
+    "nama_item": "Ayam Woku-woku",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP032",
+    "text": "Menu Pilihan: Ayam Woku-woku\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp033",
+    "type": "menu_pilihan",
+    "title": "Ayam Garang Asem",
+    "nama_item": "Ayam Garang Asem",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP033",
+    "text": "Menu Pilihan: Ayam Garang Asem\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp034",
+    "type": "menu_pilihan",
+    "title": "Ayam Saus Teriyaki",
+    "nama_item": "Ayam Saus Teriyaki",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP034",
+    "text": "Menu Pilihan: Ayam Saus Teriyaki\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp035",
+    "type": "menu_pilihan",
+    "title": "Ayam Lada Hitam",
+    "nama_item": "Ayam Lada Hitam",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP035",
+    "text": "Menu Pilihan: Ayam Lada Hitam\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp036",
+    "type": "menu_pilihan",
+    "title": "Ayam Goreng Saus Inggris",
+    "nama_item": "Ayam Goreng Saus Inggris",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP036",
+    "text": "Menu Pilihan: Ayam Goreng Saus Inggris\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp037",
+    "type": "menu_pilihan",
+    "title": "Ayam Goreng Tepung",
+    "nama_item": "Ayam Goreng Tepung",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP037",
+    "text": "Menu Pilihan: Ayam Goreng Tepung\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp038",
+    "type": "menu_pilihan",
+    "title": "Ayam Goreng Kalasan",
+    "nama_item": "Ayam Goreng Kalasan",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP038",
+    "text": "Menu Pilihan: Ayam Goreng Kalasan\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp039",
+    "type": "menu_pilihan",
+    "title": "Ayam Canton",
+    "nama_item": "Ayam Canton",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP039",
+    "text": "Menu Pilihan: Ayam Canton\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp040",
+    "type": "menu_pilihan",
+    "title": "Ayam Kecap",
+    "nama_item": "Ayam Kecap",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP040",
+    "text": "Menu Pilihan: Ayam Kecap\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp041",
+    "type": "menu_pilihan",
+    "title": "Ayam Bakar",
+    "nama_item": "Ayam Bakar",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP041",
+    "text": "Menu Pilihan: Ayam Bakar\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp042",
+    "type": "menu_pilihan",
+    "title": "Ayam Katsu",
+    "nama_item": "Ayam Katsu",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP042",
+    "text": "Menu Pilihan: Ayam Katsu\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp043",
+    "type": "menu_pilihan",
+    "title": "Ayam Goreng Kremes",
+    "nama_item": "Ayam Goreng Kremes",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP043",
+    "text": "Menu Pilihan: Ayam Goreng Kremes\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp044",
+    "type": "menu_pilihan",
+    "title": "Ayam Goreng Saus Thailand",
+    "nama_item": "Ayam Goreng Saus Thailand",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP044",
+    "text": "Menu Pilihan: Ayam Goreng Saus Thailand\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp045",
+    "type": "menu_pilihan",
+    "title": "Ayam Rica-Rica",
+    "nama_item": "Ayam Rica-Rica",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP045",
+    "text": "Menu Pilihan: Ayam Rica-Rica\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp046",
+    "type": "menu_pilihan",
+    "title": "Rolade Ayam",
+    "nama_item": "Rolade Ayam",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP046",
+    "text": "Menu Pilihan: Rolade Ayam\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp047",
+    "type": "menu_pilihan",
+    "title": "Koloke",
+    "nama_item": "Koloke",
+    "kategori": "Aneka Ayam",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP047",
+    "text": "Menu Pilihan: Koloke\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ayam\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp048",
+    "type": "menu_pilihan",
+    "title": "Ikan Asam Manis (Dori/Kakap)",
+    "nama_item": "Ikan Asam Manis (Dori/Kakap)",
+    "kategori": "Aneka Ikan",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP048",
+    "text": "Menu Pilihan: Ikan Asam Manis (Dori/Kakap)\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ikan\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp049",
+    "type": "menu_pilihan",
+    "title": "Ikan Rica-Rica (Dori/Kakap)",
+    "nama_item": "Ikan Rica-Rica (Dori/Kakap)",
+    "kategori": "Aneka Ikan",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP049",
+    "text": "Menu Pilihan: Ikan Rica-Rica (Dori/Kakap)\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ikan\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp050",
+    "type": "menu_pilihan",
+    "title": "Ikan Saus Bangkok (Dori/Kakap)",
+    "nama_item": "Ikan Saus Bangkok (Dori/Kakap)",
+    "kategori": "Aneka Ikan",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP050",
+    "text": "Menu Pilihan: Ikan Saus Bangkok (Dori/Kakap)\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ikan\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp051",
+    "type": "menu_pilihan",
+    "title": "Ikan Acar Kuning (Dori/Kakap)",
+    "nama_item": "Ikan Acar Kuning (Dori/Kakap)",
+    "kategori": "Aneka Ikan",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP051",
+    "text": "Menu Pilihan: Ikan Acar Kuning (Dori/Kakap)\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ikan\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp052",
+    "type": "menu_pilihan",
+    "title": "Ikan Dabu-dabu (Dori/Kakap)",
+    "nama_item": "Ikan Dabu-dabu (Dori/Kakap)",
+    "kategori": "Aneka Ikan",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP052",
+    "text": "Menu Pilihan: Ikan Dabu-dabu (Dori/Kakap)\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ikan\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp053",
+    "type": "menu_pilihan",
+    "title": "Ikan Sambal Matah (Dori/Kakap)",
+    "nama_item": "Ikan Sambal Matah (Dori/Kakap)",
+    "kategori": "Aneka Ikan",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP053",
+    "text": "Menu Pilihan: Ikan Sambal Matah (Dori/Kakap)\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ikan\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp054",
+    "type": "menu_pilihan",
+    "title": "Ikan Ala Meuniere (Dori/Kakap)",
+    "nama_item": "Ikan Ala Meuniere (Dori/Kakap)",
+    "kategori": "Aneka Ikan",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP054",
+    "text": "Menu Pilihan: Ikan Ala Meuniere (Dori/Kakap)\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ikan\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp055",
+    "type": "menu_pilihan",
+    "title": "Asam Asam Ikan (Dori/Kakap)",
+    "nama_item": "Asam Asam Ikan (Dori/Kakap)",
+    "kategori": "Aneka Ikan",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP055",
+    "text": "Menu Pilihan: Asam Asam Ikan (Dori/Kakap)\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ikan\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp056",
+    "type": "menu_pilihan",
+    "title": "Pesmol",
+    "nama_item": "Pesmol",
+    "kategori": "Aneka Ikan",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP056",
+    "text": "Menu Pilihan: Pesmol\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ikan\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp057",
+    "type": "menu_pilihan",
+    "title": "Fu Yung Hai",
+    "nama_item": "Fu Yung Hai",
+    "kategori": "Aneka Ikan",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP057",
+    "text": "Menu Pilihan: Fu Yung Hai\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ikan\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp058",
+    "type": "menu_pilihan",
+    "title": "Bandeng Presto",
+    "nama_item": "Bandeng Presto",
+    "kategori": "Aneka Ikan",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP058",
+    "text": "Menu Pilihan: Bandeng Presto\nKelompok: Menu Pilihan\nKategori aneka: Aneka Ikan\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp059",
+    "type": "menu_pilihan",
+    "title": "Lapis Daging",
+    "nama_item": "Lapis Daging",
+    "kategori": "Aneka Daging",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP059",
+    "text": "Menu Pilihan: Lapis Daging\nKelompok: Menu Pilihan\nKategori aneka: Aneka Daging\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp060",
+    "type": "menu_pilihan",
+    "title": "Rendang Daging",
+    "nama_item": "Rendang Daging",
+    "kategori": "Aneka Daging",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP060",
+    "text": "Menu Pilihan: Rendang Daging\nKelompok: Menu Pilihan\nKategori aneka: Aneka Daging\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp061",
+    "type": "menu_pilihan",
+    "title": "Sate Daging",
+    "nama_item": "Sate Daging",
+    "kategori": "Aneka Daging",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP061",
+    "text": "Menu Pilihan: Sate Daging\nKelompok: Menu Pilihan\nKategori aneka: Aneka Daging\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp062",
+    "type": "menu_pilihan",
+    "title": "Rolade Daging",
+    "nama_item": "Rolade Daging",
+    "kategori": "Aneka Daging",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP062",
+    "text": "Menu Pilihan: Rolade Daging\nKelompok: Menu Pilihan\nKategori aneka: Aneka Daging\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp063",
+    "type": "menu_pilihan",
+    "title": "Krengsengan Daging",
+    "nama_item": "Krengsengan Daging",
+    "kategori": "Aneka Daging",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP063",
+    "text": "Menu Pilihan: Krengsengan Daging\nKelompok: Menu Pilihan\nKategori aneka: Aneka Daging\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp064",
+    "type": "menu_pilihan",
+    "title": "Rawon Daging",
+    "nama_item": "Rawon Daging",
+    "kategori": "Aneka Daging",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP064",
+    "text": "Menu Pilihan: Rawon Daging\nKelompok: Menu Pilihan\nKategori aneka: Aneka Daging\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp065",
+    "type": "menu_pilihan",
+    "title": "Steak Lidah",
+    "nama_item": "Steak Lidah",
+    "kategori": "Aneka Daging",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP065",
+    "text": "Menu Pilihan: Steak Lidah\nKelompok: Menu Pilihan\nKategori aneka: Aneka Daging\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp066",
+    "type": "menu_pilihan",
+    "title": "Semur Daging",
+    "nama_item": "Semur Daging",
+    "kategori": "Aneka Daging",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP066",
+    "text": "Menu Pilihan: Semur Daging\nKelompok: Menu Pilihan\nKategori aneka: Aneka Daging\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp067",
+    "type": "menu_pilihan",
+    "title": "Daging Lada Hitam",
+    "nama_item": "Daging Lada Hitam",
+    "kategori": "Aneka Daging",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP067",
+    "text": "Menu Pilihan: Daging Lada Hitam\nKelompok: Menu Pilihan\nKategori aneka: Aneka Daging\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp068",
+    "type": "menu_pilihan",
+    "title": "Daging Rica-Rica",
+    "nama_item": "Daging Rica-Rica",
+    "kategori": "Aneka Daging",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP068",
+    "text": "Menu Pilihan: Daging Rica-Rica\nKelompok: Menu Pilihan\nKategori aneka: Aneka Daging\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp069",
+    "type": "menu_pilihan",
+    "title": "Daging Sapi Teriyaki",
+    "nama_item": "Daging Sapi Teriyaki",
+    "kategori": "Aneka Daging",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP069",
+    "text": "Menu Pilihan: Daging Sapi Teriyaki\nKelompok: Menu Pilihan\nKategori aneka: Aneka Daging\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp070",
+    "type": "menu_pilihan",
+    "title": "Es Manado",
+    "nama_item": "Es Manado",
+    "kategori": "Aneka Dessert",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP070",
+    "text": "Menu Pilihan: Es Manado\nKelompok: Menu Pilihan\nKategori aneka: Aneka Dessert\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp071",
+    "type": "menu_pilihan",
+    "title": "Es Teller",
+    "nama_item": "Es Teller",
+    "kategori": "Aneka Dessert",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP071",
+    "text": "Menu Pilihan: Es Teller\nKelompok: Menu Pilihan\nKategori aneka: Aneka Dessert\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp072",
+    "type": "menu_pilihan",
+    "title": "Es Campur",
+    "nama_item": "Es Campur",
+    "kategori": "Aneka Dessert",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP072",
+    "text": "Menu Pilihan: Es Campur\nKelompok: Menu Pilihan\nKategori aneka: Aneka Dessert\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp073",
+    "type": "menu_pilihan",
+    "title": "Es Oyen",
+    "nama_item": "Es Oyen",
+    "kategori": "Aneka Dessert",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP073",
+    "text": "Menu Pilihan: Es Oyen\nKelompok: Menu Pilihan\nKategori aneka: Aneka Dessert\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp074",
+    "type": "menu_pilihan",
+    "title": "Es Dawet",
+    "nama_item": "Es Dawet",
+    "kategori": "Aneka Dessert",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP074",
+    "text": "Menu Pilihan: Es Dawet\nKelompok: Menu Pilihan\nKategori aneka: Aneka Dessert\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp075",
+    "type": "menu_pilihan",
+    "title": "Es Cincau Susu",
+    "nama_item": "Es Cincau Susu",
+    "kategori": "Aneka Dessert",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP075",
+    "text": "Menu Pilihan: Es Cincau Susu\nKelompok: Menu Pilihan\nKategori aneka: Aneka Dessert\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp076",
+    "type": "menu_pilihan",
+    "title": "Es Buah",
+    "nama_item": "Es Buah",
+    "kategori": "Aneka Dessert",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP076",
+    "text": "Menu Pilihan: Es Buah\nKelompok: Menu Pilihan\nKategori aneka: Aneka Dessert\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp077",
+    "type": "menu_pilihan",
+    "title": "Es Degan Leci",
+    "nama_item": "Es Degan Leci",
+    "kategori": "Aneka Dessert",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP077",
+    "text": "Menu Pilihan: Es Degan Leci\nKelompok: Menu Pilihan\nKategori aneka: Aneka Dessert\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp078",
+    "type": "menu_pilihan",
+    "title": "Es Orange Nata De Coco",
+    "nama_item": "Es Orange Nata De Coco",
+    "kategori": "Aneka Dessert",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP078",
+    "text": "Menu Pilihan: Es Orange Nata De Coco\nKelompok: Menu Pilihan\nKategori aneka: Aneka Dessert\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp079",
+    "type": "menu_pilihan",
+    "title": "Es Melon Kelapa Muda",
+    "nama_item": "Es Melon Kelapa Muda",
+    "kategori": "Aneka Dessert",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP079",
+    "text": "Menu Pilihan: Es Melon Kelapa Muda\nKelompok: Menu Pilihan\nKategori aneka: Aneka Dessert\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp080",
+    "type": "menu_pilihan",
+    "title": "Macam-Macam Puding",
+    "nama_item": "Macam-Macam Puding",
+    "kategori": "Aneka Dessert",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP080",
+    "text": "Menu Pilihan: Macam-Macam Puding\nKelompok: Menu Pilihan\nKategori aneka: Aneka Dessert\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Ekonomis 1; Paket Ekonomis 2; Paket Spesial 1; Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp081",
+    "type": "menu_pilihan",
+    "title": "Fruit Salad",
+    "nama_item": "Fruit Salad",
+    "kategori": "Aneka Salad",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP081",
+    "text": "Menu Pilihan: Fruit Salad\nKelompok: Menu Pilihan\nKategori aneka: Aneka Salad\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Spesial 2\nRekomendasi: Ya (menu rekomendasi pilihan)"
+  },
+  {
+    "id": "menu-pilihan-mp082",
+    "type": "menu_pilihan",
+    "title": "Mixed Salad",
+    "nama_item": "Mixed Salad",
+    "kategori": "Aneka Salad",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP082",
+    "text": "Menu Pilihan: Mixed Salad\nKelompok: Menu Pilihan\nKategori aneka: Aneka Salad\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp083",
+    "type": "menu_pilihan",
+    "title": "Russian Salad",
+    "nama_item": "Russian Salad",
+    "kategori": "Aneka Salad",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP083",
+    "text": "Menu Pilihan: Russian Salad\nKelompok: Menu Pilihan\nKategori aneka: Aneka Salad\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp084",
+    "type": "menu_pilihan",
+    "title": "Rujak Manis",
+    "nama_item": "Rujak Manis",
+    "kategori": "Aneka Salad",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP084",
+    "text": "Menu Pilihan: Rujak Manis\nKelompok: Menu Pilihan\nKategori aneka: Aneka Salad\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-pilihan-mp085",
+    "type": "menu_pilihan",
+    "title": "Asinan Jakarta",
+    "nama_item": "Asinan Jakarta",
+    "kategori": "Aneka Salad",
+    "kelompok": "Menu Pilihan",
+    "menu_id": "MP085",
+    "text": "Menu Pilihan: Asinan Jakarta\nKelompok: Menu Pilihan\nKategori aneka: Aneka Salad\nHarga: Tidak tercantum secara terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Konfirmasi harga akhir kepada admin Reza Catering.\nMinimum order: Mengikuti paket utama yang dipilih.\nDipakai di paket: Paket Spesial 2\nRekomendasi: Tidak (pilihan alternatif)"
+  },
+  {
+    "id": "menu-joglo-j01",
+    "type": "menu_joglo",
+    "title": "Ice Cone/Es Puter",
+    "nama_item": "Ice Cone/Es Puter",
+    "kategori": "Rp6.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J01",
+    "text": "Menu Joglo / Gubukan: Ice Cone/Es Puter\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp6.000\nHarga: Rp 6.000 per pax\nSatuan: per pax\nMinimum order: 300 porsi"
+  },
+  {
+    "id": "menu-joglo-j02",
+    "type": "menu_joglo",
+    "title": "Martabak",
+    "nama_item": "Martabak",
+    "kategori": "Rp9.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J02",
+    "text": "Menu Joglo / Gubukan: Martabak\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp9.000\nHarga: Rp 9.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j03",
+    "type": "menu_joglo",
+    "title": "Bubur Madura",
+    "nama_item": "Bubur Madura",
+    "kategori": "Rp9.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J03",
+    "text": "Menu Joglo / Gubukan: Bubur Madura\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp9.000\nHarga: Rp 9.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j04",
+    "type": "menu_joglo",
+    "title": "Jajan Pasar",
+    "nama_item": "Jajan Pasar",
+    "kategori": "Rp9.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J04",
+    "text": "Menu Joglo / Gubukan: Jajan Pasar\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp9.000\nHarga: Rp 9.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j05",
+    "type": "menu_joglo",
+    "title": "Tabur Kelapa",
+    "nama_item": "Tabur Kelapa",
+    "kategori": "Rp9.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J05",
+    "text": "Menu Joglo / Gubukan: Tabur Kelapa\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp9.000\nHarga: Rp 9.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j06",
+    "type": "menu_joglo",
+    "title": "Siomay",
+    "nama_item": "Siomay",
+    "kategori": "Rp12.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J06",
+    "text": "Menu Joglo / Gubukan: Siomay\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp12.000\nHarga: Rp 12.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j07",
+    "type": "menu_joglo",
+    "title": "Batagor",
+    "nama_item": "Batagor",
+    "kategori": "Rp12.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J07",
+    "text": "Menu Joglo / Gubukan: Batagor\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp12.000\nHarga: Rp 12.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j08",
+    "type": "menu_joglo",
+    "title": "Takoyaki",
+    "nama_item": "Takoyaki",
+    "kategori": "Rp12.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J08",
+    "text": "Menu Joglo / Gubukan: Takoyaki\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp12.000\nHarga: Rp 12.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j09",
+    "type": "menu_joglo",
+    "title": "Gado-Gado",
+    "nama_item": "Gado-Gado",
+    "kategori": "Rp12.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J09",
+    "text": "Menu Joglo / Gubukan: Gado-Gado\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp12.000\nHarga: Rp 12.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j10",
+    "type": "menu_joglo",
+    "title": "Semanggi",
+    "nama_item": "Semanggi",
+    "kategori": "Rp12.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J10",
+    "text": "Menu Joglo / Gubukan: Semanggi\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp12.000\nHarga: Rp 12.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j11",
+    "type": "menu_joglo",
+    "title": "Pempek Palembang",
+    "nama_item": "Pempek Palembang",
+    "kategori": "Rp12.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J11",
+    "text": "Menu Joglo / Gubukan: Pempek Palembang\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp12.000\nHarga: Rp 12.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j12",
+    "type": "menu_joglo",
+    "title": "Bakso",
+    "nama_item": "Bakso",
+    "kategori": "Rp12.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J12",
+    "text": "Menu Joglo / Gubukan: Bakso\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp12.000\nHarga: Rp 12.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j13",
+    "type": "menu_joglo",
+    "title": "Crepes",
+    "nama_item": "Crepes",
+    "kategori": "Rp12.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J13",
+    "text": "Menu Joglo / Gubukan: Crepes\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp12.000\nHarga: Rp 12.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j14",
+    "type": "menu_joglo",
+    "title": "Kebab",
+    "nama_item": "Kebab",
+    "kategori": "Rp12.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J14",
+    "text": "Menu Joglo / Gubukan: Kebab\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp12.000\nHarga: Rp 12.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j15",
+    "type": "menu_joglo",
+    "title": "Lontong Sate",
+    "nama_item": "Lontong Sate",
+    "kategori": "Rp12.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J15",
+    "text": "Menu Joglo / Gubukan: Lontong Sate\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp12.000\nHarga: Rp 12.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j16",
+    "type": "menu_joglo",
+    "title": "Rawon",
+    "nama_item": "Rawon",
+    "kategori": "Rp15.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J16",
+    "text": "Menu Joglo / Gubukan: Rawon\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp15.000\nHarga: Rp 15.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j17",
+    "type": "menu_joglo",
+    "title": "Tekwan",
+    "nama_item": "Tekwan",
+    "kategori": "Rp15.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J17",
+    "text": "Menu Joglo / Gubukan: Tekwan\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp15.000\nHarga: Rp 15.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j18",
+    "type": "menu_joglo",
+    "title": "Soto Ayam",
+    "nama_item": "Soto Ayam",
+    "kategori": "Rp15.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J18",
+    "text": "Menu Joglo / Gubukan: Soto Ayam\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp15.000\nHarga: Rp 15.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j19",
+    "type": "menu_joglo",
+    "title": "Soto Daging",
+    "nama_item": "Soto Daging",
+    "kategori": "Rp15.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J19",
+    "text": "Menu Joglo / Gubukan: Soto Daging\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp15.000\nHarga: Rp 15.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j20",
+    "type": "menu_joglo",
+    "title": "Rujak Cingur",
+    "nama_item": "Rujak Cingur",
+    "kategori": "Rp15.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J20",
+    "text": "Menu Joglo / Gubukan: Rujak Cingur\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp15.000\nHarga: Rp 15.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j21",
+    "type": "menu_joglo",
+    "title": "Lontong Kupang",
+    "nama_item": "Lontong Kupang",
+    "kategori": "Rp15.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J21",
+    "text": "Menu Joglo / Gubukan: Lontong Kupang\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp15.000\nHarga: Rp 15.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j22",
+    "type": "menu_joglo",
+    "title": "Tahu Campur",
+    "nama_item": "Tahu Campur",
+    "kategori": "Rp15.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J22",
+    "text": "Menu Joglo / Gubukan: Tahu Campur\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp15.000\nHarga: Rp 15.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j23",
+    "type": "menu_joglo",
+    "title": "Lontong Kikil",
+    "nama_item": "Lontong Kikil",
+    "kategori": "Rp15.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J23",
+    "text": "Menu Joglo / Gubukan: Lontong Kikil\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp15.000\nHarga: Rp 15.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j24",
+    "type": "menu_joglo",
+    "title": "Lontong Cap Gomek",
+    "nama_item": "Lontong Cap Gomek",
+    "kategori": "Rp15.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J24",
+    "text": "Menu Joglo / Gubukan: Lontong Cap Gomek\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp15.000\nHarga: Rp 15.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j25",
+    "type": "menu_joglo",
+    "title": "Dimsum",
+    "nama_item": "Dimsum",
+    "kategori": "Rp15.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J25",
+    "text": "Menu Joglo / Gubukan: Dimsum\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp15.000\nHarga: Rp 15.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j26",
+    "type": "menu_joglo",
+    "title": "Nasi Rames",
+    "nama_item": "Nasi Rames",
+    "kategori": "Rp18.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J26",
+    "text": "Menu Joglo / Gubukan: Nasi Rames\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp18.000\nHarga: Rp 18.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j27",
+    "type": "menu_joglo",
+    "title": "Beef Steak Lidah",
+    "nama_item": "Beef Steak Lidah",
+    "kategori": "Rp18.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J27",
+    "text": "Menu Joglo / Gubukan: Beef Steak Lidah\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp18.000\nHarga: Rp 18.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j28",
+    "type": "menu_joglo",
+    "title": "Nasi Gudeg",
+    "nama_item": "Nasi Gudeg",
+    "kategori": "Rp18.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J28",
+    "text": "Menu Joglo / Gubukan: Nasi Gudeg\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp18.000\nHarga: Rp 18.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j29",
+    "type": "menu_joglo",
+    "title": "Steak Ayam",
+    "nama_item": "Steak Ayam",
+    "kategori": "Rp18.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J29",
+    "text": "Menu Joglo / Gubukan: Steak Ayam\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp18.000\nHarga: Rp 18.000 per pax\nSatuan: per pax\nMinimum order: 100 porsi"
+  },
+  {
+    "id": "menu-joglo-j30",
+    "type": "menu_joglo",
+    "title": "Kambing Guling 1 Ekor",
+    "nama_item": "Kambing Guling 1 Ekor",
+    "kategori": "Rp2.500.000",
+    "kelompok": "Menu Joglo",
+    "menu_id": "J30",
+    "text": "Menu Joglo / Gubukan: Kambing Guling 1 Ekor\nKelompok: Menu Joglo (Gubukan)\nGolongan harga: Rp2.500.000\nHarga: Rp 2.500.000 per ekor\nSatuan: per ekor\nMinimum order: 1 ekor"
+  },
+  {
+    "id": "snack-box-s01",
+    "type": "snack_box",
+    "title": "Bolu Pandan",
+    "nama_item": "Bolu Pandan",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S01",
+    "text": "Snack Box: Bolu Pandan\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s02",
+    "type": "snack_box",
+    "title": "Bolu Pelangi",
+    "nama_item": "Bolu Pelangi",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S02",
+    "text": "Snack Box: Bolu Pelangi\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s03",
+    "type": "snack_box",
+    "title": "Bolen Pisang",
+    "nama_item": "Bolen Pisang",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S03",
+    "text": "Snack Box: Bolen Pisang\nKelompok: Snack Box\nHarga: Rp 5.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s04",
+    "type": "snack_box",
+    "title": "Burger Mini",
+    "nama_item": "Burger Mini",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S04",
+    "text": "Snack Box: Burger Mini\nKelompok: Snack Box\nHarga: Rp 7.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s05",
+    "type": "snack_box",
+    "title": "Bombo",
+    "nama_item": "Bombo",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S05",
+    "text": "Snack Box: Bombo\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s06",
+    "type": "snack_box",
+    "title": "Brownies Lumer",
+    "nama_item": "Brownies Lumer",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S06",
+    "text": "Snack Box: Brownies Lumer\nKelompok: Snack Box\nHarga: Rp 5.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s07",
+    "type": "snack_box",
+    "title": "Brownies Lumer Cream Cheese",
+    "nama_item": "Brownies Lumer Cream Cheese",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S07",
+    "text": "Snack Box: Brownies Lumer Cream Cheese\nKelompok: Snack Box\nHarga: Rp 5.500 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s08",
+    "type": "snack_box",
+    "title": "Cake Roll",
+    "nama_item": "Cake Roll",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S08",
+    "text": "Snack Box: Cake Roll\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s09",
+    "type": "snack_box",
+    "title": "Donat Cheese",
+    "nama_item": "Donat Cheese",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S09",
+    "text": "Snack Box: Donat Cheese\nKelompok: Snack Box\nHarga: Rp 5.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s10",
+    "type": "snack_box",
+    "title": "Donat Full Coklat",
+    "nama_item": "Donat Full Coklat",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S10",
+    "text": "Snack Box: Donat Full Coklat\nKelompok: Snack Box\nHarga: Rp 5.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s11",
+    "type": "snack_box",
+    "title": "Eclairs Pie",
+    "nama_item": "Eclairs Pie",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S11",
+    "text": "Snack Box: Eclairs Pie\nKelompok: Snack Box\nHarga: Rp 5.500 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s12",
+    "type": "snack_box",
+    "title": "Kue Sus",
+    "nama_item": "Kue Sus",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S12",
+    "text": "Snack Box: Kue Sus\nKelompok: Snack Box\nHarga: Rp 5.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s13",
+    "type": "snack_box",
+    "title": "Kue Lumpur",
+    "nama_item": "Kue Lumpur",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S13",
+    "text": "Snack Box: Kue Lumpur\nKelompok: Snack Box\nHarga: Rp 5.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s14",
+    "type": "snack_box",
+    "title": "Kroket",
+    "nama_item": "Kroket",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S14",
+    "text": "Snack Box: Kroket\nKelompok: Snack Box\nHarga: Rp 5.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s15",
+    "type": "snack_box",
+    "title": "Klappert Tart",
+    "nama_item": "Klappert Tart",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S15",
+    "text": "Snack Box: Klappert Tart\nKelompok: Snack Box\nHarga: Rp 6.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s16",
+    "type": "snack_box",
+    "title": "Lapis Kukus Keju",
+    "nama_item": "Lapis Kukus Keju",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S16",
+    "text": "Snack Box: Lapis Kukus Keju\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s17",
+    "type": "snack_box",
+    "title": "Lapis Kukus",
+    "nama_item": "Lapis Kukus",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S17",
+    "text": "Snack Box: Lapis Kukus\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s18",
+    "type": "snack_box",
+    "title": "Lemper Ayam",
+    "nama_item": "Lemper Ayam",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S18",
+    "text": "Snack Box: Lemper Ayam\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s19",
+    "type": "snack_box",
+    "title": "Lumpia",
+    "nama_item": "Lumpia",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S19",
+    "text": "Snack Box: Lumpia\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s20",
+    "type": "snack_box",
+    "title": "Mac Brulee Cheese",
+    "nama_item": "Mac Brulee Cheese",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S20",
+    "text": "Snack Box: Mac Brulee Cheese\nKelompok: Snack Box\nHarga: Rp 5.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s21",
+    "type": "snack_box",
+    "title": "Mac Schotel",
+    "nama_item": "Mac Schotel",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S21",
+    "text": "Snack Box: Mac Schotel\nKelompok: Snack Box\nHarga: Rp 5.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s22",
+    "type": "snack_box",
+    "title": "Nogosari",
+    "nama_item": "Nogosari",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S22",
+    "text": "Snack Box: Nogosari\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s23",
+    "type": "snack_box",
+    "title": "Pastel Ayam",
+    "nama_item": "Pastel Ayam",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S23",
+    "text": "Snack Box: Pastel Ayam\nKelompok: Snack Box\nHarga: Rp 4.500 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s24",
+    "type": "snack_box",
+    "title": "Pastel Tutup",
+    "nama_item": "Pastel Tutup",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S24",
+    "text": "Snack Box: Pastel Tutup\nKelompok: Snack Box\nHarga: Rp 5.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s25",
+    "type": "snack_box",
+    "title": "Pie Brownies",
+    "nama_item": "Pie Brownies",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S25",
+    "text": "Snack Box: Pie Brownies\nKelompok: Snack Box\nHarga: Rp 4.500 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s26",
+    "type": "snack_box",
+    "title": "Pie Buah Vla",
+    "nama_item": "Pie Buah Vla",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S26",
+    "text": "Snack Box: Pie Buah Vla\nKelompok: Snack Box\nHarga: Rp 4.500 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s27",
+    "type": "snack_box",
+    "title": "Pie Cheese",
+    "nama_item": "Pie Cheese",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S27",
+    "text": "Snack Box: Pie Cheese\nKelompok: Snack Box\nHarga: Rp 4.500 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s28",
+    "type": "snack_box",
+    "title": "Pie Red Velvet",
+    "nama_item": "Pie Red Velvet",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S28",
+    "text": "Snack Box: Pie Red Velvet\nKelompok: Snack Box\nHarga: Rp 4.500 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s29",
+    "type": "snack_box",
+    "title": "Pizza Mini",
+    "nama_item": "Pizza Mini",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S29",
+    "text": "Snack Box: Pizza Mini\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s30",
+    "type": "snack_box",
+    "title": "Puding Caramel Fruit",
+    "nama_item": "Puding Caramel Fruit",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S30",
+    "text": "Snack Box: Puding Caramel Fruit\nKelompok: Snack Box\nHarga: Rp 5.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s31",
+    "type": "snack_box",
+    "title": "Puding Coklat Fruits",
+    "nama_item": "Puding Coklat Fruits",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S31",
+    "text": "Snack Box: Puding Coklat Fruits\nKelompok: Snack Box\nHarga: Rp 5.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s32",
+    "type": "snack_box",
+    "title": "Puding Duck 3D",
+    "nama_item": "Puding Duck 3D",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S32",
+    "text": "Snack Box: Puding Duck 3D\nKelompok: Snack Box\nHarga: Rp 5.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s33",
+    "type": "snack_box",
+    "title": "Putu Ayu Suji",
+    "nama_item": "Putu Ayu Suji",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S33",
+    "text": "Snack Box: Putu Ayu Suji\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s34",
+    "type": "snack_box",
+    "title": "Quiche Lorraine",
+    "nama_item": "Quiche Lorraine",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S34",
+    "text": "Snack Box: Quiche Lorraine\nKelompok: Snack Box\nHarga: Rp 5.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s35",
+    "type": "snack_box",
+    "title": "Risoles",
+    "nama_item": "Risoles",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S35",
+    "text": "Snack Box: Risoles\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s36",
+    "type": "snack_box",
+    "title": "Roti Keju Coklat",
+    "nama_item": "Roti Keju Coklat",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S36",
+    "text": "Snack Box: Roti Keju Coklat\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s37",
+    "type": "snack_box",
+    "title": "Roti Pisang",
+    "nama_item": "Roti Pisang",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S37",
+    "text": "Snack Box: Roti Pisang\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s38",
+    "type": "snack_box",
+    "title": "Roti Sosis",
+    "nama_item": "Roti Sosis",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S38",
+    "text": "Snack Box: Roti Sosis\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s39",
+    "type": "snack_box",
+    "title": "Rotiboy",
+    "nama_item": "Rotiboy",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S39",
+    "text": "Snack Box: Rotiboy\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s40",
+    "type": "snack_box",
+    "title": "Roll Cake Cheese Velvet",
+    "nama_item": "Roll Cake Cheese Velvet",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S40",
+    "text": "Snack Box: Roll Cake Cheese Velvet\nKelompok: Snack Box\nHarga: Rp 6.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s41",
+    "type": "snack_box",
+    "title": "Sosis Mayo",
+    "nama_item": "Sosis Mayo",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S41",
+    "text": "Snack Box: Sosis Mayo\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s42",
+    "type": "snack_box",
+    "title": "Soes Choux",
+    "nama_item": "Soes Choux",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S42",
+    "text": "Snack Box: Soes Choux\nKelompok: Snack Box\nHarga: Rp 4.500 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s43",
+    "type": "snack_box",
+    "title": "Soes Pie",
+    "nama_item": "Soes Pie",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S43",
+    "text": "Snack Box: Soes Pie\nKelompok: Snack Box\nHarga: Rp 4.500 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s44",
+    "type": "snack_box",
+    "title": "Sosis Solo",
+    "nama_item": "Sosis Solo",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S44",
+    "text": "Snack Box: Sosis Solo\nKelompok: Snack Box\nHarga: Rp 4.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "snack-box-s45",
+    "type": "snack_box",
+    "title": "Zupa Zupa",
+    "nama_item": "Zupa Zupa",
+    "kategori": "Snack Box",
+    "kelompok": "Snack Box",
+    "snack_id": "S45",
+    "text": "Snack Box: Zupa Zupa\nKelompok: Snack Box\nHarga: Rp 7.000 per pcs\nSatuan: per pcs\nMinimum order: 100 pcs"
+  },
+  {
+    "id": "ringkasan-katalog-2027",
+    "type": "ringkasan",
+    "title": "Ringkasan Katalog Menu Reza Catering 2027",
+    "text": "Ringkasan Katalog Menu Reza Catering 2027\nDaftar kelompok menu: Paket Utama, Menu Pilihan, Menu Joglo / Gubukan, Snack Box.\nTotal entri katalog: 179 menu/paket.\nPaket termurah di Reza Catering: Nasi Box Paket Hemat (Rp 27.000 per box). Paket termahal: Wedding Package Gold A dan Wedding Package Gold B (Rp 42.000.000 per paket).\nMenu Joglo / Gubukan termurah: Ice Cone/Es Puter (Rp 6.000 per pax); termahal: Kambing Guling 1 Ekor (Rp 2.500.000 per ekor).\nSnack Box termurah: Bolu Pandan, Bolu Pelangi, Bombo, dan 15 kue/snack lain (Rp 4.000 per pcs); termahal: Burger Mini dan Zupa Zupa (Rp 7.000 per pcs).\n\nKelompok menu yang tersedia dan jumlah item:\n- Paket Utama: 19 paket (subkelompok: Paket Prasmanan 4, Paket Nasi Box 4, Paket Menu Tradisional 2, Nasi Tumpeng 3, Paket Bundling 6).\n- Menu Pilihan: 85 menu pilihan lauk/aneka.\n- Menu Joglo / Gubukan: 30 menu.\n- Snack Box: 45 kue/snack.\n\nRentang harga per kelompok:\n- Paket Utama: 19 paket, harga termurah Rp 27.000 sampai termahal Rp 42.000.000.\n  Paket termurah di Reza Catering: Nasi Box Paket Hemat (Rp 27.000 per box).\n  Paket termahal: Wedding Package Gold A dan Wedding Package Gold B (masing-masing Rp 42.000.000 per paket).\n- Menu Joglo / Gubukan: 30 menu, harga Rp 6.000 sampai Rp 2.500.000.\n  Menu Joglo termurah: Ice Cone/Es Puter (Rp 6.000 per pax).\n  Menu Joglo termahal: Kambing Guling 1 Ekor (Rp 2.500.000 per ekor).\n- Snack Box: 45 kue/snack, harga Rp 4.000 sampai Rp 7.000.\n  Snack Box termurah: Bolu Pandan, Bolu Pelangi, Bombo, dan 15 kue/snack lain (masing-masing Rp 4.000 per pcs).\n  Snack Box termahal: Burger Mini dan Zupa Zupa (masing-masing Rp 7.000 per pcs).\n- Menu Pilihan: Tidak memiliki harga satuan terpisah; tersedia sebagai pilihan dalam paket utama dan mengikuti harga paket. Kategori aneka: Aneka Sup 8, Aneka Cah 7, Aneka Mie 7, Aneka Nasi 8, Aneka Ayam 17, Aneka Ikan 11, Aneka Daging 11, Aneka Dessert 11, Aneka Salad 5.\n\nDaftar Paket Utama dan harga (19 paket):\n- Paket Prasmanan:\n  - Paket Ekonomis 1: Rp 31.000 per pax, min. order 150 porsi\n  - Paket Ekonomis 2: Rp 34.000 per pax, min. order 150 porsi\n  - Paket Spesial 1: Rp 37.000 per pax, min. order 150 porsi\n  - Paket Spesial 2: Rp 43.000 per pax, min. order 150 porsi\n- Paket Nasi Box:\n  - Nasi Box Paket Hemat: Rp 27.000 per box, min. order 100 box\n  - Nasi Box Paket Sederhana: Rp 28.000 per box, min. order 100 box\n  - Nasi Box Paket Spesial: Rp 30.000 per box, min. order 100 box\n  - Nasi Box Paket Istimewa: Rp 32.000 per box, min. order 100 box\n- Paket Menu Tradisional:\n  - Menu Tradisional Paket Sederhana: Rp 32.000 per box, min. order 100 box\n  - Menu Tradisional Paket Istimewa: Rp 37.000 per box, min. order 100 box\n- Nasi Tumpeng:\n  - Nasi Tumpeng 10 Orang: Rp 400.000 per tumpeng, min. order 1 tumpeng\n  - Nasi Tumpeng 20 Orang: Rp 800.000 per tumpeng, min. order 1 tumpeng\n  - Nasi Tumpeng 40 Orang: Rp 1.600.000 per tumpeng, min. order 1 tumpeng\n- Paket Bundling:\n  - Wedding Package Intimate A: Rp 18.000.000 per paket, min. order 1 paket\n  - Wedding Package Intimate B: Rp 18.000.000 per paket, min. order 1 paket\n  - Wedding Package Silver A: Rp 25.000.000 per paket, min. order 1 paket\n  - Wedding Package Silver B: Rp 25.000.000 per paket, min. order 1 paket\n  - Wedding Package Gold A: Rp 42.000.000 per paket, min. order 1 paket\n  - Wedding Package Gold B: Rp 42.000.000 per paket, min. order 1 paket\n\nDaftar Menu Joglo / Gubukan dan harga (30 menu):\n  - Rp 6.000 per pax: Ice Cone/Es Puter (min. order 300 porsi)\n  - Rp 9.000 per pax: Martabak, Bubur Madura, Jajan Pasar, Tabur Kelapa (min. order 100 porsi)\n  - Rp 12.000 per pax: Siomay, Batagor, Takoyaki, Gado-Gado, Semanggi, Pempek Palembang, Bakso, Crepes, Kebab, Lontong Sate (min. order 100 porsi)\n  - Rp 15.000 per pax: Rawon, Tekwan, Soto Ayam, Soto Daging, Rujak Cingur, Lontong Kupang, Tahu Campur, Lontong Kikil, Lontong Cap Gomek, Dimsum (min. order 100 porsi)\n  - Rp 18.000 per pax: Nasi Rames, Beef Steak Lidah, Nasi Gudeg, Steak Ayam (min. order 100 porsi)\n  - Rp 2.500.000 per ekor: Kambing Guling 1 Ekor (min. order 1 ekor)\n\nDaftar Snack Box dan harga (45 kue/snack):\n  - Rp 4.000 per pcs: Bolu Pandan, Bolu Pelangi, Bombo, Cake Roll, Lapis Kukus Keju, Lapis Kukus, Lemper Ayam, Lumpia, Nogosari, Pizza Mini, Putu Ayu Suji, Risoles, Roti Keju Coklat, Roti Pisang, Roti Sosis, Rotiboy, Sosis Mayo, Sosis Solo (min. order 100 pcs)\n  - Rp 4.500 per pcs: Pastel Ayam, Pie Brownies, Pie Buah Vla, Pie Cheese, Pie Red Velvet, Soes Choux, Soes Pie (min. order 100 pcs)\n  - Rp 5.000 per pcs: Bolen Pisang, Brownies Lumer, Donat Cheese, Donat Full Coklat, Kue Sus, Kue Lumpur, Kroket, Mac Brulee Cheese, Mac Schotel, Pastel Tutup, Puding Caramel Fruit, Puding Coklat Fruits, Puding Duck 3D, Quiche Lorraine (min. order 100 pcs)\n  - Rp 5.500 per pcs: Brownies Lumer Cream Cheese, Eclairs Pie (min. order 100 pcs)\n  - Rp 6.000 per pcs: Klappert Tart, Roll Cake Cheese Velvet (min. order 100 pcs)\n  - Rp 7.000 per pcs: Burger Mini, Zupa Zupa (min. order 100 pcs)"
+  },
+  {
+    "id": "faq-jam-operasional",
+    "type": "faq",
+    "title": "FAQ Jam Operasional",
+    "text": "FAQ Reza Catering Surabaya - Jam Operasional. Kantor dan admin Reza Catering melayani konsultasi pesanan pada hari Senin sampai Sabtu pukul 08.00-20.00 WIB dan Minggu pukul 09.00-17.00 WIB. Pesan WhatsApp di luar jam tersebut akan dibalas pada jam operasional berikutnya."
+  },
+  {
+    "id": "faq-cara-pemesanan",
+    "type": "faq",
+    "title": "FAQ Cara Pemesanan",
+    "text": "FAQ Reza Catering Surabaya - Cara Pemesanan. Pemesanan dilakukan melalui WhatsApp admin Reza Catering. Kirimkan tanggal acara, jenis acara, jumlah tamu, paket atau menu yang diminati, serta alamat pengiriman. Admin akan mengecek ketersediaan, menghitung total, lalu mengirim konfirmasi dan instruksi pembayaran DP."
+  },
+  {
+    "id": "faq-minimal-pemesanan",
+    "type": "faq",
+    "title": "FAQ Minimal Pemesanan",
+    "text": "FAQ Reza Catering Surabaya - Minimal Pemesanan. Minimal pemesanan mengikuti jenis menu: paket prasmanan umumnya minimal 150 pax, paket nasi box minimal 100 box, dan menu joglo atau menu pilihan biasanya minimal 100 porsi. Minimum order setiap menu juga tercantum pada katalog. Untuk jumlah khusus, silakan konsultasikan dengan admin."
+  },
+  {
+    "id": "faq-kebijakan-h7-kuota",
+    "type": "faq",
+    "title": "FAQ Pemesanan H-7 dan Kuota Harian",
+    "text": "FAQ Reza Catering Surabaya - Pemesanan H-7 dan Kuota Penuh. Pemesanan sebaiknya dikonfirmasi paling lambat H-7 sebelum acara agar bahan dan jadwal produksi dapat disiapkan. Kuota harian terbatas; jika tanggal yang diminta sudah penuh, admin akan menawarkan tanggal alternatif atau menu pengganti yang tersedia. Pemesanan mendadak tetap dapat ditanyakan, tetapi bergantung pada kuota."
+  },
+  {
+    "id": "faq-area-layanan",
+    "type": "faq",
+    "title": "FAQ Area Layanan",
+    "text": "FAQ Reza Catering Surabaya - Area Layanan. Reza Catering melayani area Surabaya dan sekitarnya, termasuk Sidoarjo dan Gresik. Pengiriman ke luar area tersebut dapat dipertimbangkan dengan biaya transportasi tambahan sesuai jarak dan jumlah pesanan. Konfirmasikan alamat lengkap kepada admin untuk mendapatkan estimasi biaya pengiriman."
+  },
+  {
+    "id": "faq-pembayaran-dp",
+    "type": "faq",
+    "title": "FAQ Pembayaran dan DP",
+    "text": "FAQ Reza Catering Surabaya - Pembayaran dan DP. Pesanan dikonfirmasi setelah pembayaran uang muka (DP). Sisa pembayaran dilunasi sesuai kesepakatan dengan admin, umumnya sebelum atau pada hari acara. Simpan bukti transfer dan konfirmasikan kembali kepada admin agar pesanan tercatat dengan benar."
+  },
+  {
+    "id": "faq-perubahan-pesanan",
+    "type": "faq",
+    "title": "FAQ Perubahan dan Pembatalan Pesanan",
+    "text": "FAQ Reza Catering Surabaya - Perubahan dan Pembatalan. Perubahan jumlah porsi atau menu sebaiknya disampaikan sesegera mungkin dan paling lambat sebelum jadwal produksi dimulai. Pembatalan atau perubahan mendekati hari acara dapat memengaruhi biaya yang sudah diproses. Hubungi admin untuk membahas kebijakan yang berlaku pada pesanan Anda."
+  }
+]

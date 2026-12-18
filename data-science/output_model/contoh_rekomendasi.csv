@@ -1,0 +1,14 @@
+﻿peringkat,skema,paket,skor_relatif_%,estimasi_total,status_anggaran,jenis_acara,jumlah_undangan,anggaran,wilayah
+1,Buffet+Joglo Hemat,Paket Ekonomis 2,40.5,16800000.0,dalam anggaran,Pernikahan,250,18000000,Sidoarjo
+2,Buffet+Joglo Standar,Paket Ekonomis 1,20.9,19600000.0,di atas anggaran (+9%),Pernikahan,250,18000000,Sidoarjo
+3,Buffet+Joglo Hemat,Paket Ekonomis 1,12.9,16800000.0,dalam anggaran,Pernikahan,250,18000000,Sidoarjo
+1,Bundling,Paket Bundling 40 Juta B,53.4,40000000.0,dalam anggaran,Pernikahan,600,40000000,Surabaya
+2,Bundling,Paket Bundling 40 Juta A,41.6,40000000.0,dalam anggaran,Pernikahan,600,40000000,Surabaya
+3,Buffet+Joglo Standar,Paket Ekonomis 1,2.3,47040000.0,di atas anggaran (+18%),Pernikahan,600,40000000,Surabaya
+1,Nasi Box,Nasi Box Paket Hemat,34.4,3000000.0,dalam anggaran,Acara Kantor,120,3600000,Surabaya
+2,Nasi Box,Nasi Box Paket Sederhana,26.5,3120000.0,dalam anggaran,Acara Kantor,120,3600000,Surabaya
+3,Nasi Box,Nasi Box Paket Spesial,18.4,3360000.0,dalam anggaran,Acara Kantor,120,3600000,Surabaya
+1,Snack Box,Snack Box (pilih kue),100.0,1250000.0,dalam anggaran,Syukuran/Selamatan,100,1500000,Gresik
+1,Nasi Box,Nasi Box Paket Sederhana,32.2,5200000.0,dalam anggaran,Pernikahan,200,8000000,Surabaya
+2,Nasi Box,Menu Indonesia Paket Spesial,26.6,7000000.0,dalam anggaran,Pernikahan,200,8000000,Surabaya
+3,Nasi Box,Nasi Box Paket Hemat,15.7,5000000.0,dalam anggaran,Pernikahan,200,8000000,Surabaya

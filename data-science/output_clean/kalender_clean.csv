@@ -1,0 +1,1064 @@
+﻿tanggal,status_tanggal,jumlah_booking_aktif,kuota_maks,catatan_admin,diperbarui_oleh,label_data,jumlah_booking_aktif_raw,kuota_maks_raw,baris_direkonstruksi,flag_kuota_tidak_standar,flag_jumlah_tidak_cocok,flag_status_tidak_sinkron
+2025-01-01,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-01-02,Tersedia,2,3,,Sistem,SIMULASI,2.0,3.0,False,False,False,False
+2025-01-03,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-01-04,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-01-05,Tersedia,2,3,,Sistem,SIMULASI,2.0,3.0,False,False,False,False
+2025-01-06,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-01-07,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-01-08,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-01-09,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-01-10,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-01-11,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-01-12,Tersedia,2,3,,Tidak Diketahui,SIMULASI,2.0,3.0,False,False,False,False
+2025-01-13,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-01-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-01-15,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-01-16,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-01-17,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-01-18,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-01-19,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-01-20,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-01-21,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2025-01-22,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-01-23,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-01-24,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-01-25,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-01-26,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-01-27,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-01-28,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-01-29,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-01-30,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2025-01-31,Ditutup,0,3,Libur karyawan,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-02-01,Tersedia,2,3,,Sistem,SIMULASI,2.0,3.0,False,False,False,False
+2025-02-02,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-02-03,Ditutup,0,3,Tutup - admin berhalangan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-02-04,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-02-05,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-02-06,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-02-07,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2025-02-08,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-02-09,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2025-02-10,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-02-11,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-02-12,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2025-02-13,Tersedia,0,3,,Tidak Diketahui,SIMULASI,,3.0,False,False,False,False
+2025-02-14,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-02-15,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-02-16,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-02-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-02-18,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-02-19,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-02-20,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-02-21,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-02-22,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-02-23,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-02-24,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-02-25,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2025-02-26,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-02-27,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-02-28,Tersedia,1,3,,Admin 2,SIMULASI,,3.0,False,False,False,False
+2025-03-01,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-02,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-03-03,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-04,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-05,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-06,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-07,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-08,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-09,Ditutup,0,3,Libur karyawan,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-10,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2025-03-11,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-12,Ditutup,0,3,Tutup - admin berhalangan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-13,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-14,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-15,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2025-03-16,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-18,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-19,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-20,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-21,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-22,Ditutup,0,3,Libur karyawan,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-23,Tersedia,0,3,,Admin 2,SIMULASI,0.0,4.0,False,True,False,False
+2025-03-24,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-25,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-26,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,4.0,False,True,False,False
+2025-03-27,Ditutup,0,3,Acara keluarga,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-28,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-29,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-03-30,Ditutup,0,3,Libur Idul Fitri,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-03-31,Ditutup,0,3,Libur Idul Fitri,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-04-01,Ditutup,0,3,Libur Idul Fitri,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-04-02,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-04-03,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2025-04-04,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-04-05,Penuh,3,3,,Admin 2,SIMULASI,,3.0,False,False,False,False
+2025-04-06,Tersedia,2,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,True,True
+2025-04-07,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-04-08,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-04-09,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2025-04-10,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2025-04-11,Penuh,3,3,,Tidak Diketahui,SIMULASI,3.0,3.0,False,False,False,False
+2025-04-12,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-04-13,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-04-14,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-04-15,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-04-16,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-04-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,True
+2025-04-18,Tersedia,2,3,,Tidak Diketahui,SIMULASI,2.0,3.0,False,False,False,False
+2025-04-19,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-04-20,Tersedia,1,3,,Tidak Diketahui,,,,False,False,False,False
+2025-04-21,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-04-22,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-04-23,Tersedia,2,3,,Sistem,SIMULASI,2.0,3.0,False,False,False,False
+2025-04-24,Tersedia,2,3,,Admin 2,SIMULASI,2.0,3.0,False,False,False,False
+2025-04-25,Penuh,3,3,,Admin 2,SIMULASI,3.0,3.0,False,False,False,False
+2025-04-26,Penuh,3,3,,Tidak Diketahui,SIMULASI,3.0,3.0,False,False,False,False
+2025-04-27,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-04-28,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2025-04-29,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-04-30,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2025-05-01,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-02,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-05-03,Ditutup,0,3,Libur karyawan,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-04,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-05,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-06,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-07,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-08,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-09,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-05-10,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-05-11,Ditutup,0,3,Tutup - admin berhalangan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-12,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-13,Ditutup,0,3,Libur karyawan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-15,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-16,Tersedia,2,3,,Tidak Diketahui,SIMULASI,2.0,3.0,False,False,False,False
+2025-05-17,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-05-18,Tersedia,0,3,,Admin 2,SIMULASI,0.0,4.0,False,True,False,False
+2025-05-19,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-20,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-05-21,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-22,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-05-23,Penuh,3,3,,Admin 2,SIMULASI,3.0,3.0,False,False,False,False
+2025-05-24,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-05-25,Ditutup,0,3,Tutup - admin berhalangan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-26,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-05-27,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-28,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,4.0,False,True,False,False
+2025-05-29,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-05-30,Penuh,3,3,,Sistem,SIMULASI,3.0,3.0,False,False,False,False
+2025-05-31,Penuh,3,3,,Tidak Diketahui,SIMULASI,3.0,3.0,False,False,False,False
+2025-06-01,Tersedia,2,3,,Admin 2,SIMULASI,2.0,3.0,False,False,False,False
+2025-06-02,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-06-03,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-06-04,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-06-05,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-06-06,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-06-07,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-06-08,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-06-09,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-06-10,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-06-11,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-06-12,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-06-13,Tersedia,2,3,,Admin 2,SIMULASI,2.0,3.0,False,False,False,False
+2025-06-14,Penuh,3,3,,Admin 2,SIMULASI,3.0,3.0,False,False,False,False
+2025-06-15,Penuh,3,3,,Tidak Diketahui,SIMULASI,3.0,3.0,False,False,False,False
+2025-06-16,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-06-17,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2025-06-18,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2025-06-19,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-06-20,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-06-21,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-06-22,Penuh,3,3,,Admin 2,SIMULASI,3.0,3.0,False,False,False,False
+2025-06-23,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-06-24,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,True
+2025-06-25,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-06-26,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-06-27,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-06-28,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-06-29,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-06-30,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-07-01,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-02,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2025-07-03,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2025-07-04,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-05,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-06,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-07,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-08,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-09,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-10,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-11,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-12,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-07-13,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-15,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-16,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-17,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-18,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-19,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-20,Tersedia,0,3,,Tidak Diketahui,,,,False,False,False,False
+2025-07-21,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-22,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-23,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-24,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-25,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-26,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-07-27,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-07-28,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-07-29,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2025-07-30,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-07-31,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-01,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-02,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-08-03,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-04,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-05,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-08-06,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-08-07,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-08,Penuh,3,3,,Tidak Diketahui,SIMULASI,3.0,3.0,False,False,False,False
+2025-08-09,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2025-08-10,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-08-11,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-08-12,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-13,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-14,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-15,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-16,Penuh,3,3,,Admin 2,SIMULASI,3.0,3.0,False,False,False,False
+2025-08-17,Ditutup,0,3,Acara keluarga,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-18,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-19,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-20,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-21,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-22,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-23,Penuh,3,3,,Tidak Diketahui,SIMULASI,3.0,3.0,False,False,False,False
+2025-08-24,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-25,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-26,Ditutup,0,3,Tutup - admin berhalangan,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-27,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2025-08-28,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-08-29,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-08-30,Penuh,4,3,,Sistem,SIMULASI,4.0,3.0,False,False,False,False
+2025-08-31,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-09-01,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-09-02,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-09-03,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2025-09-04,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-09-05,Penuh,3,3,,Admin 2,SIMULASI,3.0,3.0,False,False,False,False
+2025-09-06,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-09-07,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-09-08,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-09-09,Tersedia,2,3,,Tidak Diketahui,SIMULASI,3.0,3.0,False,False,True,True
+2025-09-10,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-09-11,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-09-12,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-09-13,Penuh,3,3,,Admin 2,SIMULASI,3.0,3.0,False,False,False,True
+2025-09-14,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2025-09-15,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2025-09-16,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-09-17,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-09-18,Tersedia,1,3,,Admin Reza,SIMULASI,,3.0,False,False,False,False
+2025-09-19,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-09-20,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-09-21,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-09-22,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-09-23,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2025-09-24,Ditutup,0,3,Perawatan dapur produksi,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-09-25,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-09-26,Tersedia,2,3,,Sistem,SIMULASI,2.0,3.0,False,False,False,False
+2025-09-27,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-09-28,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2025-09-29,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-09-30,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-10-01,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-10-02,Tersedia,2,3,,Sistem,SIMULASI,2.0,3.0,False,False,False,False
+2025-10-03,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-10-04,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-10-05,Tersedia,2,3,,Tidak Diketahui,SIMULASI,2.0,3.0,False,False,False,False
+2025-10-06,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-10-07,Tersedia,2,3,,Tidak Diketahui,SIMULASI,2.0,3.0,False,False,False,False
+2025-10-08,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-10-09,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-10-10,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-10-11,Penuh,3,3,,Tidak Diketahui,SIMULASI,3.0,3.0,False,False,False,False
+2025-10-12,Ditutup,0,3,Acara keluarga,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-10-13,Tersedia,2,3,,Tidak Diketahui,SIMULASI,2.0,3.0,False,False,False,False
+2025-10-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-10-15,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-10-16,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-10-17,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-10-18,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-10-19,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-10-20,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,4.0,False,True,False,False
+2025-10-21,Tersedia,2,3,,Admin 2,SIMULASI,2.0,3.0,False,False,False,False
+2025-10-22,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-10-23,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-10-24,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-10-25,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-10-26,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2025-10-27,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-10-28,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-10-29,Ditutup,0,3,Perawatan dapur produksi,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-10-30,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2025-10-31,Penuh,3,3,,Sistem,SIMULASI,3.0,3.0,False,False,False,False
+2025-11-01,Penuh,3,3,,Admin Reza,SIMULASI,,3.0,False,False,False,False
+2025-11-02,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-11-03,Tersedia,2,3,,Admin 2,SIMULASI,2.0,3.0,False,False,False,False
+2025-11-04,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-11-05,Tersedia,2,3,,Tidak Diketahui,SIMULASI,2.0,3.0,False,False,False,False
+2025-11-06,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-11-07,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-11-08,Penuh,3,3,,Admin 2,SIMULASI,3.0,3.0,False,False,False,False
+2025-11-09,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,4.0,False,True,False,False
+2025-11-10,Tersedia,0,3,,Sistem,SIMULASI,0.0,4.0,False,True,False,False
+2025-11-11,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-11-12,Tersedia,0,3,,Tidak Diketahui,,,,False,False,False,False
+2025-11-13,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-11-14,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-11-15,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-11-16,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-11-17,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-11-18,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-11-19,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-11-20,Ditutup,0,3,Tutup - admin berhalangan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-11-21,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-11-22,Ditutup,0,3,Perawatan dapur produksi,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-11-23,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-11-24,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2025-11-25,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-11-26,Ditutup,0,3,Libur karyawan,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-11-27,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-11-28,Tersedia,2,3,,Tidak Diketahui,SIMULASI,2.0,3.0,False,False,False,False
+2025-11-29,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-11-30,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-12-01,Ditutup,0,3,Tutup - admin berhalangan,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-02,Tersedia,2,3,,Tidak Diketahui,SIMULASI,2.0,3.0,False,False,False,False
+2025-12-03,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-04,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-05,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-06,Ditutup,0,3,Perawatan dapur produksi,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-07,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-12-08,Ditutup,0,3,Tutup - admin berhalangan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-09,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-10,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-11,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-12,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-13,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-14,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-12-15,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-12-16,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-17,Tersedia,2,3,,Admin 2,SIMULASI,2.0,3.0,False,False,False,False
+2025-12-18,Ditutup,0,3,Libur karyawan,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-19,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-20,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2025-12-21,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-22,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-12-23,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-12-24,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-12-25,Ditutup,0,3,Libur Natal,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-26,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-27,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2025-12-28,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-29,Ditutup,0,3,Tutup - admin berhalangan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2025-12-30,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2025-12-31,Ditutup,0,3,Libur akhir tahun,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-01-01,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-01-02,Ditutup,0,3,Tutup - admin berhalangan,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-01-03,Tersedia,2,3,,Admin 2,SIMULASI,2.0,3.0,False,False,False,False
+2026-01-04,Penuh,3,3,,Tidak Diketahui,SIMULASI,3.0,3.0,False,False,False,False
+2026-01-05,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-01-06,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-01-07,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-01-08,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-01-09,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,True
+2026-01-10,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-01-11,Tersedia,2,3,,Admin 2,SIMULASI,2.0,3.0,False,False,False,False
+2026-01-12,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-01-13,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-01-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-01-15,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-01-16,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-01-17,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-01-18,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-01-19,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2026-01-20,Tersedia,2,3,,Sistem,SIMULASI,2.0,3.0,False,False,False,False
+2026-01-21,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-01-22,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-01-23,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-01-24,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-01-25,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-01-26,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-01-27,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-01-28,Tersedia,0,3,,Tidak Diketahui,,,,False,False,False,False
+2026-01-29,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-01-30,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2026-01-31,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-02-01,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-02-02,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-03,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-04,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-05,Ditutup,0,3,Tutup - admin berhalangan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-06,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-07,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-08,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-02-09,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2026-02-10,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-11,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-12,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-13,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-14,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-02-15,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-02-16,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2026-02-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-18,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-19,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,4.0,False,True,False,False
+2026-02-20,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-21,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-02-22,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-23,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-24,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-25,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-26,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2026-02-27,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2026-02-28,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2026-03-01,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-02,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,4.0,False,True,False,False
+2026-03-03,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-04,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-05,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-06,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-07,Ditutup,0,3,Libur karyawan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-08,Ditutup,0,3,Libur karyawan,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-09,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-10,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-11,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-12,Tersedia,0,3,,Admin Reza,SIMULASI,,3.0,False,False,False,False
+2026-03-13,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-15,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-16,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2026-03-17,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-18,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-19,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-20,Ditutup,0,3,Libur Idul Fitri,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-21,Ditutup,0,3,Libur Idul Fitri,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-22,Ditutup,0,3,Libur Idul Fitri,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-23,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-24,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-25,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-26,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-27,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-03-28,Tersedia,2,3,,Admin Reza,SIMULASI,,3.0,False,False,False,False
+2026-03-29,Tersedia,1,3,,Tidak Diketahui,,,,False,False,False,False
+2026-03-30,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-03-31,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2026-04-01,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2026-04-02,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-04-03,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-04-04,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-04-05,Penuh,3,3,,Admin 2,SIMULASI,3.0,3.0,False,False,False,False
+2026-04-06,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-04-07,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-04-08,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-04-09,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-04-10,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2026-04-11,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-04-12,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-04-13,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-04-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-04-15,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-04-16,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-04-17,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-04-18,Ditutup,0,3,Libur karyawan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-04-19,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-04-20,Tersedia,2,3,,Tidak Diketahui,,,,False,False,False,False
+2026-04-21,Tersedia,2,3,,Sistem,SIMULASI,2.0,3.0,False,False,False,False
+2026-04-22,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-04-23,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,4.0,False,True,False,False
+2026-04-24,Ditutup,0,3,Tutup - admin berhalangan,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2026-04-25,Penuh,3,3,,Tidak Diketahui,SIMULASI,3.0,3.0,False,False,False,False
+2026-04-26,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-04-27,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-04-28,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-04-29,Ditutup,0,3,Acara keluarga,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-04-30,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-05-01,Tersedia,1,3,,Tidak Diketahui,,,,False,False,False,False
+2026-05-02,Penuh,3,3,,Tidak Diketahui,SIMULASI,3.0,3.0,False,False,False,False
+2026-05-03,Tersedia,2,3,,Sistem,SIMULASI,2.0,3.0,False,False,False,False
+2026-05-04,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-05-05,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2026-05-06,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-05-07,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-05-08,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2026-05-09,Ditutup,0,3,Perawatan dapur produksi,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-05-10,Ditutup,0,3,Acara keluarga,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-05-11,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-05-12,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-05-13,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2026-05-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-05-15,Penuh,3,3,,Admin 2,SIMULASI,3.0,3.0,False,False,False,False
+2026-05-16,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-05-17,Penuh,3,3,,Admin 2,SIMULASI,,3.0,False,False,False,False
+2026-05-18,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-05-19,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-05-20,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-05-21,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2026-05-22,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2026-05-23,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-05-24,Tersedia,1,3,,Admin Reza,SIMULASI,,3.0,False,False,False,False
+2026-05-25,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2026-05-26,Tersedia,2,3,,Tidak Diketahui,SIMULASI,3.0,3.0,False,False,True,True
+2026-05-27,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-05-28,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-05-29,Penuh,3,3,,Tidak Diketahui,SIMULASI,3.0,3.0,False,False,False,False
+2026-05-30,Penuh,3,3,,Admin Reza,SIMULASI,,3.0,False,False,False,False
+2026-05-31,Penuh,3,3,,Tidak Diketahui,SIMULASI,3.0,3.0,False,False,False,False
+2026-06-01,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-02,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-06-03,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-04,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-05,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-06-06,Penuh,4,3,,Admin Reza,SIMULASI,4.0,3.0,False,False,False,False
+2026-06-07,Penuh,4,3,,Tidak Diketahui,SIMULASI,4.0,3.0,False,False,False,False
+2026-06-08,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-06-09,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-10,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2026-06-11,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-12,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-06-13,Penuh,4,3,,Admin Reza,SIMULASI,4.0,3.0,False,False,False,False
+2026-06-14,Penuh,3,3,,Admin 2,SIMULASI,3.0,3.0,False,False,False,False
+2026-06-15,Ditutup,0,3,Libur karyawan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-16,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-17,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-18,Tersedia,0,3,,Tidak Diketahui,SIMULASI,,3.0,False,False,False,False
+2026-06-19,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-20,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-21,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-22,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,True
+2026-06-23,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-24,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-25,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-26,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-27,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-28,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-29,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-06-30,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-01,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-02,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-07-03,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-04,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-05,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-06,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-07,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-07-08,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-09,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-10,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-11,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-12,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-13,Ditutup,0,3,Libur karyawan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-15,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-16,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-18,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2026-07-19,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-07-20,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-21,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-07-22,Ditutup,0,3,Acara keluarga,Tidak Diketahui,SIMULASI,0.0,4.0,False,True,False,False
+2026-07-23,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-24,Ditutup,0,3,Acara keluarga,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-25,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-07-26,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-07-27,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-28,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2026-07-29,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2026-07-30,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-07-31,Tersedia,0,3,,Admin Reza,SIMULASI,,3.0,False,False,False,False
+2026-08-01,Penuh,3,3,,Sistem,SIMULASI,3.0,3.0,False,False,False,False
+2026-08-02,Tersedia,2,3,,Admin 2,SIMULASI,2.0,3.0,False,False,False,False
+2026-08-03,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-08-04,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-08-05,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-08-06,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-08-07,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-08-08,Ditutup,0,3,Acara keluarga,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-08-09,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-08-10,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-08-11,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-08-12,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-08-13,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-08-14,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-08-15,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-08-16,Ditutup,0,3,Acara keluarga,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-08-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-08-18,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-08-19,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-08-20,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-08-21,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-08-22,Penuh,4,3,,Admin Reza,SIMULASI,4.0,3.0,False,False,False,False
+2026-08-23,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,4.0,False,True,False,False
+2026-08-24,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2026-08-25,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2026-08-26,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-08-27,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-08-28,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-08-29,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-08-30,Ditutup,0,3,Perawatan dapur produksi,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-08-31,Ditutup,0,3,Tutup - admin berhalangan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-09-01,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-09-02,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,4.0,False,True,False,False
+2026-09-03,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-09-04,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,4.0,False,True,False,False
+2026-09-05,Tersedia,2,3,,Sistem,SIMULASI,2.0,3.0,False,False,False,False
+2026-09-06,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-09-07,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-09-08,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-09-09,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-09-10,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-09-11,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-09-12,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-09-13,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-09-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-09-15,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2026-09-16,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-09-17,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-09-18,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-09-19,Penuh,4,3,,Admin Reza,SIMULASI,4.0,3.0,False,False,False,False
+2026-09-20,Tersedia,1,3,,Admin Reza,SIMULASI,,3.0,False,False,False,False
+2026-09-21,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-09-22,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-09-23,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-09-24,Ditutup,0,3,Perawatan dapur produksi,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-09-25,Tersedia,1,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,True,False
+2026-09-26,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-09-27,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,4.0,False,True,False,False
+2026-09-28,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2026-09-29,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-09-30,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-10-01,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-10-02,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-10-03,Penuh,3,3,,Sistem,SIMULASI,3.0,3.0,False,False,False,False
+2026-10-04,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-10-05,Tersedia,0,3,,Sistem,SIMULASI,,3.0,False,False,False,False
+2026-10-06,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2026-10-07,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-10-08,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-10-09,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-10-10,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-10-11,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-10-12,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-10-13,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2026-10-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-10-15,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-10-16,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-10-17,Penuh,3,3,,Admin 2,SIMULASI,3.0,3.0,False,False,False,False
+2026-10-18,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2026-10-19,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-10-20,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-10-21,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,4.0,False,True,False,False
+2026-10-22,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2026-10-23,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-10-24,Ditutup,0,3,Libur karyawan,Sistem,SIMULASI,0.0,3.0,False,False,False,True
+2026-10-25,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-10-26,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-10-27,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-10-28,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-10-29,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-10-30,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2026-10-31,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-11-01,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-11-02,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-11-03,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-11-04,Tersedia,2,3,,Tidak Diketahui,SIMULASI,2.0,3.0,False,False,False,False
+2026-11-05,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2026-11-06,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-11-07,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-11-08,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2026-11-09,Ditutup,0,3,Tutup - admin berhalangan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-11-10,Ditutup,0,3,Libur karyawan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-11-11,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2026-11-12,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-11-13,Tersedia,2,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,True,True
+2026-11-14,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-11-15,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-11-16,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-11-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-11-18,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2026-11-19,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-11-20,Ditutup,0,3,Perawatan dapur produksi,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-11-21,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-11-22,Ditutup,0,3,Tutup - admin berhalangan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-11-23,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2026-11-24,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-11-25,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2026-11-26,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-11-27,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-11-28,Penuh,3,3,,Admin 2,SIMULASI,3.0,3.0,False,False,False,False
+2026-11-29,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2026-11-30,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-12-01,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-12-02,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-12-03,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-12-04,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2026-12-05,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-12-06,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2026-12-07,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2026-12-08,Tersedia,1,3,,Admin Reza,SIMULASI,,3.0,False,False,False,False
+2026-12-09,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2026-12-10,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2026-12-11,Tersedia,2,3,,Admin 2,SIMULASI,2.0,3.0,False,False,False,False
+2026-12-12,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-12-13,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-12-14,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2026-12-15,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-12-16,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-12-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-12-18,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-12-19,Penuh,3,3,,Admin Reza,SIMULASI,3.0,3.0,False,False,False,False
+2026-12-20,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-12-21,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2026-12-22,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-12-23,Penuh,3,3,,Admin 2,SIMULASI,3.0,3.0,False,False,False,False
+2026-12-24,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2026-12-25,Ditutup,0,3,Libur Natal,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-12-26,Tersedia,2,3,,Tidak Diketahui,SIMULASI,2.0,3.0,False,False,False,False
+2026-12-27,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-12-28,Tersedia,0,3,,Admin 2,SIMULASI,,3.0,False,False,False,False
+2026-12-29,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2026-12-30,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,4.0,False,True,False,False
+2026-12-31,Ditutup,0,3,Libur akhir tahun,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-01,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-02,Penuh,3,3,,Admin 2,SIMULASI,3.0,3.0,False,False,False,False
+2027-01-03,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2027-01-04,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2027-01-05,Ditutup,0,3,Acara keluarga,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-06,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-07,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-08,Tersedia,1,3,,Admin Reza,SIMULASI,,3.0,False,False,False,False
+2027-01-09,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2027-01-10,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-11,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-12,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2027-01-13,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-15,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2027-01-16,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-18,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,True
+2027-01-19,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-20,Ditutup,0,3,Tutup - admin berhalangan,Tidak Diketahui,SIMULASI,0.0,4.0,False,True,False,False
+2027-01-21,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-22,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2027-01-23,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2027-01-24,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2027-01-25,Tersedia,1,3,,Admin Reza,SIMULASI,,3.0,False,False,False,False
+2027-01-26,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-27,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-28,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2027-01-29,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-30,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-01-31,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-01,Ditutup,0,3,Libur karyawan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-02,Tersedia,1,3,,Admin 2,SIMULASI,1.0,3.0,False,False,False,False
+2027-02-03,Ditutup,0,3,Libur karyawan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-04,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-05,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-06,Ditutup,0,3,Acara keluarga,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-07,Tersedia,1,3,,Tidak Diketahui,,,,False,False,False,False
+2027-02-08,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-09,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-10,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-11,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-12,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,4.0,False,True,False,False
+2027-02-13,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-15,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-16,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-18,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-19,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-20,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-21,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-22,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-23,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-24,Ditutup,0,3,Perawatan dapur produksi,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-25,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-26,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-27,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-02-28,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-01,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2027-03-02,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-03,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-04,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-05,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-06,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-07,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-08,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2027-03-09,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-10,Ditutup,0,3,Libur Idul Fitri,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-11,Ditutup,0,3,Libur Idul Fitri,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-12,Ditutup,0,3,Libur Idul Fitri,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-13,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2027-03-14,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-15,Ditutup,0,3,Acara keluarga,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-16,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-18,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-19,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2027-03-20,Tersedia,2,3,,Admin Reza,SIMULASI,2.0,3.0,False,False,False,False
+2027-03-21,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-22,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-23,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-24,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-25,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-26,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-27,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-28,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2027-03-29,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-30,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-03-31,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-01,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-02,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2027-04-03,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-04,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-05,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-06,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-07,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-08,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-09,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-10,Ditutup,0,3,Libur karyawan,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-11,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-12,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-13,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-15,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-16,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-18,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2027-04-19,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-20,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-21,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-22,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-23,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-24,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-25,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-26,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,4.0,False,True,False,False
+2027-04-27,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-28,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-29,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-04-30,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-01,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-02,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-03,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-04,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-05,Ditutup,0,3,Perawatan dapur produksi,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-06,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-07,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-08,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-09,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2027-05-10,Ditutup,0,3,Libur karyawan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-11,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-12,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-13,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-14,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-15,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-16,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-18,Tersedia,0,3,,Admin Reza,SIMULASI,,3.0,False,False,False,False
+2027-05-19,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-20,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-21,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-22,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-23,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-24,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-25,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-26,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-27,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-28,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-29,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-30,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-05-31,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-01,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-02,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-03,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-04,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-05,Tersedia,2,3,,Admin 2,SIMULASI,2.0,3.0,False,False,False,False
+2027-06-06,Tersedia,2,3,,Sistem,SIMULASI,2.0,3.0,False,False,False,False
+2027-06-07,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-08,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-09,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-10,Ditutup,0,3,Acara keluarga,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-11,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-12,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-13,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-15,Ditutup,0,3,Libur karyawan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-16,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-18,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-19,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-20,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin 2,SIMULASI,0.0,4.0,False,True,False,False
+2027-06-21,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-22,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-23,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-24,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-25,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-26,Tersedia,0,3,,Tidak Diketahui,,,,False,False,False,False
+2027-06-27,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-28,Ditutup,0,3,Acara keluarga,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-29,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-06-30,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-01,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-02,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-03,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Admin Reza,SIMULASI,,4.0,False,True,False,False
+2027-07-04,Ditutup,0,3,Bulan Suro - tidak menerima pesanan,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-05,Tersedia,1,3,,Sistem,SIMULASI,1.0,3.0,False,False,False,False
+2027-07-06,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-07,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-08,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-09,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-10,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-11,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-12,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-13,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,4.0,False,True,False,False
+2027-07-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-15,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-16,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-18,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-19,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-20,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-21,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-22,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-23,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-24,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-25,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2027-07-26,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-27,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-28,Ditutup,0,3,Perawatan dapur produksi,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-29,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-30,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-07-31,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2027-08-01,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-02,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-03,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-04,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-05,Ditutup,0,3,Tutup - admin berhalangan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-06,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-07,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-08,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-09,Ditutup,0,3,Perawatan dapur produksi,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-10,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-11,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-12,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-13,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-15,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-16,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-18,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-19,Tersedia,1,3,,Tidak Diketahui,SIMULASI,1.0,3.0,False,False,False,False
+2027-08-20,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-21,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-22,Ditutup,0,3,Perawatan dapur produksi,Admin Reza,SIMULASI,0.0,3.0,False,False,False,True
+2027-08-23,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-24,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-25,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-26,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-27,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-28,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-29,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-30,Ditutup,0,3,Acara keluarga,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-08-31,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-01,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-02,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-03,Tersedia,0,3,,Admin Reza,SIMULASI,,3.0,False,False,False,False
+2027-09-04,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-05,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-06,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-07,Tersedia,0,3,,Admin Reza,SIMULASI,,3.0,False,False,False,False
+2027-09-08,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-09,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-10,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2027-09-11,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-12,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-13,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-14,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-15,Tersedia,0,3,,Tidak Diketahui,,,,False,False,False,False
+2027-09-16,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-18,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-19,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-20,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-21,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-22,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-23,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-24,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-25,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-26,Ditutup,0,3,Libur karyawan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-27,Tersedia,0,3,,Tidak Diketahui,,,,False,False,False,False
+2027-09-28,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-29,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-09-30,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-01,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-02,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-03,Ditutup,0,3,Libur karyawan,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-04,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-05,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-06,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-07,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-08,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-09,Tersedia,2,3,,Tidak Diketahui,SIMULASI,2.0,3.0,False,False,False,False
+2027-10-10,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-11,Ditutup,0,3,Tutup - admin berhalangan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-12,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,True
+2027-10-13,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-14,Ditutup,0,3,Libur karyawan,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-15,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-16,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-17,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-18,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-19,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-20,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-21,Ditutup,0,3,Perawatan dapur produksi,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-22,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-23,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-24,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-25,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-26,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-27,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-28,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-29,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-10-30,Tersedia,0,3,,Admin Reza,SIMULASI,,3.0,False,False,False,False
+2027-10-31,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-01,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-02,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-03,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-04,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-05,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-06,Tersedia,1,3,,Admin Reza,SIMULASI,1.0,3.0,False,False,False,False
+2027-11-07,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-08,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-09,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-10,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-11,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-12,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-13,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,True
+2027-11-14,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-15,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-16,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-17,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-18,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-19,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-20,Tersedia,0,3,,Sistem,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-21,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-22,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-23,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-24,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-25,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-26,Tersedia,0,3,,Admin Reza,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-27,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-28,Tersedia,0,3,,Admin 2,SIMULASI,0.0,3.0,False,False,False,False
+2027-11-29,Tersedia,0,3,,Tidak Diketahui,SIMULASI,0.0,3.0,False,False,False,False

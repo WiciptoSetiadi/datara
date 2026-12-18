@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment variables & local secrets
+.env
+.env.local
+.env.*.local
+
+# Test coverage & build output
+coverage/
+.nyc_output/
+dist/
+build/
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+*.tmp
+*.bak
+
+# Non-essential local docs / task notes
+TASKS.md
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

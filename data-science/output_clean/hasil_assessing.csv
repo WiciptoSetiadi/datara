@@ -1,0 +1,126 @@
+﻿tabel,kolom,jenis_masalah,jumlah,keterangan
+bookings,bonus_promo,missing value (NaN),928,98.72% | wajar: bonus hanya untuk paket Spesial >= 600 pax
+bookings,alasan_penolakan,missing value (NaN),667,70.96% | wajar: hanya terisi bila ditolak/dibatalkan
+bookings,catatan,missing value (NaN),598,"63.62% | wajar: catatan bebas, tidak wajib"
+bookings,dp_nominal,missing value (NaN),317,33.72% | sebagian wajar: kosong untuk booking menunggu/ditolak
+bookings,status_pembayaran,missing value (NaN),303,32.23% | sebagian wajar: kosong untuk booking ditolak
+bookings,biaya_transport,missing value (NaN),150,15.96%
+bookings,total_pax_menu,missing value (NaN),139,14.79%
+bookings,budget_customer,missing value (NaN),107,11.38%
+bookings,jumlah_tamu_hadir,missing value (NaN),102,10.85%
+bookings,lokasi_kota,missing value (NaN),53,5.64%
+bookings,no_hp,missing value (NaN),49,5.21%
+bookings,jam_acara,missing value (NaN),47,5.0%
+bookings,channel,missing value (NaN),40,4.26%
+bookings,paket_utama,missing value (NaN),35,3.72%
+bookings,total_harga,missing value (NaN),31,3.3%
+bookings,jumlah_undangan,missing value (NaN),28,2.98%
+bookings,jenis_acara,missing value (NaN),26,2.77%
+bookings,skema_pesanan,missing value (NaN),23,2.45%
+bookings,tanggal_pengajuan,missing value (NaN),11,1.17%
+bookings,tanggal_acara,missing value (NaN),7,0.74%
+bookings,nama_customer,missing value (NaN),6,0.64%
+bookings,waktu_respon_jam,missing value (NaN),6,0.64% | sebagian wajar: kosong untuk booking menunggu
+bookings,booking_id,missing value (NaN),5,0.53%
+booking_items,subtotal,missing value (NaN),3928,70.56% | sebagian wajar: menu pilihan/komponen bundling tidak punya subtotal
+booking_items,harga_satuan,missing value (NaN),3921,70.43% | sebagian wajar: menu pilihan/komponen bundling tidak punya harga satuan
+booking_items,qty,missing value (NaN),240,4.31%
+kalender,catatan_admin,missing value (NaN),953,89.4% | wajar: hanya diisi untuk tanggal ditutup
+kalender,diperbarui_oleh,missing value (NaN),153,14.35%
+kalender,jumlah_booking_aktif,missing value (NaN),24,2.25%
+bookings,budget_customer,"missing tersamar (teks '-', 'belum tahu', dst.)",114,
+bookings,biaya_transport,"missing tersamar (teks '-', 'belum tahu', dst.)",144,
+bookings,bonus_promo,missing value (NaN),928,98.72% | wajar: bonus hanya untuk paket Spesial >= 600 pax
+bookings,alasan_penolakan,missing value (NaN),667,70.96% | wajar: hanya terisi bila ditolak/dibatalkan
+bookings,catatan,missing value (NaN),598,"63.62% | wajar: catatan bebas, tidak wajib"
+bookings,dp_nominal,missing value (NaN),317,33.72% | sebagian wajar: kosong untuk booking menunggu/ditolak
+bookings,status_pembayaran,missing value (NaN),303,32.23% | sebagian wajar: kosong untuk booking ditolak
+bookings,biaya_transport,missing value (NaN),150,15.96%
+bookings,total_pax_menu,missing value (NaN),139,14.79%
+bookings,budget_customer,missing value (NaN),107,11.38%
+bookings,jumlah_tamu_hadir,missing value (NaN),102,10.85%
+bookings,lokasi_kota,missing value (NaN),53,5.64%
+bookings,no_hp,missing value (NaN),49,5.21%
+bookings,jam_acara,missing value (NaN),47,5.0%
+bookings,channel,missing value (NaN),40,4.26%
+bookings,paket_utama,missing value (NaN),35,3.72%
+bookings,total_harga,missing value (NaN),31,3.3%
+bookings,jumlah_undangan,missing value (NaN),28,2.98%
+bookings,jenis_acara,missing value (NaN),26,2.77%
+bookings,skema_pesanan,missing value (NaN),23,2.45%
+bookings,tanggal_pengajuan,missing value (NaN),11,1.17%
+bookings,tanggal_acara,missing value (NaN),7,0.74%
+bookings,nama_customer,missing value (NaN),6,0.64%
+bookings,waktu_respon_jam,missing value (NaN),6,0.64% | sebagian wajar: kosong untuk booking menunggu
+bookings,booking_id,missing value (NaN),5,0.53%
+booking_items,subtotal,missing value (NaN),3928,70.56% | sebagian wajar: menu pilihan/komponen bundling tidak punya subtotal
+booking_items,harga_satuan,missing value (NaN),3921,70.43% | sebagian wajar: menu pilihan/komponen bundling tidak punya harga satuan
+booking_items,qty,missing value (NaN),240,4.31%
+kalender,catatan_admin,missing value (NaN),953,89.4% | wajar: hanya diisi untuk tanggal ditutup
+kalender,diperbarui_oleh,missing value (NaN),153,14.35%
+kalender,jumlah_booking_aktif,missing value (NaN),24,2.25%
+bookings,budget_customer,"missing tersamar (teks '-', 'belum tahu', dst.)",114,
+bookings,biaya_transport,"missing tersamar (teks '-', 'belum tahu', dst.)",144,
+bookings,(semua kolom),baris duplikat,23,termasuk duplikat dengan nama beda huruf besar/kecil
+bookings,booking_id,booking_id kosong,5,perlu direkonstruksi
+kalender,(semua kolom),baris duplikat,14,
+bookings,tanggal_pengajuan,tipe data tidak sesuai,940,object -> datetime
+bookings,tanggal_acara,tipe data tidak sesuai,940,object -> datetime
+bookings,jam_acara,tipe data tidak sesuai,940,object -> jam mulai/selesai (numerik)
+bookings,jumlah_undangan,tipe data tidak sesuai,940,object -> integer
+bookings,jumlah_tamu_hadir,tipe data tidak sesuai,940,object -> integer
+bookings,total_pax_menu,tipe data tidak sesuai,940,object -> integer
+bookings,budget_customer,tipe data tidak sesuai,940,object -> rupiah (numerik)
+bookings,biaya_transport,tipe data tidak sesuai,940,object -> rupiah (numerik)
+bookings,total_harga,tipe data tidak sesuai,940,object -> rupiah (numerik)
+bookings,dp_nominal,tipe data tidak sesuai,940,object -> rupiah (numerik)
+bookings,waktu_respon_jam,tipe data tidak sesuai,940,object -> float (jam)
+booking_items,qty,tipe data tidak sesuai,5567,object -> numerik
+booking_items,harga_satuan,tipe data tidak sesuai,5567,object -> rupiah
+booking_items,subtotal,tipe data tidak sesuai,5567,object -> rupiah
+kalender,tanggal,tipe data tidak sesuai,1066,object -> datetime
+kalender,jumlah_booking_aktif,tipe data tidak sesuai,1066,object -> integer
+kalender,kuota_maks,tipe data tidak sesuai,1066,object -> integer
+bookings,tanggal_acara/pengajuan,format tanggal tidak seragam,459,6 pola berbeda selain ISO
+kalender,tanggal,format tanggal tidak seragam,536,
+bookings,budget_customer,format nominal tidak seragam,556,9 pola berbeda
+bookings,biaya_transport,format nominal tidak seragam,220,9 pola berbeda
+bookings,total_harga,format nominal tidak seragam,610,9 pola berbeda
+bookings,dp_nominal,format nominal tidak seragam,416,8 pola berbeda
+booking_items,harga_satuan,format nominal tidak seragam,1072,
+booking_items,subtotal,format nominal tidak seragam,1052,
+bookings,no_hp,format nomor HP tidak seragam,529,
+bookings,jam_acara,format jam tidak seragam,893,perlu dipecah menjadi jam mulai/selesai/durasi
+bookings,jumlah_undangan,"nilai bersatuan teks ('250 undangan', '±250', '250 org')",186,
+bookings,jenis_acara,penulisan kategori tidak konsisten,58,selisih nilai unik mentah vs kategori baku
+bookings,lokasi_kota,penulisan kategori tidak konsisten,37,selisih nilai unik mentah vs kategori baku
+bookings,skema_pesanan,penulisan kategori tidak konsisten,69,selisih nilai unik mentah vs kategori baku
+bookings,paket_utama,penulisan kategori tidak konsisten,68,selisih nilai unik mentah vs kategori baku
+bookings,status_booking,penulisan kategori tidak konsisten,27,selisih nilai unik mentah vs kategori baku
+bookings,status_pembayaran,penulisan kategori tidak konsisten,19,selisih nilai unik mentah vs kategori baku
+bookings,channel,penulisan kategori tidak konsisten,41,selisih nilai unik mentah vs kategori baku
+booking_items,nama_item,typo/kapitalisasi nama item,699,
+kalender,status_tanggal,penulisan kategori tidak konsisten,25,
+bookings,tanggal_pengajuan/acara,pengajuan > acara (tanggal tertukar),6,perkiraan awal (parsing sementara)
+bookings,total_harga,total_harga negatif,6,perkiraan awal (parsing sementara)
+bookings,jumlah_undangan,jumlah_undangan <= 0,15,perkiraan awal (parsing sementara)
+bookings,dp_nominal,DP lebih besar dari total harga,2,perkiraan awal (parsing sementara)
+bookings,jam_acara,durasi layanan > 4 jam,21,perkiraan awal (parsing sementara)
+bookings,tanggal_pengajuan,pengajuan kurang dari H-7,53,perkiraan awal (parsing sementara)
+bookings,tanggal_acara,tanggal dengan booking aktif > 3 (pelanggaran kuota),6,perkiraan awal (parsing sementara)
+booking_items,booking_id,booking_id item tanpa induk di bookings (ID booking kosong),5,perkiraan awal (parsing sementara)
+booking_items,harga_satuan,item berharga tanpa harga_satuan,68,perkiraan awal (parsing sementara)
+booking_items,qty,qty kosong,240,perkiraan awal (parsing sementara)
+booking_items,qty,qty bersatuan teks ('400 pax'),539,perkiraan awal (parsing sementara)
+booking_items,subtotal,subtotal tidak sama dengan qty x harga_satuan,62,perkiraan awal (parsing sementara)
+kalender,kuota_maks,kuota_maks bukan 3,24,perkiraan awal (parsing sementara)
+kalender,jumlah_booking_aktif,jumlah_booking_aktif bertuliskan satuan teks,93,perkiraan awal (parsing sementara)
+bookings,jumlah_undangan,outlier (IQR),58,batas -45 s/d 475
+bookings,jumlah_tamu_hadir,outlier (IQR),38,batas -175 s/d 697
+bookings,total_harga,outlier (IQR),38,batas -14946250 s/d 36243750
+bookings,dp_nominal,outlier (IQR),16,batas -5387500 s/d 13512500
+bookings,waktu_respon_jam,outlier (IQR),64,batas -6 s/d 15
+bookings,durasi_jam,outlier (IQR),6,batas 2 s/d 6
+bookings,jumlah_undangan,outlier aturan domain: jumlah_undangan > 1500 (salah ketik/berlipat),11,
+bookings,jumlah_undangan,outlier aturan domain: jumlah_undangan <= 0,15,
+bookings,total_harga,outlier aturan domain: total_harga <= 0,6,

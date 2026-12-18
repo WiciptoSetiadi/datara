@@ -1,0 +1,31 @@
+﻿menu_id,nama_menu,harga_rp,golongan_harga,satuan,min_order
+J01,Ice Cone/Es Puter,6000,Rp6.000,per pax,300
+J02,Martabak,9000,Rp9.000,per pax,100
+J03,Bubur Madura,9000,Rp9.000,per pax,100
+J04,Jajan Pasar,9000,Rp9.000,per pax,100
+J05,Tabur Kelapa,9000,Rp9.000,per pax,100
+J06,Siomay,12000,Rp12.000,per pax,100
+J07,Batagor,12000,Rp12.000,per pax,100
+J08,Takoyaki,12000,Rp12.000,per pax,100
+J09,Gado-Gado,12000,Rp12.000,per pax,100
+J10,Semanggi,12000,Rp12.000,per pax,100
+J11,Pempek Palembang,12000,Rp12.000,per pax,100
+J12,Bakso,12000,Rp12.000,per pax,100
+J13,Crepes,12000,Rp12.000,per pax,100
+J14,Kebab,12000,Rp12.000,per pax,100
+J15,Lontong Sate,12000,Rp12.000,per pax,100
+J16,Rawon,15000,Rp15.000,per pax,100
+J17,Tekwan,15000,Rp15.000,per pax,100
+J18,Soto Ayam,15000,Rp15.000,per pax,100
+J19,Soto Daging,15000,Rp15.000,per pax,100
+J20,Rujak Cingur,15000,Rp15.000,per pax,100
+J21,Lontong Kupang,15000,Rp15.000,per pax,100
+J22,Tahu Campur,15000,Rp15.000,per pax,100
+J23,Lontong Kikil,15000,Rp15.000,per pax,100
+J24,Lontong Cap Gomek,15000,Rp15.000,per pax,100
+J25,Dimsum,15000,Rp15.000,per pax,100
+J26,Nasi Rames,18000,Rp18.000,per pax,100
+J27,Beef Steak Lidah,18000,Rp18.000,per pax,100
+J28,Nasi Gudeg,18000,Rp18.000,per pax,100
+J29,Steak Ayam,18000,Rp18.000,per pax,100
+J30,Kambing Guling 1 Ekor,2500000,Rp2.500.000,per ekor,1

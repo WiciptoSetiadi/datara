@@ -1,0 +1,23 @@
+﻿menu_id,nama_menu,harga_rp,golongan_harga,satuan,min_order,dipakai_di_bundling
+J01,Ice Cone,5000,Rp5.000,per pax,300,Ya
+J02,Martabak,7000,Rp7.000,per pax,100,Tidak
+J03,Jajan Pasar,7000,Rp7.000,per pax,100,Tidak
+J04,Bubur Madura,7000,Rp7.000,per pax,100,Tidak
+J05,Semanggi,10000,Rp10.000,per pax,100,Ya
+J06,Bakso,10000,Rp10.000,per pax,100,Ya
+J07,Crepes,10000,Rp10.000,per pax,100,Ya
+J08,Kebab,10000,Rp10.000,per pax,100,Ya
+J09,Lontong Sate,10000,Rp10.000,per pax,100,Ya
+J10,Siomay,10000,Rp10.000,per pax,100,Ya
+J11,Gado-Gado Joglo,10000,Rp10.000,per pax,100,Ya
+J12,Pempek Palembang,10000,Rp10.000,per pax,100,Ya
+J13,Takoyaki,10000,Rp10.000,per pax,100,Ya
+J14,Batagor,10000,Rp10.000,per pax,100,Ya
+J15,Tahu Campur,13000,Rp13.000,per pax,100,Tidak
+J16,Lontong Kikil,13000,Rp13.000,per pax,100,Tidak
+J17,Soto Daging,13000,Rp13.000,per pax,100,Tidak
+J18,Rujak Cingur,13000,Rp13.000,per pax,100,Tidak
+J19,Beef Steak Lidah,15000,Rp15.000,per pax,100,Ya
+J20,Dimsum,15000,Rp15.000,per pax,100,Ya
+J21,Lontong Kupang,15000,Rp15.000,per pax,100,Ya
+J22,Kambing Guling 1 Ekor,2300000,Rp2.300.000,per ekor,1,Tidak

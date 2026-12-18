@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.json
+!artifacts/rag_docs.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+tests/
+.git/
+*.md
+.cache/

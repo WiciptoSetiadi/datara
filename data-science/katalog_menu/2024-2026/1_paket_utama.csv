@@ -1,0 +1,20 @@
+﻿paket_id,kelompok,nama_paket,harga_rp,satuan,min_order,kapasitas,kapasitas_satuan,cara_memilih_menu,catatan
+P01,Paket Prasmanan,Paket Ekonomis 1,29000,per pax,150,,,Pilih 1 menu dari tiap kategori Aneka (lihat 2_isi_paket.csv dan 3_menu_pilihan.csv),
+P02,Paket Prasmanan,Paket Ekonomis 2,32000,per pax,150,,,Pilih 1 menu dari tiap kategori Aneka (lihat 2_isi_paket.csv dan 3_menu_pilihan.csv),
+P03,Paket Prasmanan,Paket Spesial 1,35000,per pax,150,,,Pilih 1 menu dari tiap kategori Aneka (lihat 2_isi_paket.csv dan 3_menu_pilihan.csv),
+P04,Paket Prasmanan,Paket Spesial 2,41000,per pax,150,,,Pilih 1 menu dari tiap kategori Aneka (lihat 2_isi_paket.csv dan 3_menu_pilihan.csv),
+P05,Paket Nasi Box,Nasi Box Paket Hemat,25000,per box,100,,,Isi paket tetap; hanya jenis nasi yang dipilih,
+P06,Paket Nasi Box,Nasi Box Paket Sederhana,26000,per box,100,,,Isi paket tetap; hanya jenis nasi yang dipilih,
+P07,Paket Nasi Box,Nasi Box Paket Spesial,28000,per box,100,,,Isi paket tetap; hanya jenis nasi yang dipilih,
+P08,Paket Nasi Box,Nasi Box Paket Istimewa,30000,per box,100,,,Isi paket tetap; hanya jenis nasi yang dipilih,
+P09,Paket Menu Indonesia,Menu Indonesia Paket Ekonomi,29000,per box,100,,,Isi paket tetap,
+P10,Paket Menu Indonesia,Menu Indonesia Paket Spesial,35000,per box,100,,,Isi paket tetap,
+P11,Nasi Tumpeng,Nasi Tumpeng 10 Orang,300000,per tumpeng,1,10,orang,Isi tumpeng tidak dirinci di brosur,
+P12,Nasi Tumpeng,Nasi Tumpeng 20 Orang,600000,per tumpeng,1,20,orang,Isi tumpeng tidak dirinci di brosur,
+P13,Nasi Tumpeng,Nasi Tumpeng 40 Orang,1200000,per tumpeng,1,40,orang,Isi tumpeng tidak dirinci di brosur,
+P14,Paket Bundling,Paket Bundling 15 Juta A,15000000,per paket,1,200,undangan,Gabungan paket prasmanan + menu joglo pilihan + item tetap (lihat 2_isi_paket.csv),Tidak berlaku kelipatan khusus paket bundling
+P15,Paket Bundling,Paket Bundling 15 Juta B,15000000,per paket,1,200,undangan,Gabungan paket prasmanan + menu joglo pilihan + item tetap (lihat 2_isi_paket.csv),Tidak berlaku kelipatan khusus paket bundling
+P16,Paket Bundling,Paket Bundling 20 Juta A,20000000,per paket,1,300,undangan,Gabungan paket prasmanan + menu joglo pilihan + item tetap (lihat 2_isi_paket.csv),Tidak berlaku kelipatan khusus paket bundling
+P17,Paket Bundling,Paket Bundling 20 Juta B,20000000,per paket,1,300,undangan,Gabungan paket prasmanan + menu joglo pilihan + item tetap (lihat 2_isi_paket.csv),Tidak berlaku kelipatan khusus paket bundling
+P18,Paket Bundling,Paket Bundling 40 Juta A,40000000,per paket,1,600,undangan,Gabungan paket prasmanan + menu joglo pilihan + item tetap (lihat 2_isi_paket.csv),Tidak berlaku kelipatan khusus paket bundling
+P19,Paket Bundling,Paket Bundling 40 Juta B,40000000,per paket,1,600,undangan,Gabungan paket prasmanan + menu joglo pilihan + item tetap (lihat 2_isi_paket.csv),Tidak berlaku kelipatan khusus paket bundling
