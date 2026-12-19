@@ -8,7 +8,7 @@ const trustProxy =
     ? false
     : rawTrustProxy !== undefined
       ? parseInt(rawTrustProxy, 10) || 1
-      : process.env.NODE_ENV === 'production'
+      : process.env.NODE_ENV === 'production' || Boolean(process.env.VERCEL)
         ? 1
         : false;
 

@@ -1,4 +1,5 @@
 require('dotenv').config();
+const mysql2 = require('mysql2');
 
 const useSsl = process.env.DB_SSL === 'true' || process.env.DB_SSL === '1';
 const sslCa = process.env.DB_SSL_CA
@@ -24,6 +25,7 @@ const common = {
   host: process.env.DB_HOST || '127.0.0.1',
   port: parseInt(process.env.DB_PORT, 10) || 3306,
   dialect: 'mysql',
+  dialectModule: mysql2,
   timezone: '+07:00',
   dialectOptions: {
     connectTimeout,

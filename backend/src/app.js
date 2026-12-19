@@ -49,6 +49,14 @@ if (config.nodeEnv !== 'test') {
   );
 }
 
+app.get('/', (req, res) => {
+  res.json({
+    success: true,
+    message: 'Reza Catering Backend API is running',
+    health: '/api/health',
+  });
+});
+
 app.use('/api', apiRoutes);
 
 app.use(notFoundHandler);
