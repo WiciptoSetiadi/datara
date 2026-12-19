@@ -15,15 +15,16 @@ if (config.trustProxy) {
 
 const corsOrigins = config.corsOrigin
   .split(',')
-  .map((origin) => origin.trim())
+  .map((origin) => origin.trim().replace(/\/+$/, ''))
   .filter(Boolean);
 
 app.use(helmet());
 app.use(
   cors({
     origin: (origin, callback) => {
+      const normalizedOrigin = origin ? origin.replace(/\/+$/, '') : origin;
       // Allow same-origin/non-browser requests and explicitly whitelisted origins.
-      if (!origin || corsOrigins.includes('*') || corsOrigins.includes(origin)) {
+      if (!normalizedOrigin || corsOrigins.includes('*') || corsOrigins.includes(normalizedOrigin)) {
         return callback(null, true);
       }
       return callback(null, false);

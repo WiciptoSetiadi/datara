@@ -1,6 +1,12 @@
 import axios from 'axios';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5001/api';
+function normalizeApiBaseUrl(rawUrl) {
+  const cleaned = String(rawUrl || '').trim().replace(/\/+$/, '');
+  if (!cleaned) return 'http://localhost:5001/api';
+  return cleaned.endsWith('/api') ? cleaned : `${cleaned}/api`;
+}
+
+const API_BASE_URL = normalizeApiBaseUrl(import.meta.env.VITE_API_URL);
 
 const ACCESS_TOKEN_KEY = 'reza_access_token';
 const REFRESH_TOKEN_KEY = 'reza_refresh_token';
