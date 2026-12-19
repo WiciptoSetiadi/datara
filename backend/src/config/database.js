@@ -16,6 +16,8 @@ const sslConfig = useSsl
     }
   : undefined;
 
+const connectTimeout = parseInt(process.env.DB_CONNECT_TIMEOUT, 10) || 20000;
+
 const common = {
   username: process.env.DB_USER || 'root',
   password: process.env.DB_PASSWORD || null,
@@ -23,7 +25,10 @@ const common = {
   port: parseInt(process.env.DB_PORT, 10) || 3306,
   dialect: 'mysql',
   timezone: '+07:00',
-  ...(sslConfig ? { dialectOptions: { ssl: sslConfig } } : {}),
+  dialectOptions: {
+    connectTimeout,
+    ...(sslConfig ? { ssl: sslConfig } : {}),
+  },
   define: {
     underscored: true,
     timestamps: true,
