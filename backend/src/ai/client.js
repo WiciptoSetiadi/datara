@@ -2,6 +2,10 @@ const config = require('../config/env');
 const { AppError } = require('../utils/errors');
 
 async function requestAi(path, { method = 'GET', query, body, timeoutMs = config.aiTimeoutMs } = {}) {
+  if (!config.aiEnabled) {
+    throw new AppError('AI service is currently disabled', 503, 'AI_SERVICE_UNAVAILABLE');
+  }
+
   let url = `${config.aiServiceUrl}${path}`;
   if (query) {
     const params = new URLSearchParams();

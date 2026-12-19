@@ -15,6 +15,7 @@ export const QUICK_PROMPTS = [
 ];
 
 const AI_ENDPOINT = (import.meta.env.VITE_AI_API_URL || '').trim();
+const AI_ENABLED = String(import.meta.env.VITE_ENABLE_AI ?? 'true').toLowerCase() !== 'false';
 
 function getOrCreateSessionId() {
   try {
@@ -231,27 +232,29 @@ export async function sendChatbotMessage({ message, history = [], catalog = {} }
     })),
   };
 
-  try {
-    const res = AI_ENDPOINT
-      ? await axios.post(AI_ENDPOINT, payload, {
-          headers: { 'Content-Type': 'application/json' },
-          timeout: 20000,
-        })
-      : await api.post('/ai/chat', payload, { timeout: 25000 });
+  if (AI_ENABLED || AI_ENDPOINT) {
+    try {
+      const res = AI_ENDPOINT
+        ? await axios.post(AI_ENDPOINT, payload, {
+            headers: { 'Content-Type': 'application/json' },
+            timeout: 20000,
+          })
+        : await api.post('/ai/chat', payload, { timeout: 25000 });
 
-    const replyText = extractAiReplyText(res.data);
-    if (replyText) {
-      const actions = Array.isArray(res.data?.actions || res.data?.data?.actions)
-        ? res.data.actions || res.data.data.actions
-        : [];
-      return {
-        reply: replyText,
-        actions,
-        source: 'ai-api',
-      };
+      const replyText = extractAiReplyText(res.data);
+      if (replyText) {
+        const actions = Array.isArray(res.data?.actions || res.data?.data?.actions)
+          ? res.data.actions || res.data.data.actions
+          : [];
+        return {
+          reply: replyText,
+          actions,
+          source: 'ai-api',
+        };
+      }
+    } catch {
+      // Fall back gracefully to local catalog knowledge if AI server is offline
     }
-  } catch {
-    // Fall back gracefully to local catalog knowledge if AI server is offline
   }
 
   // Slight natural typing delay (350ms) for local mode so interaction feels smooth and natural
@@ -263,5 +266,5 @@ export async function sendChatbotMessage({ message, history = [], catalog = {} }
 }
 
 export function isAiEndpointConfigured() {
-  return true;
+  return AI_ENABLED || Boolean(AI_ENDPOINT);
 }

@@ -9,6 +9,10 @@ const { notFoundHandler, errorHandler } = require('./middlewares/errorHandler');
 
 const app = express();
 
+if (config.trustProxy) {
+  app.set('trust proxy', config.trustProxy);
+}
+
 const corsOrigins = config.corsOrigin
   .split(',')
   .map((origin) => origin.trim())

@@ -2,9 +2,20 @@ require('dotenv').config();
 
 const rawApiKeys = process.env.API_KEYS || process.env.API_KEY || 'reza-catering-api-key-dev-2026';
 
+const rawTrustProxy = process.env.TRUST_PROXY;
+const trustProxy =
+  rawTrustProxy === 'false'
+    ? false
+    : rawTrustProxy !== undefined
+      ? parseInt(rawTrustProxy, 10) || 1
+      : process.env.NODE_ENV === 'production'
+        ? 1
+        : false;
+
 module.exports = {
   port: parseInt(process.env.PORT, 10) || 5001,
   nodeEnv: process.env.NODE_ENV || 'development',
+  trustProxy,
   apiKeys: rawApiKeys
     .split(',')
     .map((k) => k.trim())
@@ -16,6 +27,7 @@ module.exports = {
     refreshExpiresIn: process.env.JWT_REFRESH_EXPIRES_IN || '7d',
   },
   corsOrigin: process.env.CORS_ORIGIN || '*',
+  aiEnabled: process.env.AI_ENABLED !== 'false',
   aiServiceUrl: (process.env.AI_SERVICE_URL || 'http://localhost:5000').replace(/\/+$/, ''),
   aiTimeoutMs: parseInt(process.env.AI_SERVICE_TIMEOUT_MS, 10) || 10000,
   aiChatTimeoutMs: parseInt(process.env.AI_CHAT_TIMEOUT_MS, 10) || 30000,

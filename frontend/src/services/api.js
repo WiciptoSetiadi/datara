@@ -86,7 +86,7 @@ export function getApiErrorMessage(error, fallback = 'Terjadi kesalahan saat men
     return rawMessage;
   }
   if (error?.code === 'ERR_NETWORK') {
-    return 'Tidak dapat terhubung ke server backend. Pastikan server backend aktif di port 5000.';
+    return 'Tidak dapat terhubung ke server. Silakan periksa koneksi internet Anda atau coba beberapa saat lagi.';
   }
   return error?.message || fallback;
 }
@@ -97,7 +97,7 @@ const api = axios.create({
   headers: {
     'Content-Type': 'application/json',
   },
-  timeout: 15000,
+  timeout: 45000,
 });
 
 // Attach access_token automatically if available

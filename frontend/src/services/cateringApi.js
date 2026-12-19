@@ -654,11 +654,17 @@ function buildFallbackAiRecommendations(clickedItems = [], topK = 4) {
   };
 }
 
+const AI_ENABLED = String(import.meta.env.VITE_ENABLE_AI ?? 'true').toLowerCase() !== 'false';
+
 /**
  * Fetch 3-shelf AI click-item recommendations from /api/ai/recommendations,
- * with graceful fallback if the Python Flask AI service is offline.
+ * with graceful fallback if the Python Flask AI service is disabled or offline.
  */
 export async function fetchAiClickRecommendations({ clickedItems = [], topK = 4 } = {}) {
+  if (!AI_ENABLED) {
+    return buildFallbackAiRecommendations(clickedItems, topK);
+  }
+
   try {
     const res = await api.post('/ai/recommendations', {
       clicked_items: clickedItems,

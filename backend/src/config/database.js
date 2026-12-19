@@ -1,5 +1,21 @@
 require('dotenv').config();
 
+const useSsl = process.env.DB_SSL === 'true' || process.env.DB_SSL === '1';
+const sslCa = process.env.DB_SSL_CA
+  ? process.env.DB_SSL_CA.replace(/\\n/g, '\n')
+  : undefined;
+
+const sslConfig = useSsl
+  ? {
+      minVersion: 'TLSv1.2',
+      ...(sslCa ? { ca: sslCa } : {}),
+      rejectUnauthorized:
+        process.env.DB_SSL_REJECT_UNAUTHORIZED !== undefined
+          ? process.env.DB_SSL_REJECT_UNAUTHORIZED === 'true'
+          : true,
+    }
+  : undefined;
+
 const common = {
   username: process.env.DB_USER || 'root',
   password: process.env.DB_PASSWORD || null,
@@ -7,6 +23,7 @@ const common = {
   port: parseInt(process.env.DB_PORT, 10) || 3306,
   dialect: 'mysql',
   timezone: '+07:00',
+  ...(sslConfig ? { dialectOptions: { ssl: sslConfig } } : {}),
   define: {
     underscored: true,
     timestamps: true,
@@ -29,8 +46,8 @@ module.exports = {
     database: process.env.DB_NAME || 'reza_catering',
     logging: false,
     pool: {
-      max: 20,
-      min: 2,
+      max: parseInt(process.env.DB_POOL_MAX, 10) || 5,
+      min: parseInt(process.env.DB_POOL_MIN, 10) || 0,
       acquire: 30000,
       idle: 10000,
     },
