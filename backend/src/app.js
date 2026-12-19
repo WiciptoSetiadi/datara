@@ -13,10 +13,13 @@ if (config.trustProxy) {
   app.set('trust proxy', config.trustProxy);
 }
 
-const corsOrigins = config.corsOrigin
-  .split(',')
-  .map((origin) => origin.trim().replace(/\/+$/, ''))
-  .filter(Boolean);
+const corsOrigins = [
+  ...config.corsOrigin
+    .split(',')
+    .map((origin) => origin.trim().replace(/\/+$/, ''))
+    .filter(Boolean),
+  ...(process.env.VERCEL ? ['https://reza-catering.vercel.app'] : []),
+];
 
 app.use(helmet());
 app.use(
